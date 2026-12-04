@@ -27,6 +27,15 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       metasploit-framework \
       zaproxy \
       sherlock \
+      radare2 \
+      hashcat \
+      hydra \
+      gobuster \
+      fcrackzip \
+      pdfcrack \
+      gnupg \
+      socat \
+      7zip \
       python3 \
       python3-sympy \
       python3-pycryptodome \
