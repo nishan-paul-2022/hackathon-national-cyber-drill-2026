@@ -15,6 +15,8 @@ usage: ./lab.sh <command>
   shell    open a bash shell inside the kali box
   tools    list installed tools and their versions
   status   show lab containers
+  wp       start and provision the WordPress target (for wpscan)
+  wp-stop  stop the WordPress target
   stop     stop the lab (keeps images and workspace)
   scrap    remove containers, image, network (keeps ./workspace)
   nuke     scrap everything including ./workspace
@@ -24,7 +26,9 @@ EOF
 cmd="${1:-}"
 case "$cmd" in
   build)  $COMPOSE build && $COMPOSE pull cyberchef ;;
-  up)     $COMPOSE up -d ;;
+  up)     $COMPOSE up -d kali cyberchef ;;
+  wp)     ./wp-setup.sh ;;
+  wp-stop) $COMPOSE stop wordpress wp-db ;;
   shell)  $COMPOSE exec kali /bin/bash || $COMPOSE run --rm kali /bin/bash ;;
   tools)  $COMPOSE exec kali /bin/bash -lc '
             for t in tsk_recover binwalk foremost ffuf sqlmap tshark john gdb pwndbg \

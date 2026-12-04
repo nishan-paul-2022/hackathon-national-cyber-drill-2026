@@ -27,8 +27,61 @@ services:
       - labnet
     restart: unless-stopped
 
+  wp-db:
+    image: mariadb:10.11
+    container_name: sayfsec-wp-db
+    environment:
+      MARIADB_ROOT_PASSWORD: rootpw
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wpuser
+      MARIADB_PASSWORD: wppass
+    volumes:
+      - wp-db-data:/var/lib/mysql
+    networks:
+      - labnet
+    restart: unless-stopped
+
+  wordpress:
+    image: wordpress:6.4-apache
+    container_name: sayfsec-wordpress
+    depends_on:
+      - wp-db
+    environment:
+      WORDPRESS_DB_HOST: wp-db:3306
+      WORDPRESS_DB_USER: wpuser
+      WORDPRESS_DB_PASSWORD: wppass
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - wp-data:/var/www/html
+    ports:
+      - "127.0.0.1:8080:80"
+    networks:
+      - labnet
+    restart: unless-stopped
+
+  wpcli:
+    image: wordpress:cli-php8.2
+    container_name: sayfsec-wpcli
+    profiles:
+      - tools
+    depends_on:
+      - wordpress
+    environment:
+      WORDPRESS_DB_HOST: wp-db:3306
+      WORDPRESS_DB_USER: wpuser
+      WORDPRESS_DB_PASSWORD: wppass
+      WORDPRESS_DB_NAME: wordpress
+    volumes:
+      - wp-data:/var/www/html
+    networks:
+      - labnet
+
 networks:
   labnet:
     name: sayfsec-labnet
     driver_opts:
       com.docker.network.driver.mtu: "1400"
+
+volumes:
+  wp-db-data:
+  wp-data:
