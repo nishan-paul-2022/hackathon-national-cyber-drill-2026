@@ -1,10 +1,10 @@
-# National Cyber Drill 2026 — Team SAYFSEC
+# 🛡️ National Cyber Drill 2026 — Team SAYFSEC
 
 Official workspace and writeup repository for **Team SAYFSEC** competing in the **National Cyber Drill 2026**, organized by the **ICT Division**, **Bangladesh Computer Council (BCC)**, and **BGD e-GOV CIRT**.
 
 ---
 
-## Event Schedule
+## 📅 Event Schedule
 
 | Round | Date |
 | :--- | :--- |
@@ -13,7 +13,7 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ---
 
-## Team Members — SAYFSEC
+## 👥 Team Members — SAYFSEC
 
 | Name | Email |
 | :--- | :--- |
@@ -24,27 +24,27 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ---
 
-## Challenge Categories
+## 🎯 Challenge Categories
 
 The drill covers the following **11** categories:
 
 | # | Category | Focus Areas |
 | :---: | :--- | :--- |
-| **1** | **Risk, Audit, GRC, Backup** | Governance, Risk & Compliance, security auditing, policy & backup assessment |
-| **2** | **Digital Forensics** | Disk, memory, file carving, artifact & log forensics |
-| **3** | **Web** | Web application vulnerabilities, OWASP Top 10, API & authentication exploitation |
-| **4** | **Networking** | PCAP analysis, protocol inspection, traffic reconstruction & network defense |
-| **5** | **Cryptography** | Classical/modern ciphers, hashing, RSA/AES weaknesses & cryptanalysis |
-| **6** | **Reverse Engineering** | Binary analysis, decompilation, obfuscation & control-flow inspection |
-| **7** | **Binary Exploit** | Memory corruption, buffer overflows, ROP & binary exploitation (Pwn) |
-| **8** | **OSINT** | Open-Source Intelligence, geolocation, footprinting & public data correlation |
-| **9** | **Incident Response** | Threat detection, triage, containment, eradication & timeline reconstruction |
-| **10** | **Boot 2 Root / VAPT** | Vulnerability Assessment & Penetration Testing, enumeration & privilege escalation |
-| **11** | **Misc. (Steganography)** | Steganography, hidden payloads, metadata extraction & miscellaneous puzzles |
+| **1** | 📋 **Risk, Audit, GRC, Backup** | Governance, Risk & Compliance, security auditing, policy & backup assessment |
+| **2** | 🔬 **Digital Forensics** | Disk, memory, file carving, artifact & log forensics |
+| **3** | 🌐 **Web** | Web application vulnerabilities, OWASP Top 10, API & authentication exploitation |
+| **4** | 📡 **Networking** | PCAP analysis, protocol inspection, traffic reconstruction & network defense |
+| **5** | 🔐 **Cryptography** | Classical/modern ciphers, hashing, RSA/AES weaknesses & cryptanalysis |
+| **6** | ⚙️ **Reverse Engineering** | Binary analysis, decompilation, obfuscation & control-flow inspection |
+| **7** | 💥 **Binary Exploit** | Memory corruption, buffer overflows, ROP & binary exploitation (Pwn) |
+| **8** | 🕵️ **OSINT** | Open-Source Intelligence, geolocation, footprinting & public data correlation |
+| **9** | 🚨 **Incident Response** | Threat detection, triage, containment, eradication & timeline reconstruction |
+| **10** | 🧗 **Boot 2 Root / VAPT** | Vulnerability Assessment & Penetration Testing, enumeration & privilege escalation |
+| **11** | 🧩 **Misc. (Steganography)** | Steganography, hidden payloads, metadata extraction & miscellaneous puzzles |
 
 ---
 
-## Tools
+## 🧰 Tools
 
 | # | Tool | Category | Purpose |
 | :---: | :--- | :--- | :--- |
@@ -80,11 +80,11 @@ The drill covers the following **11** categories:
 
 ---
 
-## Lab Environment
+## 🐳 Lab Environment
 
 CLI-first Kali toolbox in Docker — 29 tools in one image, host stays clean.
 
-### Control (from repo root)
+### 🎮 Control (from repo root)
 
 | Command | Action |
 | :--- | :--- |
@@ -97,7 +97,7 @@ CLI-first Kali toolbox in Docker — 29 tools in one image, host stays clean.
 | `./lab/lab.sh scrap` | Remove image + containers, keep files |
 | `./lab/lab.sh nuke` | Remove everything |
 
-### Working with files
+### 📂 Working with files
 
 Host `lab/workspace/` ↔ container `/root/workspace`.
 
@@ -111,14 +111,14 @@ binwalk -e firmware.bin                               # carve
 steghide extract -sf image.jpg                        # stego
 ```
 
-### Python
+### 🐍 Python
 
 ```bash
 uv pip install --system <pkg>
 uv venv env --system-site-packages        # inherits pwntools, pycryptodome…
 ```
 
-### CyberChef
+### 🧪 CyberChef
 
 ```bash
 ssh -L 8000:127.0.0.1:8000 azureuser@<vm-ip>    # → http://localhost:8000
@@ -128,9 +128,15 @@ Autopsy→Sleuth Kit, Wireshark→TShark (CLI). Lab network MTU 1400 for PyPI.
 
 ---
 
-## Resources
+## 🔗 Resources
 
-- [National Cyber Drill 2020 — Forensic Challenges Writeup (rayhan0x01)](https://rayhan0x01.github.io/ctf/2020/12/15/national-cyberdrill-2020-forensic-challenges.html)
+**📝 Writeups**
+
+- [National Cyber Drill 2020 — Forensic Challenges (rayhan0x01)](https://rayhan0x01.github.io/ctf/2020/12/15/national-cyberdrill-2020-forensic-challenges.html)
+- [National Cyber Drill 2021 — Reverse Engineering (robinx0)](https://robinx0.github.io/blogs/ctf-writeups/national-cyberdrill-2021-reverse/)
+
+**🧩 Practice Platforms**
+
 - [CyberTalents](https://cybertalents.com/dashboard)
 - [TryHackMe](https://tryhackme.com/dashboard)
 - [Hack The Box](https://profile.hackthebox.com/dashboard)
