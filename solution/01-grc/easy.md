@@ -1,66 +1,61 @@
 # Solution — 01-grc / easy
 
-**Given to you:** `problem/01-grc/easy/` → `problem.md`, `lynis-report.dat`
+**Given to you:** `problem/01-grc/easy/` → `problem.md` (run the audit live in the lab)
 
-### Step 1 — Copy the provided file into the lab working area
+### Step 1 — Start the lab and open a shell inside it
 
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-cp problem/01-grc/easy/lynis-report.dat lab/workspace/
-```
-
-### Step 2 — Start the lab and open a shell inside it
-
-**Command**
-```bash
 ./lab/lab.sh up
 ./lab/lab.sh shell
 ```
 
-### Step 3 — Go to the mounted working directory
+### Step 2 — Run the Lynis system audit
 
 **Command**
 ```bash
-cd ~/workspace
+lynis audit system --quick --no-colors
 ```
 
-### Step 4 — List every warning Lynis recorded
+**Expected output (tail)**
+```
+  Lynis security scan details:
+  Hardening index : ...
+...
+  Files:
+  - Test and debug information      : /var/log/lynis.log
+  - Report data                     : /var/log/lynis-report.dat
+```
+Lynis writes its machine-readable results to `/var/log/lynis-report.dat`.
+
+### Step 3 — List every warning Lynis recorded
 
 **Command**
 ```bash
-grep '^warning\[\]=' lynis-report.dat
+grep '^warning\[\]=' /var/log/lynis-report.dat | cut -d'|' -f1-2
 ```
 
 **Expected output**
 ```
-warning[]=NETW-2705|Couldn't find 2 responsive nameservers|-|-|
-warning[]=LOGG-2138|klogd is not running, which could lead to missing kernel messages in log files|-|-|
+warning[]=NETW-2705|Couldn't find 2 responsive nameservers
+warning[]=LOGG-2138|klogd is not running, which could lead to missing kernel messages in log files
 ```
+Warnings (not suggestions) are the `warning[]=` lines.
 
-### Step 5 — Keep only the kernel-logging warning
+### Step 4 — Keep only the kernel-logging warning and read its test ID
 
 **Command**
 ```bash
-grep '^warning\[\]=' lynis-report.dat | grep -i kernel
-```
-
-**Expected output**
-```
-warning[]=LOGG-2138|klogd is not running, which could lead to missing kernel messages in log files|-|-|
-```
-
-### Step 6 — Extract the test ID
-
-**Command**
-```bash
-grep '^warning\[\]=' lynis-report.dat | grep -i kernel | cut -d'|' -f1 | cut -d= -f2
+grep '^warning\[\]=' /var/log/lynis-report.dat | grep -i kernel | cut -d'|' -f1 | cut -d= -f2
 ```
 
 **Expected output**
 ```
 LOGG-2138
 ```
+`LOGG-2138` fires because `klogd` is not running in the container, so kernel
+messages could be lost — exactly the warning Management asked about.
 
 ### Flag
 
