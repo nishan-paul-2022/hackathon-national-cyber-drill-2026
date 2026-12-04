@@ -1,0 +1,12 @@
+root
+administrator
+admin
+operator
+webmaster
+support
+guest
+test
+svc-web
+backup
+oracle
+postgres
