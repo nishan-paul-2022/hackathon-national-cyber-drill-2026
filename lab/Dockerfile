@@ -1,7 +1,6 @@
 FROM kalilinux/kali-rolling
 
 ENV DEBIAN_FRONTEND=noninteractive
-ENV PATH="/opt/ctf-venv/bin:${PATH}"
 ENV GHIDRA_HEADLESS="/usr/share/ghidra/support/analyzeHeadless"
 
 RUN echo "wireshark-common wireshark-common/install-setuid boolean false" | debconf-set-selections
@@ -23,9 +22,15 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       ghidra \
       metasploit-framework \
       zaproxy \
+      sherlock \
       python3 \
-      python3-venv \
-      python3-pip \
+      python3-sympy \
+      python3-pycryptodome \
+      python3-pwntools \
+      python3-pefile \
+      python3-capstone \
+      python3-yara \
+      python3-jsonschema \
       ruby \
       ruby-dev \
       build-essential \
@@ -43,18 +48,17 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       netcat-traditional \
     && rm -rf /var/lib/apt/lists/*
 
-COPY requirements.txt /tmp/requirements.txt
-RUN python3 -m venv /opt/ctf-venv \
-    && /opt/ctf-venv/bin/pip install --no-cache-dir --timeout 120 --retries 10 --upgrade pip \
-    && /opt/ctf-venv/bin/pip install --no-cache-dir --timeout 120 --retries 10 -r /tmp/requirements.txt
+RUN git clone --depth 1 https://github.com/volatilityfoundation/volatility3.git /opt/volatility3 \
+    && ln -sf /opt/volatility3/vol.py /usr/local/bin/vol \
+    && chmod +x /opt/volatility3/vol.py
+
+RUN gem install --no-document zsteg
 
 RUN curl -sSL -o /tmp/pwndbg.deb \
        https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_amd64.deb \
     && apt-get update \
     && apt-get install -y --no-install-recommends /tmp/pwndbg.deb \
     && rm -rf /var/lib/apt/lists/* /tmp/pwndbg.deb
-
-RUN gem install --no-document zsteg
 
 RUN mkdir -p /opt/chainsaw \
     && curl -sSL -o /tmp/chainsaw.tar.gz \
