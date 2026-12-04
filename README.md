@@ -85,5 +85,6 @@ The drill covers the following **11** categories:
 - [CyberTalents](https://cybertalents.com/dashboard)
 - [TryHackMe](https://tryhackme.com/dashboard)
 - [Hack The Box](https://profile.hackthebox.com/dashboard)
+- [DeepHat AI](https://app.deephat.ai/)
 
 
