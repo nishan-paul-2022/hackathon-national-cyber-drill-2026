@@ -1,21 +1,32 @@
 # 🧨 Boot2Root / VAPT — Easy: "Recon the Box"
 
-> 🟢 **Difficulty:** Easy · 🏷️ `nmap` `hping3` `nc` `port-scan` `recon`
+> 🟢 **Difficulty:** Easy · 🏷️ `arp-scan` `traceroute` `nmap` `hping3` `nc` `recon`
 
 ## Scenario
 
-First phase of a penetration test: map the target. The box runs a few services,
-including one on a non-standard, high port that leaks a maintenance token in its
-banner. Scan all ports, confirm the odd one, and grab its banner.
+First phase of a penetration test: map the network. Your attack box sits on a
+corporate segment with a few other hosts. One of them points at a **maintenance
+box that was moved into the DMZ** — a separate subnet you can only reach through
+a router. Discover the local hosts, follow the trail to the DMZ box, and read
+the maintenance token from its banner.
 
 ## Provided
 
-- `start-target.sh` — run this **inside the lab** to boot the target services
+Nothing to download — the target network runs **inside the lab**. Bring it up
+with:
+
+```bash
+./lab/lab.sh recon     # starts the recon topology on labnet/reconnet/dmznet
+```
+
+Your box is on `10.13.37.0/24`. The maintenance host lives on the DMZ
+(`10.13.38.0/24`) behind a router.
 
 ## Task
 
-1. Start the target, then scan all TCP ports.
-2. Confirm the non-standard port is alive.
-3. Grab its service banner and read the token.
+1. Discover the hosts on your local segment with **arp-scan**.
+2. Banner-grab them (`nc`) and find the pointer to the DMZ maintenance box.
+3. Add a route to the DMZ via the router and map the path with **traceroute**.
+4. Confirm the service port is open (`hping3`/`nmap`) and read the banner token.
 
-**Flag:** the token in the service banner (`NCD2026{...}`)
+**Flag:** the token in the maintenance host's banner (`NCD2026{...}`)

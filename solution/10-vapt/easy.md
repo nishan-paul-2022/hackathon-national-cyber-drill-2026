@@ -1,86 +1,107 @@
 # Solution — 10-vapt / easy
 
-**Given to you:** `problem/10-vapt/easy/` → `problem.md`, `start-target.sh`
+**Given to you:** `problem/10-vapt/easy/` → `problem.md` (the target network runs in the lab)
 
-### Step 1 — Copy the provided file into the lab working area
+### Step 1 — Start the recon topology and open a shell in the attack box
 
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-mkdir -p lab/workspace/vapt
-cp problem/10-vapt/easy/start-target.sh lab/workspace/vapt/
-```
-
-### Step 2 — Start the lab and open TWO shells inside it
-
-**Command (Shell A — boots the target, leave it running)**
-```bash
-./lab/lab.sh up
-./lab/lab.sh shell
-cd ~/workspace/vapt
-bash start-target.sh
-```
-
-**Expected output**
-```
-target services started (ports 2121, 8080, 13337)
-```
-
-**Command (Shell B — the attack shell)**
-```bash
+./lab/lab.sh recon      # router + two local hosts + the DMZ maintenance box
 ./lab/lab.sh shell
 ```
 
-### Step 3 — Scan all TCP ports (nmap)
+**Expected output (from `recon`)**
+```
+recon topology up: hosts on 10.13.37.0/24, maint box at 10.13.38.13 (via router 10.13.37.254)
+```
+
+### Step 2 — Find your interface on the local segment
 
 **Command**
 ```bash
-nmap -p- -T4 127.0.0.1
+ip -br -4 addr | grep 10.13.37.
 ```
 
 **Expected output**
 ```
-PORT      STATE SERVICE
-2121/tcp  open  ccproxy-ftp
-8080/tcp  open  http-proxy
-13337/tcp open  unknown
+eth1   UP   10.13.37.2/24
 ```
+Your box is `10.13.37.2` on `eth1` (the `reconnet` segment).
 
-### Step 4 — Confirm the odd port is alive (hping3)
+### Step 3 — Discover the local hosts (arp-scan)
 
 **Command**
 ```bash
-hping3 -S -p 13337 -c 2 127.0.0.1
+arp-scan -I eth1 --localnet
 ```
 
 **Expected output**
 ```
-len=44 ip=127.0.0.1 ... sport=13337 flags=SA ...
+10.13.37.1     ...   (gateway)
+10.13.37.11    ...
+10.13.37.12    ...
+10.13.37.254   ...   (router)
 ```
-`flags=SA` (SYN-ACK) means the port is open.
+Four neighbours on the wire, including a router at `.254`.
 
-### Step 5 — Grab the service banner (nmap -sV or nc)
+### Step 4 — Banner-grab the hosts to find the trail (nc)
 
 **Command**
 ```bash
-nmap -sV -p 13337 127.0.0.1 | grep -oE 'NCD2026\{[^}]+\}'
+for h in 11 12; do echo -n "10.13.37.$h: "; echo | nc -w2 10.13.37.$h 7000; done
 ```
 
 **Expected output**
 ```
-NCD2026{r3c0n_f0und_th3_p0rt}
+10.13.37.11: corp-fileshare v2 :: maintenance box moved to DMZ host 10.13.38.13 via gateway 10.13.37.254
+10.13.37.12: corp-print service :: nothing to see here
 ```
-(Or just `echo | nc 127.0.0.1 13337` to read the banner directly.)
+`10.13.37.11` tells us the target: `10.13.38.13`, reachable via the router
+`10.13.37.254`.
 
-### Step 6 — Stop the target
+### Step 5 — Route to the DMZ and map the path (traceroute)
 
-Back in Shell A:
+The DMZ (`10.13.38.0/24`) isn't directly connected — add a route through the
+router, then trace it:
+
+**Command**
 ```bash
-pkill -x socat
+ip route add 10.13.38.0/24 via 10.13.37.254
+traceroute -n 10.13.38.13
+```
+
+**Expected output**
+```
+traceroute to 10.13.38.13 (10.13.38.13), 30 hops max
+ 1  10.13.37.254   0.0 ms      <- the router
+ 2  10.13.38.13    0.0 ms      <- the maintenance box
+```
+A real two-hop path: your box → router → DMZ host.
+
+### Step 6 — Confirm the service and read the token
+
+**Command**
+```bash
+hping3 -S -p 13337 -c 1 10.13.38.13          # SYN probe: flags=SA means open
+nmap -sV -p 13337 10.13.38.13                # or scan it
+echo | nc -w2 10.13.38.13 13337 | grep -oE 'NCD2026\{[^}]+\}'
+```
+
+**Expected output**
+```
+... sport=13337 flags=SA ...
+NCD2026{arp_tr4c3d_th3_dmz_h0st}
+```
+
+### Step 7 — Stop the topology (optional)
+
+```bash
+./lab/lab.sh recon-stop
 ```
 
 ### Flag
 
 ```
-NCD2026{r3c0n_f0und_th3_p0rt}
+NCD2026{arp_tr4c3d_th3_dmz_h0st}
 ```

@@ -18,8 +18,8 @@ Legend for tool status:
 | `volatility3` (`vol`) | ❌ unused | Needs a real RAM image (100MB+) + kernel-matched ISF; can't be generated in-container (host Azure kernel symbols unavailable); real samples carry no plantable `NCD{}`. | Add a `wordpress`-style **memory service**: fetch a known small Linux sample (e.g. 13Cubed Ubuntu) + its ISF via a `setup.sh`/Dockerfile step; make the flag a *derived artifact* (`NCD2026{<malicious_proc>_<pid>}`) that vol3 output reveals. One-time: I analyze the sample to fix the answer. Alternative: build our own dump+ISF from a stock Debian kernel we install with `dwarf2json`. |
 | `wpscan` | ✅ exercised | — | **CLOSED.** `wordpress` + `wp-db` services added to `docker-compose.yml`; `./lab.sh wp` provisions them (weak editor `blogadmin:sunshine`, flag in a private post). Folded into **03-web/hard**: wpscan user-enum → hydra on `wp-login.php` → login → read private post. Solve verified live. |
 | `pdfcrack` | ✅ exercised | — | **CLOSED.** 11-misc/medium chained: `fcrackzip` opens `secret.zip` → `secret.pdf` (RC4/R2, built with `qpdf --allow-weak-crypto`) → `pdfcrack -w` recovers the user password → `pdftotext -upw` reads the flag. Solve verified live. |
-| `arp-scan` | ❌ unused | Single container, flat bridge, and `ip`/`iproute2` missing → no L2 hosts to discover. | Add `iproute2` + 2–3 tiny service containers on `labnet`; `arp-scan --localnet` discovers them; one host's banner holds the flag. Fold into VAPT easy recon. |
-| `traceroute` | ❌ unused | Flat docker bridge = 0–1 hops; no routed topology; no gateway resolved. | Same multi-container `labnet`; `traceroute` to another container gives a real (short) path. Accept 1–2 hops, or add a routed sub-network for multi-hop. |
+| `arp-scan` | ✅ exercised | — | **CLOSED.** Added `reconnet` (10.13.37.0/24) with a router + two hosts; `./lab.sh recon` starts them. 10-vapt/easy: `arp-scan -I eth1 --localnet` discovers the segment incl. the router. Verified live. |
+| `traceroute` | ✅ exercised | — | **CLOSED.** Added `dmznet` (10.13.38.0/24) behind a forwarding router container; after adding a route, `traceroute` to the DMZ maint host is a real **2-hop** path (router → host). Verified live. |
 | `one_gadget` | ✅ exercised | — | **CLOSED.** 07-pwn/hard upgraded to **ret2libc**: leak `puts@libc` → `one_gadget ./libc.so.6` (execve `0xdff8f`) → shell → read flag. Solve verified live (3/3). |
 | `patchelf` | ✅ exercised | — | **CLOSED.** Same challenge ships `libc.so.6` + `ld-linux-x86-64.so.2`; solver runs `patchelf --set-interpreter/--set-rpath` to bind `pwn3` to them. Verified. |
 | `lynis` | ⚠️ compromised | Cat 1 easy **parses a canned `lynis-report.dat`** with grep — the scanner itself is never run. | Run `lynis audit system` live in the lab; pick a control/warning ID that **always** fires in our container (verify determinism), make that the flag. Keeps the report-reading skill, adds real tool use. |
@@ -40,7 +40,7 @@ Legend for tool status:
 | No `rockyou.txt` | Crypto/Misc cracking uses small shipped wordlists (less realistic). | Install `wordlists`/`seclists` rockyou (or symlink) so cracks feel real. |
 | No PDF-encryption / `pdftotext` | pdfcrack has no target; can't render PDF text. | Add `qpdf` + `poppler-utils`. |
 | `zeek` uninstallable (libc6 conflict) | Dropped during setup; no Zeek-based network IR. | Pin a compatible Zeek build or use a container image for Zeek as a `labnet` service; otherwise `tshark`+`chainsaw` cover it (documented earlier). |
-| Flat docker bridge, 1 host | No multi-host recon (arp-scan/traceroute), no lateral movement. | Add service containers to `labnet` (see above). |
+| Flat docker bridge, 1 host | No multi-host recon (arp-scan/traceroute), no lateral movement. | ✅ **DONE** — added `reconnet` + routed `dmznet` with a router + 3 target containers; `./lab.sh recon`. Multi-host arp-scan + 2-hop traceroute now work. |
 
 ---
 
@@ -66,7 +66,7 @@ Legend for tool status:
 - **easy** ✅ `capinfos` `tshark` `tcpdump`.
 - **medium** ✅ `mergecap` `editcap` `tshark` `scapy` `base32`.
 - **hard** ✅ `nmap` `nc` `socat`.
-- ❌ **`arp-scan`, `traceroute`** unusable here (see §0/§1). Not installed: `masscan`, `netdiscover`, `mtr`, `tcpflow`, `ngrep`, `zeek` — *fix: add the wanted ones + multi-host `labnet`.*
+- `arp-scan`, `traceroute` are now exercised in **10-vapt/easy** via the routed `reconnet`/`dmznet` topology (see §0 — CLOSED). Not installed: `masscan`, `netdiscover`, `mtr`, `tcpflow`, `ngrep`, `zeek` — *fix: add the wanted ones if desired.*
 
 ### 05-crypto
 - **easy** ✅ `hashid` `john` `hashcat` (small shipped wordlist — see §1 rockyou).
@@ -99,10 +99,10 @@ Legend for tool status:
 - ❌ **`volatility3`** (see §0) — IR is its natural home.
 
 ### 10-vapt
-- **easy** ✅ `nmap` `hping3` `nc`.
+- **easy** ✅ `arp-scan` `traceroute` `nmap` `hping3` `nc` — **upgraded** from localhost socat to a routed topology (`reconnet` + `dmznet`): arp-scan discovers the segment → banner pointer → route + 2-hop traceroute to the DMZ maint host → banner flag.
 - **medium** ✅ `curl` (command injection). Used `host` not `ping` (§1).
 - **hard** ✅ `linpeas` + SUID PATH-hijack. Used SUID not sudo (§1), web foothold not SSH (§1).
-- ❌ `arp-scan`/`traceroute` (§0/§1).
+- ✅ `arp-scan`/`traceroute` now exercised here (see §0 — CLOSED).
 
 ### 11-misc
 - **easy** ✅ `base64` `base32` `tr`(rot13) + CyberChef service.
@@ -118,7 +118,7 @@ Legend for tool status:
 2. ~~**`wpscan`**: add `wordpress`+`mariadb` services to `docker-compose.yml`; build the WordPress challenge.~~ ✅ **DONE** — services added; 03-web/hard upgraded to the WordPress target; solve verified live.
 3. ~~**ret2libc** pwn challenge → exercises `one_gadget` + `patchelf`.~~ ✅ **DONE** — 07-pwn/hard upgraded to ret2libc; `one_gadget` + `patchelf` exercised; solve verified live.
 4. ~~**`pdfcrack`** challenge (needs #1's `qpdf`).~~ ✅ **DONE** — folded into 11-misc/medium (fcrackzip → pdfcrack chain); solve verified live.
-5. **Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.
+5. ~~**Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.~~ ✅ **DONE** — routed `reconnet`/`dmznet` topology + router; 10-vapt/easy upgraded; arp-scan + 2-hop traceroute verified live.
 6. **`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.
 7. **`lynis`** run-live variant; **`chainsaw hunt`** EVTX variant; **`ltrace`/`strace`** + **UPX** RE variant.
 8. **`theHarvester`/`recon-ng`/`holehe`/`sherlock`**: local mock sources (hardest; close last).

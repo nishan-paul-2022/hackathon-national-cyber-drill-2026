@@ -17,6 +17,7 @@ services:
       - ./workspace:/root/workspace
     networks:
       - labnet
+      - reconnet
 
   cyberchef:
     image: mpepping/cyberchef:latest
@@ -76,11 +77,90 @@ services:
     networks:
       - labnet
 
+  # ---- VAPT easy recon topology (arp-scan + traceroute) ----
+  # recon-router forwards between the local segment (reconnet, where kali lives)
+  # and the DMZ (dmznet), so traceroute to the maintenance host is a real 2 hops.
+  recon-router:
+    image: sayfsec-kali:latest
+    container_name: sayfsec-recon-router
+    hostname: recon-router
+    cap_add:
+      - NET_ADMIN
+    sysctls:
+      net.ipv4.ip_forward: "1"
+    command: ["sleep", "infinity"]
+    networks:
+      reconnet:
+        ipv4_address: 10.13.37.254
+      dmznet:
+        ipv4_address: 10.13.38.254
+    restart: unless-stopped
+
+  # two ordinary hosts on the local segment (discovered by arp-scan).
+  recon-host1:
+    image: sayfsec-kali:latest
+    container_name: sayfsec-recon-host1
+    hostname: corp-fileshare
+    depends_on:
+      - recon-router
+    command:
+      - socat
+      - TCP-LISTEN:7000,reuseaddr,fork
+      - "SYSTEM:echo 'corp-fileshare v2 :: maintenance box moved to DMZ host 10.13.38.13 via gateway 10.13.37.254'"
+    networks:
+      reconnet:
+        ipv4_address: 10.13.37.11
+    restart: unless-stopped
+
+  recon-host2:
+    image: sayfsec-kali:latest
+    container_name: sayfsec-recon-host2
+    hostname: corp-print
+    depends_on:
+      - recon-router
+    command:
+      - socat
+      - TCP-LISTEN:7000,reuseaddr,fork
+      - "SYSTEM:echo 'corp-print service :: nothing to see here'"
+    networks:
+      reconnet:
+        ipv4_address: 10.13.37.12
+    restart: unless-stopped
+
+  # the maintenance host, on the DMZ behind the router. Its banner holds the flag.
+  # It needs a return route back to the local segment via the router.
+  recon-maint:
+    image: sayfsec-kali:latest
+    container_name: sayfsec-recon-maint
+    hostname: corp-maint
+    cap_add:
+      - NET_ADMIN
+    depends_on:
+      - recon-router
+    command:
+      - sh
+      - -c
+      - "ip route add 10.13.37.0/24 via 10.13.38.254 && exec socat TCP-LISTEN:13337,reuseaddr,fork \"SYSTEM:echo 'corp-maint 1.0 :: service token NCD2026{arp_tr4c3d_th3_dmz_h0st}'\""
+    networks:
+      dmznet:
+        ipv4_address: 10.13.38.13
+    restart: unless-stopped
+
 networks:
   labnet:
     name: sayfsec-labnet
     driver_opts:
       com.docker.network.driver.mtu: "1400"
+  reconnet:
+    name: sayfsec-reconnet
+    ipam:
+      config:
+        - subnet: 10.13.37.0/24
+  dmznet:
+    name: sayfsec-dmznet
+    ipam:
+      config:
+        - subnet: 10.13.38.0/24
 
 volumes:
   wp-db-data:

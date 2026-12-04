@@ -17,6 +17,8 @@ usage: ./lab.sh <command>
   status   show lab containers
   wp       start and provision the WordPress target (for wpscan)
   wp-stop  stop the WordPress target
+  recon    start the VAPT recon topology (for arp-scan + traceroute)
+  recon-stop  stop the recon topology
   stop     stop the lab (keeps images and workspace)
   scrap    remove containers, image, network (keeps ./workspace)
   nuke     scrap everything including ./workspace
@@ -29,6 +31,9 @@ case "$cmd" in
   up)     $COMPOSE up -d kali cyberchef ;;
   wp)     ./wp-setup.sh ;;
   wp-stop) $COMPOSE stop wordpress wp-db ;;
+  recon)  $COMPOSE up -d recon-router recon-host1 recon-host2 recon-maint \
+            && echo "recon topology up: hosts on 10.13.37.0/24, maint box at 10.13.38.13 (via router 10.13.37.254)" ;;
+  recon-stop) $COMPOSE stop recon-router recon-host1 recon-host2 recon-maint ;;
   shell)  $COMPOSE exec kali /bin/bash || $COMPOSE run --rm kali /bin/bash ;;
   tools)  $COMPOSE exec kali /bin/bash -lc '
             for t in tsk_recover binwalk foremost ffuf sqlmap tshark john gdb pwndbg \
