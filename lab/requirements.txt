@@ -1,0 +1,5 @@
+volatility3
+sherlock-project
+pwntools
+pycryptodome
+sympy

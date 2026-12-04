@@ -1,0 +1,32 @@
+name: sayfsec-lab
+
+services:
+  kali:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sayfsec-kali:latest
+    container_name: sayfsec-kali
+    hostname: sayfsec-kali
+    stdin_open: true
+    tty: true
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./workspace:/root/workspace
+    networks:
+      - labnet
+
+  cyberchef:
+    image: mpepping/cyberchef:latest
+    container_name: sayfsec-cyberchef
+    ports:
+      - "127.0.0.1:8000:8000"
+    networks:
+      - labnet
+    restart: unless-stopped
+
+networks:
+  labnet:
+    name: sayfsec-labnet
