@@ -13,7 +13,7 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ---
 
-## 2️⃣ Team Members — SAYFSEC
+## 2️⃣ Team Members
 
 | Name | Email |
 | :--- | :--- |
