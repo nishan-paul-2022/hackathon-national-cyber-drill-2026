@@ -77,3 +77,13 @@ The drill covers the following **11** categories:
 | **28** | **zsteg** | Misc. (Steganography) | LSB steganography and hidden data detection in PNG/BMP images |
 | **29** | **SecLists** | Web / Boot 2 Root / VAPT | Collection of wordlists for fuzzing, discovery, and password cracking |
 
+---
+
+## Resources
+
+- [National Cyber Drill 2020 — Forensic Challenges Writeup (rayhan0x01)](https://rayhan0x01.github.io/ctf/2020/12/15/national-cyberdrill-2020-forensic-challenges.html)
+- [CyberTalents](https://cybertalents.com/dashboard)
+- [TryHackMe](https://tryhackme.com/dashboard)
+- [Hack The Box](https://profile.hackthebox.com/dashboard)
+
+
