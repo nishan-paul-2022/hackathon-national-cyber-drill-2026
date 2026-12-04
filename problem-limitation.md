@@ -20,8 +20,8 @@ Legend for tool status:
 | `pdfcrack` | ❌ unused | No PDF-encryption tool (`qpdf`/`pdftk`/`mutool`) present to build a protected PDF target. | Add `qpdf` to the Dockerfile; create a password-protected PDF; `pdfcrack` recovers the password (= or reveals the flag). Fold into Misc/Stego medium alongside `fcrackzip`. |
 | `arp-scan` | ❌ unused | Single container, flat bridge, and `ip`/`iproute2` missing → no L2 hosts to discover. | Add `iproute2` + 2–3 tiny service containers on `labnet`; `arp-scan --localnet` discovers them; one host's banner holds the flag. Fold into VAPT easy recon. |
 | `traceroute` | ❌ unused | Flat docker bridge = 0–1 hops; no routed topology; no gateway resolved. | Same multi-container `labnet`; `traceroute` to another container gives a real (short) path. Accept 1–2 hops, or add a routed sub-network for multi-hop. |
-| `one_gadget` | ❌ unused | No ret2libc challenge (needs a shipped/known libc). | Build a pwn challenge with a **dynamically-linked** binary + a libc leak; `one_gadget` finds the execve one-shot; exploit with `pwntools`. libc is already in the container. |
-| `patchelf` | ❌ unused | Same — needs a libc-swap scenario. | In the ret2libc challenge, ship a specific libc + loader and use `patchelf --set-interpreter/--replace-needed` so the local binary runs against it (realistic HTB-style setup). |
+| `one_gadget` | ✅ exercised | — | **CLOSED.** 07-pwn/hard upgraded to **ret2libc**: leak `puts@libc` → `one_gadget ./libc.so.6` (execve `0xdff8f`) → shell → read flag. Solve verified live (3/3). |
+| `patchelf` | ✅ exercised | — | **CLOSED.** Same challenge ships `libc.so.6` + `ld-linux-x86-64.so.2`; solver runs `patchelf --set-interpreter/--set-rpath` to bind `pwn3` to them. Verified. |
 | `lynis` | ⚠️ compromised | Cat 1 easy **parses a canned `lynis-report.dat`** with grep — the scanner itself is never run. | Run `lynis audit system` live in the lab; pick a control/warning ID that **always** fires in our container (verify determinism), make that the flag. Keeps the report-reading skill, adds real tool use. |
 | `theHarvester` | ❌ unused | Live-internet passive recon; needs API keys / net; not verifiable offline. | Point it at our **local DNS server** (Cat 8) for DNS enumeration mode, or stand up a tiny local source it can scrape; flag = a planted record. If truly infeasible, build a local HTML/email corpus it harvests. |
 | `recon-ng` | ❌ unused | Modules mostly hit live APIs. | Use an offline module (e.g. DNS/record parsing) against our local DNS/whois servers; or a local module source. |
@@ -83,8 +83,8 @@ Legend for tool status:
 ### 07-pwn
 - **easy** ✅ `checksec` `pwntools` `objdump`.
 - **medium** ✅ `nm` `gdb` `pwntools`.
-- **hard** ✅ `ROPgadget` `pwntools` `gdb`.
-- ❌ **`one_gadget`, `patchelf`** unused — *fix: ret2libc challenge (see §0).*
+- **hard** ✅ `ROPgadget` `pwntools` `gdb` `one_gadget` `patchelf` — **upgraded** from ret2win-with-arg to a full **ret2libc**: `checksec` → `patchelf` onto shipped libc → `puts` leak (ROPgadget `pop rdi`) → `one_gadget` execve → shell → read `flag.txt`.
+- ✅ **`one_gadget`, `patchelf`** now exercised (see §0 — CLOSED).
 
 ### 08-osint
 - **easy** ✅ `exiftool`.
@@ -116,7 +116,7 @@ Legend for tool status:
 
 1. **Dockerfile additions** (cheap, unlocks the most): `sudo`, `iproute2`, `iputils-ping`, `openssh-server`, `qpdf`, `poppler-utils`, `upx`, rockyou wordlist. Rebuild once.
 2. ~~**`wpscan`**: add `wordpress`+`mariadb` services to `docker-compose.yml`; build the WordPress challenge.~~ ✅ **DONE** — services added; 03-web/hard upgraded to the WordPress target; solve verified live.
-3. **ret2libc** pwn challenge → exercises `one_gadget` + `patchelf`.
+3. ~~**ret2libc** pwn challenge → exercises `one_gadget` + `patchelf`.~~ ✅ **DONE** — 07-pwn/hard upgraded to ret2libc; `one_gadget` + `patchelf` exercised; solve verified live.
 4. **`pdfcrack`** challenge (needs #1's `qpdf`).
 5. **Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.
 6. **`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.
