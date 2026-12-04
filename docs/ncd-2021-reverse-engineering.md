@@ -52,7 +52,7 @@ Enter the passcode: test
 Wrong! Try again.
 ```
 
-![File type check and test run](images/10-file-and-run.png)
+![File type check and test run](../images/10-file-and-run.png)
 
 <a id="c1-static"></a>
 
@@ -82,7 +82,7 @@ Enter the passcode: anything
 (gdb) x/s $rsi   # Second argument (the expected passcode)
 ```
 
-![GDB session breaking on strcmp](images/11-gdb-session.png)
+![GDB session breaking on strcmp](../images/11-gdb-session.png)
 
 The second argument to `strcmp` contains the expected passcode. Enter it, get the flag.
 
@@ -135,7 +135,7 @@ for i, b in enumerate(encoded):
 print(flag)
 ```
 
-![Python inverse solver](images/12-python-solver.png)
+![Python inverse solver](../images/12-python-solver.png)
 
 <a id="c2-method"></a>
 
@@ -174,14 +174,3 @@ The National Cyber Drill 2021 was a pivotal moment in my security career. Winnin
 ---
 
 📧 irfanmrobin@gmail.com · © 2026 Irfanul Montasir
-
-## 🖼️ Original Pages
-
-<details>
-<summary>View full-page captures</summary>
-
-![Original page 1](images/page-1-full.png)
-
-![Original page 2](images/page-2-full.png)
-
-</details>

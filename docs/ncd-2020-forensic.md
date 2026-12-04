@@ -57,7 +57,7 @@ This writeup covers the **Forensic** section, where I used **Autopsy** for the f
 
 ### 🖼️ Screenshot
 
-![Find the Hidden Treasury](images/01-japanese-file.png)
+![Find the Hidden Treasury](../images/01-japanese-file.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -88,7 +88,7 @@ This writeup covers the **Forensic** section, where I used **Autopsy** for the f
 
 ### 🖼️ Screenshot
 
-![Contraband is Illegal](images/02-email-john-washer.png)
+![Contraband is Illegal](../images/02-email-john-washer.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -118,7 +118,7 @@ John Washer
 
 ### 🖼️ Screenshot
 
-![Evidence is the Final Conclusion… Right?](images/03-keyword-trout.png)
+![Evidence is the Final Conclusion… Right?](../images/03-keyword-trout.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -149,7 +149,7 @@ trout.exe
 
 ### 🖼️ Screenshot
 
-![Shutdown is the Best Policy to Ensure Security](images/04-user-accounts-accessed.png)
+![Shutdown is the Best Policy to Ensure Security](../images/04-user-accounts-accessed.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -179,7 +179,7 @@ trout.exe
 
 ### 🖼️ Screenshot
 
-![SID is a Unique Value… What Do You Think?](images/05-dracula-sid.png)
+![SID is a Unique Value… What Do You Think?](../images/05-dracula-sid.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -209,7 +209,7 @@ S-1-5-21-3166329-3263506726-1320359247-1002
 
 ### 🖼️ Screenshot
 
-![Security is the First Priority](images/06-yahoo-profile.png)
+![Security is the First Priority](../images/06-yahoo-profile.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -239,7 +239,7 @@ incisorman420
 
 ### 🖼️ Screenshot
 
-![Have You Taken Your Breakfast?](images/07-wes-music.png)
+![Have You Taken Your Breakfast?](../images/07-wes-music.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -279,7 +279,7 @@ diff 1.txt 2.txt
 
 ### 🖼️ Screenshot
 
-![Hiding Information is Important for Security](images/08-strings-diff.png)
+![Hiding Information is Important for Security](../images/08-strings-diff.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
@@ -319,7 +319,7 @@ cat cosine.txt
 
 ### 🖼️ Screenshot
 
-![Hidden Museum](images/09-steghide-museum.png)
+![Hidden Museum](../images/09-steghide-museum.png)
 
 <details>
 <summary>🚩 <b>Reveal answer</b></summary>
