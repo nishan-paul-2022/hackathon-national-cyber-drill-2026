@@ -1,7 +1,11 @@
 FROM kalilinux/kali-rolling
 
+COPY --from=ghcr.io/astral-sh/uv:0.13.7 /uv /uvx /usr/local/bin/
+
 ENV DEBIAN_FRONTEND=noninteractive
 ENV GHIDRA_HEADLESS="/usr/share/ghidra/support/analyzeHeadless"
+ENV UV_LINK_MODE=copy
+ENV UV_SYSTEM_PYTHON=1
 
 RUN echo "wireshark-common wireshark-common/install-setuid boolean false" | debconf-set-selections
 
