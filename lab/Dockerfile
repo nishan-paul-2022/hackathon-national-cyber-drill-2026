@@ -48,6 +48,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       netcat-traditional \
     && rm -rf /var/lib/apt/lists/*
 
+RUN ln -sf /usr/lib/python3/dist-packages/Cryptodome /usr/lib/python3/dist-packages/Crypto
+
 RUN git clone --depth 1 https://github.com/volatilityfoundation/volatility3.git /opt/volatility3 \
     && ln -sf /opt/volatility3/vol.py /usr/local/bin/vol \
     && chmod +x /opt/volatility3/vol.py
