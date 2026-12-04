@@ -16,7 +16,7 @@ Legend for tool status:
 | Tool | Status | Why | Fix / workaround to close it |
 |---|---|---|---|
 | `volatility3` (`vol`) | ❌ unused | Needs a real RAM image (100MB+) + kernel-matched ISF; can't be generated in-container (host Azure kernel symbols unavailable); real samples carry no plantable `NCD{}`. | Add a `wordpress`-style **memory service**: fetch a known small Linux sample (e.g. 13Cubed Ubuntu) + its ISF via a `setup.sh`/Dockerfile step; make the flag a *derived artifact* (`NCD2026{<malicious_proc>_<pid>}`) that vol3 output reveals. One-time: I analyze the sample to fix the answer. Alternative: build our own dump+ISF from a stock Debian kernel we install with `dwarf2json`. |
-| `wpscan` | ❌ unused | No PHP/MySQL in the Kali container → no WordPress to scan. | Add a real **`wordpress` + `mariadb` service** to `docker-compose.yml` (official images) on `labnet`; wpscan enumerates it. Flag = planted post/user/plugin version wpscan surfaces. Fully self-contained. |
+| `wpscan` | ✅ exercised | — | **CLOSED.** `wordpress` + `wp-db` services added to `docker-compose.yml`; `./lab.sh wp` provisions them (weak editor `blogadmin:sunshine`, flag in a private post). Folded into **03-web/hard**: wpscan user-enum → hydra on `wp-login.php` → login → read private post. Solve verified live. |
 | `pdfcrack` | ❌ unused | No PDF-encryption tool (`qpdf`/`pdftk`/`mutool`) present to build a protected PDF target. | Add `qpdf` to the Dockerfile; create a password-protected PDF; `pdfcrack` recovers the password (= or reveals the flag). Fold into Misc/Stego medium alongside `fcrackzip`. |
 | `arp-scan` | ❌ unused | Single container, flat bridge, and `ip`/`iproute2` missing → no L2 hosts to discover. | Add `iproute2` + 2–3 tiny service containers on `labnet`; `arp-scan --localnet` discovers them; one host's banner holds the flag. Fold into VAPT easy recon. |
 | `traceroute` | ❌ unused | Flat docker bridge = 0–1 hops; no routed topology; no gateway resolved. | Same multi-container `labnet`; `traceroute` to another container gives a real (short) path. Accept 1–2 hops, or add a routed sub-network for multi-hop. |
@@ -59,8 +59,8 @@ Legend for tool status:
 ### 03-web
 - **easy** ✅ `whatweb` `nikto` `gobuster` `ffuf` `httpx` `curl`. Note: lab's `httpx` is the **Python HTTP-client CLI**, not ProjectDiscovery's scanner — used curl-style (clarify, not a defect).
 - **medium** ✅ `nmap` `sqlmap` `curl`.
-- **hard** ✅ `ffuf` `hydra` `curl`.
-- ❌ **`wpscan`** has no target (see §0). Not-installed web tools that would widen coverage: `nuclei`, `feroxbuster`, `dirb`, `wfuzz`, `commix`, `XSStrike` — *fix: add desired ones to Dockerfile and build matching challenges (e.g. `commix` for the injection box, `nuclei` templates vs the Flask apps).* 
+- **hard** ✅ `wpscan` `hydra` `curl` — **upgraded** from the Flask brute form to a real WordPress target: wpscan user-enum → hydra on `wp-login.php` → login → read private post (`./lab.sh wp` to start). `ffuf` still covered in 03-web/easy.
+- ✅ **`wpscan`** now has a target (see §0 — CLOSED). Not-installed web tools that would widen coverage: `nuclei`, `feroxbuster`, `dirb`, `wfuzz`, `commix`, `XSStrike` — *fix: add desired ones to Dockerfile and build matching challenges (e.g. `commix` for the injection box, `nuclei` templates vs the Flask apps).* 
 
 ### 04-networking
 - **easy** ✅ `capinfos` `tshark` `tcpdump`.
@@ -115,7 +115,7 @@ Legend for tool status:
 ## 3. Priority order to reach zero limitations
 
 1. **Dockerfile additions** (cheap, unlocks the most): `sudo`, `iproute2`, `iputils-ping`, `openssh-server`, `qpdf`, `poppler-utils`, `upx`, rockyou wordlist. Rebuild once.
-2. **`wpscan`**: add `wordpress`+`mariadb` services to `docker-compose.yml`; build the WordPress challenge.
+2. ~~**`wpscan`**: add `wordpress`+`mariadb` services to `docker-compose.yml`; build the WordPress challenge.~~ ✅ **DONE** — services added; 03-web/hard upgraded to the WordPress target; solve verified live.
 3. **ret2libc** pwn challenge → exercises `one_gadget` + `patchelf`.
 4. **`pdfcrack`** challenge (needs #1's `qpdf`).
 5. **Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.

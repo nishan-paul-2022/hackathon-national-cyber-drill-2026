@@ -1,25 +1,34 @@
 # 🌐 Web Exploitation — Hard: "Brute & Bypass"
 
-> 🔴 **Difficulty:** Hard · 🏷️ `ffuf` `hydra` `curl` `user-enum` `brute-force`
+> 🔴 **Difficulty:** Hard · 🏷️ `wpscan` `hydra` `curl` `wordpress` `user-enum` `brute-force`
 
 ## Scenario
 
-The Acme Ops portal has a login form that leaks whether a username exists
-(it answers `Unknown user` for bad names, `Invalid password` for real ones).
-Enumerate the valid account, brute-force its password, and log in to read the
-ops token.
+Sayfsec Corp stood up a WordPress blog and left it exposed. WordPress happily
+leaks its author accounts, and one of them — a blog editor — picked a laughably
+weak password. Enumerate the users, brute-force the weak account, log in, and
+read the **private** post the team thought no one else could see.
 
 ## Provided
 
-- `app.py` — the target web application (Flask login)
-- `start-site.sh` — launches it on `http://127.0.0.1:5000` inside the lab
-- `users.txt` — candidate usernames
-- `passwords.txt` — candidate passwords
+- `passwords.txt` — candidate passwords for the brute-force
+
+The target itself runs **inside the lab** as a real WordPress site. Bring it up
+with:
+
+```bash
+./lab/lab.sh wp      # starts + provisions WordPress (target: http://wordpress)
+```
+
+It is reachable as `http://wordpress` from inside the Kali box (and on the host
+at `http://127.0.0.1:8080`).
 
 ## Task
 
-1. Use the username oracle to find the valid account.
-2. Brute-force that account's password.
-3. Log in with the recovered credentials and read the ops token.
+1. Fingerprint and enumerate the site's users with **wpscan**.
+2. Brute-force the weak editor account's password (**hydra** against the
+   WordPress login form).
+3. Log in with the recovered credentials and read the **private** post — it
+   holds the flag.
 
-**Flag:** the ops token shown after login (`NCD2026{...}`)
+**Flag:** the value hidden in the private post (`NCD2026{...}`)
