@@ -1,0 +1,124 @@
+# Problem / Solution — Known Limitations & Fix Plan
+
+> Working doc. Goal: **zero limitations.** Where hardware/tooling blocks the ideal
+> challenge, the fix column says how to work around it so the skill is still
+> tested **and every installed tool is genuinely exercised**. Not for the README.
+
+Legend for tool status:
+- ✅ exercised — the tool is actually run in the solve path and verified.
+- ⚠️ compromised — a challenge exists but the tool/skill is not fully/really exercised.
+- ❌ unused — installed in the lab but no challenge touches it.
+
+---
+
+## 0. Master tool-coverage gaps (installed but not truly tested)
+
+| Tool | Status | Why | Fix / workaround to close it |
+|---|---|---|---|
+| `volatility3` (`vol`) | ❌ unused | Needs a real RAM image (100MB+) + kernel-matched ISF; can't be generated in-container (host Azure kernel symbols unavailable); real samples carry no plantable `NCD{}`. | Add a `wordpress`-style **memory service**: fetch a known small Linux sample (e.g. 13Cubed Ubuntu) + its ISF via a `setup.sh`/Dockerfile step; make the flag a *derived artifact* (`NCD2026{<malicious_proc>_<pid>}`) that vol3 output reveals. One-time: I analyze the sample to fix the answer. Alternative: build our own dump+ISF from a stock Debian kernel we install with `dwarf2json`. |
+| `wpscan` | ❌ unused | No PHP/MySQL in the Kali container → no WordPress to scan. | Add a real **`wordpress` + `mariadb` service** to `docker-compose.yml` (official images) on `labnet`; wpscan enumerates it. Flag = planted post/user/plugin version wpscan surfaces. Fully self-contained. |
+| `pdfcrack` | ❌ unused | No PDF-encryption tool (`qpdf`/`pdftk`/`mutool`) present to build a protected PDF target. | Add `qpdf` to the Dockerfile; create a password-protected PDF; `pdfcrack` recovers the password (= or reveals the flag). Fold into Misc/Stego medium alongside `fcrackzip`. |
+| `arp-scan` | ❌ unused | Single container, flat bridge, and `ip`/`iproute2` missing → no L2 hosts to discover. | Add `iproute2` + 2–3 tiny service containers on `labnet`; `arp-scan --localnet` discovers them; one host's banner holds the flag. Fold into VAPT easy recon. |
+| `traceroute` | ❌ unused | Flat docker bridge = 0–1 hops; no routed topology; no gateway resolved. | Same multi-container `labnet`; `traceroute` to another container gives a real (short) path. Accept 1–2 hops, or add a routed sub-network for multi-hop. |
+| `one_gadget` | ❌ unused | No ret2libc challenge (needs a shipped/known libc). | Build a pwn challenge with a **dynamically-linked** binary + a libc leak; `one_gadget` finds the execve one-shot; exploit with `pwntools`. libc is already in the container. |
+| `patchelf` | ❌ unused | Same — needs a libc-swap scenario. | In the ret2libc challenge, ship a specific libc + loader and use `patchelf --set-interpreter/--replace-needed` so the local binary runs against it (realistic HTB-style setup). |
+| `lynis` | ⚠️ compromised | Cat 1 easy **parses a canned `lynis-report.dat`** with grep — the scanner itself is never run. | Run `lynis audit system` live in the lab; pick a control/warning ID that **always** fires in our container (verify determinism), make that the flag. Keeps the report-reading skill, adds real tool use. |
+| `theHarvester` | ❌ unused | Live-internet passive recon; needs API keys / net; not verifiable offline. | Point it at our **local DNS server** (Cat 8) for DNS enumeration mode, or stand up a tiny local source it can scrape; flag = a planted record. If truly infeasible, build a local HTML/email corpus it harvests. |
+| `recon-ng` | ❌ unused | Modules mostly hit live APIs. | Use an offline module (e.g. DNS/record parsing) against our local DNS/whois servers; or a local module source. |
+| `holehe` / `sherlock` | ❌ unused | Check **real** accounts on real sites → can't self-contain and unethical to demo against actual identities. | Hardest to close honestly. Option: run against a few **local mock profile pages** (static HTTP) so the tool's logic is exercised without touching real people. Else: accept as live-engagement-only (document). |
+
+---
+
+## 1. Environment constraints that forced workarounds
+
+| Constraint | Impact | Fix |
+|---|---|---|
+| `sudo` not installed | VAPT privesc can't use sudo-misconfig vector (used SUID PATH-hijack instead). | Add `sudo` to Dockerfile; add a second privesc challenge (sudo `NOPASSWD` GTFOBin). Both vectors = more skill coverage. |
+| `ping` (iputils) not installed | VAPT medium had to use `host` instead of `ping` for the injection feature. | Add `iputils-ping`; the ping-based tool is the more classic command-injection target. |
+| `iproute2` (`ip`) not installed | No interface/route introspection; breaks `arp-scan`/`traceroute` setup. | Add `iproute2` to Dockerfile. |
+| `sshd` not installed | No real SSH service → VAPT foothold is web-only; no SSH brute/known-creds stage. | Add `openssh-server`; enables a realistic SSH foothold (hydra against SSH, then privesc). |
+| No `rockyou.txt` | Crypto/Misc cracking uses small shipped wordlists (less realistic). | Install `wordlists`/`seclists` rockyou (or symlink) so cracks feel real. |
+| No PDF-encryption / `pdftotext` | pdfcrack has no target; can't render PDF text. | Add `qpdf` + `poppler-utils`. |
+| `zeek` uninstallable (libc6 conflict) | Dropped during setup; no Zeek-based network IR. | Pin a compatible Zeek build or use a container image for Zeek as a `labnet` service; otherwise `tshark`+`chainsaw` cover it (documented earlier). |
+| Flat docker bridge, 1 host | No multi-host recon (arp-scan/traceroute), no lateral movement. | Add service containers to `labnet` (see above). |
+
+---
+
+## 2. Per problem–solution pair
+
+### 01-grc
+- **easy** ⚠️ — parses a canned `lynis-report.dat`; `lynis` scanner not run. *Fix: run `lynis audit system` live (see §0).*
+- **medium** ✅ `oscap` run for real.
+- **hard** ✅ `7z` `jq` `rsync` `openssl` all run.
+
+### 02-forensics
+- **easy** ✅ `file` `binwalk` `foremost` `strings`. Note: `foremost` only carves at 512-byte boundaries — the artifact was aligned deliberately (build-time only, not a solver limitation).
+- **medium** ✅ `ewf-tools` `dc3dd` `sleuthkit` `testdisk`(`/list`) `bulk_extractor`. Note: no `sfdisk`/`fdisk` → MBR was hand-written at build time (does not affect solving).
+- **hard** ✅ `lsof` `psmisc` `plaso`. ❌ **`volatility3` was meant to live here** and does not — see §0 (biggest single gap).
+
+### 03-web
+- **easy** ✅ `whatweb` `nikto` `gobuster` `ffuf` `httpx` `curl`. Note: lab's `httpx` is the **Python HTTP-client CLI**, not ProjectDiscovery's scanner — used curl-style (clarify, not a defect).
+- **medium** ✅ `nmap` `sqlmap` `curl`.
+- **hard** ✅ `ffuf` `hydra` `curl`.
+- ❌ **`wpscan`** has no target (see §0). Not-installed web tools that would widen coverage: `nuclei`, `feroxbuster`, `dirb`, `wfuzz`, `commix`, `XSStrike` — *fix: add desired ones to Dockerfile and build matching challenges (e.g. `commix` for the injection box, `nuclei` templates vs the Flask apps).* 
+
+### 04-networking
+- **easy** ✅ `capinfos` `tshark` `tcpdump`.
+- **medium** ✅ `mergecap` `editcap` `tshark` `scapy` `base32`.
+- **hard** ✅ `nmap` `nc` `socat`.
+- ❌ **`arp-scan`, `traceroute`** unusable here (see §0/§1). Not installed: `masscan`, `netdiscover`, `mtr`, `tcpflow`, `ngrep`, `zeek` — *fix: add the wanted ones + multi-host `labnet`.*
+
+### 05-crypto
+- **easy** ✅ `hashid` `john` `hashcat` (small shipped wordlist — see §1 rockyou).
+- **medium** ✅ `rsactftool` `openssl` (also fixed the broken `rsactftool` wrapper in the Dockerfile).
+- **hard** ✅ `pycryptodome` `sympy`.
+- Minor: `gmpy2` import fails (not needed); `factor` unused.
+
+### 06-reversing
+- **easy** ✅ `file` `strings`.
+- **medium** ✅ `radare2` `objdump`.
+- **hard** ✅ `gdb`/`pwndbg` + `ghidra` (headless needs **Java** post-scripts here, not Python — handled).
+- Unused RE tools: `ltrace`/`strace` (dynamic tracing), `readelf`. `nm` is used in pwn. Not installed: `rizin`, `upx` — *fix: add a `ltrace`/`strace` runtime-analysis challenge and a UPX-packed binary (install `upx`).*
+
+### 07-pwn
+- **easy** ✅ `checksec` `pwntools` `objdump`.
+- **medium** ✅ `nm` `gdb` `pwntools`.
+- **hard** ✅ `ROPgadget` `pwntools` `gdb`.
+- ❌ **`one_gadget`, `patchelf`** unused — *fix: ret2libc challenge (see §0).*
+
+### 08-osint
+- **easy** ✅ `exiftool`.
+- **medium** ✅ `dig` `nslookup` `host` `dnsrecon` (local DNS server).
+- **hard** ✅ `whois` (local whois server).
+- ❌ **`theHarvester` `holehe` `sherlock` `recon-ng`** unused (see §0).
+
+### 09-ir
+- **easy** ✅ `jq`.
+- **medium** ✅ `chainsaw` (search over JSON) + `base64`. Note: no way to generate real `.evtx` on Linux, so `chainsaw hunt` with Sigma over EVTX isn't shown — only `search` over JSON. *Fix: ship a couple of small public sample `.evtx` files + a Sigma ruleset so `chainsaw hunt` is exercised too.*
+- **hard** ✅ `auditd`/`ausearch`.
+- ❌ **`volatility3`** (see §0) — IR is its natural home.
+
+### 10-vapt
+- **easy** ✅ `nmap` `hping3` `nc`.
+- **medium** ✅ `curl` (command injection). Used `host` not `ping` (§1).
+- **hard** ✅ `linpeas` + SUID PATH-hijack. Used SUID not sudo (§1), web foothold not SSH (§1).
+- ❌ `arp-scan`/`traceroute` (§0/§1).
+
+### 11-misc
+- **easy** ✅ `base64` `base32` `tr`(rot13) + CyberChef service.
+- **medium** ✅ `fcrackzip`.
+- **hard** ✅ `stegseek` `steghide` `zsteg`.
+- ❌ **`pdfcrack`** no target (§0). Not installed: `outguess`, `zbarimg`, `qrencode` — *fix: add for a QR/outguess stego variant.*
+
+---
+
+## 3. Priority order to reach zero limitations
+
+1. **Dockerfile additions** (cheap, unlocks the most): `sudo`, `iproute2`, `iputils-ping`, `openssh-server`, `qpdf`, `poppler-utils`, `upx`, rockyou wordlist. Rebuild once.
+2. **`wpscan`**: add `wordpress`+`mariadb` services to `docker-compose.yml`; build the WordPress challenge.
+3. **ret2libc** pwn challenge → exercises `one_gadget` + `patchelf`.
+4. **`pdfcrack`** challenge (needs #1's `qpdf`).
+5. **Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.
+6. **`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.
+7. **`lynis`** run-live variant; **`chainsaw hunt`** EVTX variant; **`ltrace`/`strace`** + **UPX** RE variant.
+8. **`theHarvester`/`recon-ng`/`holehe`/`sherlock`**: local mock sources (hardest; close last).
