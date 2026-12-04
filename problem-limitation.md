@@ -15,7 +15,7 @@ Legend for tool status:
 
 | Tool | Status | Why | Fix / workaround to close it |
 |---|---|---|---|
-| `volatility3` (`vol`) | ❌ unused | Needs a real RAM image (100MB+) + kernel-matched ISF; can't be generated in-container (host Azure kernel symbols unavailable); real samples carry no plantable `NCD{}`. | Add a `wordpress`-style **memory service**: fetch a known small Linux sample (e.g. 13Cubed Ubuntu) + its ISF via a `setup.sh`/Dockerfile step; make the flag a *derived artifact* (`NCD2026{<malicious_proc>_<pid>}`) that vol3 output reveals. One-time: I analyze the sample to fix the answer. Alternative: build our own dump+ISF from a stock Debian kernel we install with `dwarf2json`. |
+| `volatility3` (`vol`) | ✅ exercised | — | **CLOSED.** Built our own dump+ISF: QEMU-booted a Debian 6.1.0-57-cloud VM, planted a real flag in a process env, dumped 256 MB RAM (`pmemsave` via QMP), built the ISF with `dwarf2json` from the matching kernel debug symbols. Folded into **02-forensics/hard** Part B: `linux.pslist`→`linux.psaux`→`linux.envars` recovers `C2_TOKEN`. Ships `mem.raw.xz` (47 MB) + `*.json.xz` ISF (1.7 MB). Solve verified live. |
 | `wpscan` | ✅ exercised | — | **CLOSED.** `wordpress` + `wp-db` services added to `docker-compose.yml`; `./lab.sh wp` provisions them (weak editor `blogadmin:sunshine`, flag in a private post). Folded into **03-web/hard**: wpscan user-enum → hydra on `wp-login.php` → login → read private post. Solve verified live. |
 | `pdfcrack` | ✅ exercised | — | **CLOSED.** 11-misc/medium chained: `fcrackzip` opens `secret.zip` → `secret.pdf` (RC4/R2, built with `qpdf --allow-weak-crypto`) → `pdfcrack -w` recovers the user password → `pdftotext -upw` reads the flag. Solve verified live. |
 | `arp-scan` | ✅ exercised | — | **CLOSED.** Added `reconnet` (10.13.37.0/24) with a router + two hosts; `./lab.sh recon` starts them. 10-vapt/easy: `arp-scan -I eth1 --localnet` discovers the segment incl. the router. Verified live. |
@@ -54,7 +54,7 @@ Legend for tool status:
 ### 02-forensics
 - **easy** ✅ `file` `binwalk` `foremost` `strings`. Note: `foremost` only carves at 512-byte boundaries — the artifact was aligned deliberately (build-time only, not a solver limitation).
 - **medium** ✅ `ewf-tools` `dc3dd` `sleuthkit` `testdisk`(`/list`) `bulk_extractor`. Note: no `sfdisk`/`fdisk` → MBR was hand-written at build time (does not affect solving).
-- **hard** ✅ `lsof` `psmisc` `plaso`. ❌ **`volatility3` was meant to live here** and does not — see §0 (biggest single gap).
+- **hard** ✅ `lsof` `psmisc` `plaso` `volatility3` — **upgraded**: Part A unchanged (live triage → deleted-fd payload), new Part B ships a 256 MB RAM capture + ISF; vol3 (`pslist`/`psaux`/`envars`) carves the beacon's C2 token (see §0 — CLOSED).
 
 ### 03-web
 - **easy** ✅ `whatweb` `nikto` `gobuster` `ffuf` `httpx` `curl`. Note: lab's `httpx` is the **Python HTTP-client CLI**, not ProjectDiscovery's scanner — used curl-style (clarify, not a defect).
@@ -96,7 +96,7 @@ Legend for tool status:
 - **easy** ✅ `jq`.
 - **medium** ✅ `chainsaw` (search over JSON) + `base64`. Note: no way to generate real `.evtx` on Linux, so `chainsaw hunt` with Sigma over EVTX isn't shown — only `search` over JSON. *Fix: ship a couple of small public sample `.evtx` files + a Sigma ruleset so `chainsaw hunt` is exercised too.*
 - **hard** ✅ `auditd`/`ausearch`.
-- ❌ **`volatility3`** (see §0) — IR is its natural home.
+- `volatility3` is now exercised in **02-forensics/hard** Part B (see §0 — CLOSED).
 
 ### 10-vapt
 - **easy** ✅ `arp-scan` `traceroute` `nmap` `hping3` `nc` — **upgraded** from localhost socat to a routed topology (`reconnet` + `dmznet`): arp-scan discovers the segment → banner pointer → route + 2-hop traceroute to the DMZ maint host → banner flag.
@@ -119,6 +119,6 @@ Legend for tool status:
 3. ~~**ret2libc** pwn challenge → exercises `one_gadget` + `patchelf`.~~ ✅ **DONE** — 07-pwn/hard upgraded to ret2libc; `one_gadget` + `patchelf` exercised; solve verified live.
 4. ~~**`pdfcrack`** challenge (needs #1's `qpdf`).~~ ✅ **DONE** — folded into 11-misc/medium (fcrackzip → pdfcrack chain); solve verified live.
 5. ~~**Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.~~ ✅ **DONE** — routed `reconnet`/`dmznet` topology + router; 10-vapt/easy upgraded; arp-scan + 2-hop traceroute verified live.
-6. **`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.
+6. ~~**`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.~~ ✅ **DONE** — built our own QEMU dump + `dwarf2json` ISF with a *real planted flag*; folded into 02-forensics/hard Part B; solve verified live.
 7. **`lynis`** run-live variant; **`chainsaw hunt`** EVTX variant; **`ltrace`/`strace`** + **UPX** RE variant.
 8. **`theHarvester`/`recon-ng`/`holehe`/`sherlock`**: local mock sources (hardest; close last).

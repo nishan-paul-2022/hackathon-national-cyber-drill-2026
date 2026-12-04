@@ -1,6 +1,9 @@
 # Solution — 02-forensics / hard
 
-**Given to you:** `problem/02-forensics/hard/` → `problem.md`, `start-scenario.sh`, `auth.log`
+**Given to you:** `problem/02-forensics/hard/` → `problem.md`, `start-scenario.sh`, `auth.log`, `mem.raw.xz`, `debian-6.1.0-57-cloud-amd64.json.xz`
+
+> This challenge has two parts: **Part A** (live triage → Flag 1) below, then
+> **Part B** (memory forensics with Volatility 3 → Flag 2) at the end.
 
 ### Step 1 — Copy the provided files into the lab working area
 
@@ -109,8 +112,100 @@ job running `/root/.implant`.
 pkill -x kworkerd
 ```
 
-### Flag
+### Flag 1 (Part A)
 
 ```
 NCD2026{fd_h3ld_t0_d3l3t3d_r3c0v3ry}
+```
+
+---
+
+## Part B — memory forensics with Volatility 3
+
+The responder's RAM capture is `mem.raw.xz`, with its matching symbol table
+`debian-6.1.0-57-cloud-amd64.json.xz`.
+
+### Step 10 — Copy the memory artifacts into the lab and decompress the image
+
+**Command**
+```bash
+cp problem/02-forensics/hard/mem.raw.xz \
+   problem/02-forensics/hard/debian-6.1.0-57-cloud-amd64.json.xz \
+   lab/workspace/mem/      # (mkdir -p lab/workspace/mem first)
+./lab/lab.sh shell
+cd ~/workspace/mem
+xz -dk mem.raw.xz          # -> mem.raw (256 MiB); keep the .xz
+```
+
+### Step 11 — Install the ISF so Volatility 3 can match the kernel
+
+Volatility 3 finds Linux symbol tables under its `symbols/linux/` directory.
+Drop the provided ISF there (it reads `.json.xz` directly — no need to unpack):
+
+**Command**
+```bash
+SYM=$(python3 -c 'import volatility3,os;print(os.path.join(os.path.dirname(volatility3.__file__),"symbols","linux"))')
+mkdir -p "$SYM"
+cp debian-6.1.0-57-cloud-amd64.json.xz "$SYM"/
+```
+
+### Step 12 — Confirm the kernel banner matches
+
+**Command**
+```bash
+vol -f mem.raw banners.Banners
+```
+
+**Expected output**
+```
+... Linux version 6.1.0-57-cloud-amd64 ... Debian 6.1.192-3 (2026-11-26)
+```
+A matching banner means the ISF lines up with the captured kernel.
+
+### Step 13 — List processes and spot the beacon (linux.pslist)
+
+**Command**
+```bash
+vol -f mem.raw linux.pslist
+```
+
+**Expected output (trimmed)**
+```
+PID   PPID  COMM          UID
+...
+413   1     sysupdated    0
+```
+`sysupdated` — a root process parented to init, masquerading as a system updater.
+That's the implant's beacon.
+
+### Step 14 — Inspect its command line (linux.psaux)
+
+**Command**
+```bash
+vol -f mem.raw linux.psaux | grep -i sysupdated
+```
+
+**Expected output**
+```
+413   1   sysupdated   /usr/local/bin/sysupdated 2147483
+```
+
+### Step 15 — Dump its environment and read the C2 token (linux.envars)
+
+**Command**
+```bash
+vol -f mem.raw linux.envars | grep -iE 'sysupdated|C2_TOKEN'
+```
+
+**Expected output**
+```
+413   1   sysupdated   C2_TOKEN   NCD2026{v0l3_c4rv3d_th3_c2_t0k3n}
+```
+The beacon kept its C2 token in an environment variable — recovered straight
+from RAM.
+
+### Flag 2 (Part B)
+
+```
+NCD2026{v0l3_c4rv3d_th3_c2_t0k3n}
 ```
