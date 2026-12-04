@@ -18,8 +18,9 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 | Name | Email |
 | :--- | :--- |
 | **Jahid Hasan Sojib** | [jsajeeb12@gmail.com](mailto:jsajeeb12@gmail.com) |
-| **Sanjana Islam** | [sanjanaislam0307@gmail.com](mailto:sanjanaislam0307@gmail.com) |
+| **Ovishek Pal** | [palovishek@gmail.com](mailto:palovishek@gmail.com) |
 | **Nishan Paul** | [engineerfortoday@gmail.com](mailto:engineerfortoday@gmail.com) |
+| **Sanjana Islam** | [sanjanaislam0307@gmail.com](mailto:sanjanaislam0307@gmail.com) |
 
 ---
 
