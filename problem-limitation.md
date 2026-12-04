@@ -22,7 +22,7 @@ Legend for tool status:
 | `traceroute` | ✅ exercised | — | **CLOSED.** Added `dmznet` (10.13.38.0/24) behind a forwarding router container; after adding a route, `traceroute` to the DMZ maint host is a real **2-hop** path (router → host). Verified live. |
 | `one_gadget` | ✅ exercised | — | **CLOSED.** 07-pwn/hard upgraded to **ret2libc**: leak `puts@libc` → `one_gadget ./libc.so.6` (execve `0xdff8f`) → shell → read flag. Solve verified live (3/3). |
 | `patchelf` | ✅ exercised | — | **CLOSED.** Same challenge ships `libc.so.6` + `ld-linux-x86-64.so.2`; solver runs `patchelf --set-interpreter/--set-rpath` to bind `pwn3` to them. Verified. |
-| `lynis` | ⚠️ compromised | Cat 1 easy **parses a canned `lynis-report.dat`** with grep — the scanner itself is never run. | Run `lynis audit system` live in the lab; pick a control/warning ID that **always** fires in our container (verify determinism), make that the flag. Keeps the report-reading skill, adds real tool use. |
+| `lynis` | ✅ exercised | — | **CLOSED.** 01-grc/easy now runs `lynis audit system` live; the deterministic warning `LOGG-2138` (klogd not running in a container) is the flag. Canned `.dat` removed. Verified across two runs. |
 | `theHarvester` | ❌ unused | Live-internet passive recon; needs API keys / net; not verifiable offline. | Point it at our **local DNS server** (Cat 8) for DNS enumeration mode, or stand up a tiny local source it can scrape; flag = a planted record. If truly infeasible, build a local HTML/email corpus it harvests. |
 | `recon-ng` | ❌ unused | Modules mostly hit live APIs. | Use an offline module (e.g. DNS/record parsing) against our local DNS/whois servers; or a local module source. |
 | `holehe` / `sherlock` | ❌ unused | Check **real** accounts on real sites → can't self-contain and unethical to demo against actual identities. | Hardest to close honestly. Option: run against a few **local mock profile pages** (static HTTP) so the tool's logic is exercised without touching real people. Else: accept as live-engagement-only (document). |
@@ -47,7 +47,7 @@ Legend for tool status:
 ## 2. Per problem–solution pair
 
 ### 01-grc
-- **easy** ⚠️ — parses a canned `lynis-report.dat`; `lynis` scanner not run. *Fix: run `lynis audit system` live (see §0).*
+- **easy** ✅ `lynis` — **upgraded**: runs `lynis audit system` live; flag is the deterministic warning test ID `LOGG-2138` (see §0 — CLOSED).
 - **medium** ✅ `oscap` run for real.
 - **hard** ✅ `7z` `jq` `rsync` `openssl` all run.
 
@@ -75,10 +75,10 @@ Legend for tool status:
 - Minor: `gmpy2` import fails (not needed); `factor` unused.
 
 ### 06-reversing
-- **easy** ✅ `file` `strings`.
+- **easy** ✅ `file` `strings` `upx` `ltrace` — **upgraded** to "Packed & Traced": `crackme1` is now UPX-packed → `upx -d` → recover the password via `strings` on the unpacked binary or `ltrace` on the `strcmp`; flag is XOR-decoded at runtime (never in strings).
 - **medium** ✅ `radare2` `objdump`.
 - **hard** ✅ `gdb`/`pwndbg` + `ghidra` (headless needs **Java** post-scripts here, not Python — handled).
-- Unused RE tools: `ltrace`/`strace` (dynamic tracing), `readelf`. `nm` is used in pwn. Not installed: `rizin`, `upx` — *fix: add a `ltrace`/`strace` runtime-analysis challenge and a UPX-packed binary (install `upx`).*
+- `ltrace` and `upx` now exercised in 06-reversing/easy (see above — CLOSED). `strace` would work the same way (syscall-level); `readelf` still unused. Not installed: `rizin`.
 
 ### 07-pwn
 - **easy** ✅ `checksec` `pwntools` `objdump`.
@@ -94,7 +94,7 @@ Legend for tool status:
 
 ### 09-ir
 - **easy** ✅ `jq`.
-- **medium** ✅ `chainsaw` (search over JSON) + `base64`. Note: no way to generate real `.evtx` on Linux, so `chainsaw hunt` with Sigma over EVTX isn't shown — only `search` over JSON. *Fix: ship a couple of small public sample `.evtx` files + a Sigma ruleset so `chainsaw hunt` is exercised too.*
+- **medium** ✅ `chainsaw` (search **and hunt**) + `sigma` + `base64` — **upgraded**: Part 1 unchanged (`chainsaw search` over JSON → decode → flag); new Part 2 ships a real Sysmon `.evtx` (public `EVTX-ATTACK-SAMPLES`) + a Sigma rule, and `chainsaw hunt` (bundled Sigma→EVTX mapping) fires on the `cmd.exe` shell. Verified live. (This build only wires Sigma hunting to `kind: evtx`, so the EVTX sample is required — JSON+Sigma isn't supported.)
 - **hard** ✅ `auditd`/`ausearch`.
 - `volatility3` is now exercised in **02-forensics/hard** Part B (see §0 — CLOSED).
 
@@ -120,5 +120,5 @@ Legend for tool status:
 4. ~~**`pdfcrack`** challenge (needs #1's `qpdf`).~~ ✅ **DONE** — folded into 11-misc/medium (fcrackzip → pdfcrack chain); solve verified live.
 5. ~~**Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.~~ ✅ **DONE** — routed `reconnet`/`dmznet` topology + router; 10-vapt/easy upgraded; arp-scan + 2-hop traceroute verified live.
 6. ~~**`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.~~ ✅ **DONE** — built our own QEMU dump + `dwarf2json` ISF with a *real planted flag*; folded into 02-forensics/hard Part B; solve verified live.
-7. **`lynis`** run-live variant; **`chainsaw hunt`** EVTX variant; **`ltrace`/`strace`** + **UPX** RE variant.
+7. ~~**`lynis`** run-live variant; **`chainsaw hunt`** EVTX variant; **`ltrace`/`strace`** + **UPX** RE variant.~~ ✅ **DONE** — lynis live (01-grc/easy), chainsaw hunt over EVTX (09-ir/medium), UPX+ltrace (06-reversing/easy); all verified live.
 8. **`theHarvester`/`recon-ng`/`holehe`/`sherlock`**: local mock sources (hardest; close last).
