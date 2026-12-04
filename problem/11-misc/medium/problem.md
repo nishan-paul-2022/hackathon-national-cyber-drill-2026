@@ -1,21 +1,23 @@
 # 🎭 Misc / Stego — Medium: "Cracked Open"
 
-> 🟠 **Difficulty:** Medium · 🏷️ `fcrackzip` `zip` `wordlist` `password-crack`
+> 🟠 **Difficulty:** Medium · 🏷️ `fcrackzip` `pdfcrack` `qpdf` `pdftotext` `zip` `wordlist`
 
 ## Scenario
 
 A password-protected ZIP was recovered, along with a short candidate wordlist.
-The password is weak and in the list — crack it, open the archive, and read the flag.
+Crack the ZIP open and you'll find a **password-protected PDF** inside — crack
+that too. The flag is written on the page of the PDF. Both passwords are weak
+and sitting in the wordlist.
 
 ## Provided
 
-- `secret.zip` — a password-protected archive containing `flag.txt`
-- `wordlist.txt` — candidate passwords
+- `secret.zip` — a password-protected archive containing `secret.pdf`
+- `wordlist.txt` — candidate passwords (for both the ZIP and the PDF)
 
 ## Task
 
-1. Dictionary-crack the ZIP password.
-2. Extract the archive with the recovered password.
-3. Read `flag.txt`.
+1. Dictionary-crack the ZIP password (`fcrackzip`) and extract `secret.pdf`.
+2. Dictionary-crack the PDF's user password (`pdfcrack`).
+3. Open the PDF with the recovered password and read the flag (`pdftotext`).
 
-**Flag:** the contents of `flag.txt` (`NCD2026{...}`)
+**Flag:** the text on the PDF page (`NCD2026{...}`)

@@ -33,32 +33,57 @@ PASSWORD FOUND!!!!: pw == sunsh1ne2026
 `-D` = dictionary mode, `-p` = wordlist, `-u` = verify by actually unzipping
 (filters out false positives).
 
-### Step 4 — Extract the archive with the password
+### Step 4 — Extract the archive (reveals a PDF, not the flag)
 
 **Command**
 ```bash
 unzip -o -P 'sunsh1ne2026' secret.zip
+file secret.pdf
 ```
 
 **Expected output**
 ```
-inflating: flag.txt
+inflating: secret.pdf
+secret.pdf: PDF document, version 1.4 (password protected)
+```
+Reading it now fails — it's encrypted:
+```bash
+pdftotext secret.pdf -
+# Command Line Error: Incorrect password
 ```
 
-### Step 5 — Read the flag
+### Step 5 — Dictionary-crack the PDF password (pdfcrack)
 
 **Command**
 ```bash
-cat flag.txt
+pdfcrack -w wordlist.txt secret.pdf
+```
+
+**Expected output (trimmed)**
+```
+Security Handler: Standard
+R: 2
+Length: 40
+found user-password: 'autumn2026'
+```
+`-w` runs pdfcrack in wordlist mode against the PDF's standard-security handler.
+
+### Step 6 — Open the PDF with the recovered password and read the flag
+
+**Command**
+```bash
+pdftotext -upw 'autumn2026' secret.pdf -
 ```
 
 **Expected output**
 ```
-NCD2026{z1p_cr4ck3d_0p3n}
+NCD2026{pdfcr4ck_f0und_th3_p4ss}
 ```
+(`-upw` passes the user password. You can also strip the encryption with
+`qpdf --password=autumn2026 --decrypt secret.pdf clear.pdf` and read `clear.pdf`.)
 
 ### Flag
 
 ```
-NCD2026{z1p_cr4ck3d_0p3n}
+NCD2026{pdfcr4ck_f0und_th3_p4ss}
 ```

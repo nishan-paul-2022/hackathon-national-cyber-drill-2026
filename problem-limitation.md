@@ -17,7 +17,7 @@ Legend for tool status:
 |---|---|---|---|
 | `volatility3` (`vol`) | ❌ unused | Needs a real RAM image (100MB+) + kernel-matched ISF; can't be generated in-container (host Azure kernel symbols unavailable); real samples carry no plantable `NCD{}`. | Add a `wordpress`-style **memory service**: fetch a known small Linux sample (e.g. 13Cubed Ubuntu) + its ISF via a `setup.sh`/Dockerfile step; make the flag a *derived artifact* (`NCD2026{<malicious_proc>_<pid>}`) that vol3 output reveals. One-time: I analyze the sample to fix the answer. Alternative: build our own dump+ISF from a stock Debian kernel we install with `dwarf2json`. |
 | `wpscan` | ✅ exercised | — | **CLOSED.** `wordpress` + `wp-db` services added to `docker-compose.yml`; `./lab.sh wp` provisions them (weak editor `blogadmin:sunshine`, flag in a private post). Folded into **03-web/hard**: wpscan user-enum → hydra on `wp-login.php` → login → read private post. Solve verified live. |
-| `pdfcrack` | ❌ unused | No PDF-encryption tool (`qpdf`/`pdftk`/`mutool`) present to build a protected PDF target. | Add `qpdf` to the Dockerfile; create a password-protected PDF; `pdfcrack` recovers the password (= or reveals the flag). Fold into Misc/Stego medium alongside `fcrackzip`. |
+| `pdfcrack` | ✅ exercised | — | **CLOSED.** 11-misc/medium chained: `fcrackzip` opens `secret.zip` → `secret.pdf` (RC4/R2, built with `qpdf --allow-weak-crypto`) → `pdfcrack -w` recovers the user password → `pdftotext -upw` reads the flag. Solve verified live. |
 | `arp-scan` | ❌ unused | Single container, flat bridge, and `ip`/`iproute2` missing → no L2 hosts to discover. | Add `iproute2` + 2–3 tiny service containers on `labnet`; `arp-scan --localnet` discovers them; one host's banner holds the flag. Fold into VAPT easy recon. |
 | `traceroute` | ❌ unused | Flat docker bridge = 0–1 hops; no routed topology; no gateway resolved. | Same multi-container `labnet`; `traceroute` to another container gives a real (short) path. Accept 1–2 hops, or add a routed sub-network for multi-hop. |
 | `one_gadget` | ✅ exercised | — | **CLOSED.** 07-pwn/hard upgraded to **ret2libc**: leak `puts@libc` → `one_gadget ./libc.so.6` (execve `0xdff8f`) → shell → read flag. Solve verified live (3/3). |
@@ -106,9 +106,9 @@ Legend for tool status:
 
 ### 11-misc
 - **easy** ✅ `base64` `base32` `tr`(rot13) + CyberChef service.
-- **medium** ✅ `fcrackzip`.
+- **medium** ✅ `fcrackzip` `pdfcrack` `qpdf` `pdftotext` — **upgraded** to a two-stage crack: fcrackzip opens the zip → a password-protected PDF inside → pdfcrack recovers its password → pdftotext reads the flag.
 - **hard** ✅ `stegseek` `steghide` `zsteg`.
-- ❌ **`pdfcrack`** no target (§0). Not installed: `outguess`, `zbarimg`, `qrencode` — *fix: add for a QR/outguess stego variant.*
+- ✅ **`pdfcrack`** now exercised (see §0 — CLOSED). Not installed: `outguess`, `zbarimg`, `qrencode` — *fix: add for a QR/outguess stego variant.*
 
 ---
 
@@ -117,7 +117,7 @@ Legend for tool status:
 1. **Dockerfile additions** (cheap, unlocks the most): `sudo`, `iproute2`, `iputils-ping`, `openssh-server`, `qpdf`, `poppler-utils`, `upx`, rockyou wordlist. Rebuild once.
 2. ~~**`wpscan`**: add `wordpress`+`mariadb` services to `docker-compose.yml`; build the WordPress challenge.~~ ✅ **DONE** — services added; 03-web/hard upgraded to the WordPress target; solve verified live.
 3. ~~**ret2libc** pwn challenge → exercises `one_gadget` + `patchelf`.~~ ✅ **DONE** — 07-pwn/hard upgraded to ret2libc; `one_gadget` + `patchelf` exercised; solve verified live.
-4. **`pdfcrack`** challenge (needs #1's `qpdf`).
+4. ~~**`pdfcrack`** challenge (needs #1's `qpdf`).~~ ✅ **DONE** — folded into 11-misc/medium (fcrackzip → pdfcrack chain); solve verified live.
 5. **Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.
 6. **`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.
 7. **`lynis`** run-live variant; **`chainsaw hunt`** EVTX variant; **`ltrace`/`strace`** + **UPX** RE variant.
