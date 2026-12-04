@@ -40,38 +40,3 @@ The drill covers the following **11** categories:
 | **9** | **Incident Response** | Threat detection, triage, containment, eradication & timeline reconstruction |
 | **10** | **Boot 2 Root / VAPT** | Vulnerability Assessment & Penetration Testing, enumeration & privilege escalation |
 | **11** | **Misc. (Steganography)** | Steganography, hidden payloads, metadata extraction & miscellaneous puzzles |
-
----
-
-## Suggested Repository Structure
-
-```text
-hackathon-national-cyber-drill-2026/
-├── README.md
-├── National_Cyber_Drill_2026_Application.pdf
-├── 01-risk-audit-grc-backup/
-├── 02-digital-forensics/
-├── 03-web/
-├── 04-networking/
-├── 05-cryptography/
-├── 06-reverse-engineering/
-├── 07-binary-exploit/
-├── 08-osint/
-├── 09-incident-response/
-├── 10-boot2root-vapt/
-└── 11-misc-steganography/
-```
-
----
-
-## Writeup Template
-
-When adding a challenge solution inside a category directory, include a `README.md` with:
-
-- **Challenge Name & Points**
-- **Category**
-- **Author / Solver**
-- **Challenge Description**
-- **Approach & Steps**
-- **Exploit / Solve Script** (if applicable)
-- **Flag / Remediation Notes**
