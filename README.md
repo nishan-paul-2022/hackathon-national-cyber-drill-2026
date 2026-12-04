@@ -80,6 +80,60 @@ The drill covers the following **11** categories:
 
 ---
 
+## Lab Environment
+
+A self-contained, **CLI-first Kali toolbox** in Docker. All 29 tools live inside one
+image — the host VM stays clean, so the whole lab can be scrapped or rebuilt anytime.
+
+### Quick Start
+
+```bash
+cd lab
+./lab.sh build      # one-time: build the Kali image + pull CyberChef
+./lab.sh up         # start the lab
+./lab.sh shell      # drop into the box
+```
+
+Work inside `lab/workspace/` (host) → appears at `/root/workspace` (container).
+Your files survive container removal.
+
+### Commands
+
+| Command | Action |
+| :--- | :--- |
+| `./lab.sh build` | Build image, pull CyberChef |
+| `./lab.sh up` | Start lab (background) |
+| `./lab.sh shell` | Shell into the Kali box |
+| `./lab.sh tools` | Verify every tool is installed |
+| `./lab.sh status` | Show running containers |
+| `./lab.sh stop` | Stop (keeps image + workspace) |
+| `./lab.sh scrap` | Remove image + containers (keeps workspace) |
+| `./lab.sh nuke` | Remove everything, workspace included |
+
+### Python Packages — use `uv`
+
+`uv` replaces `pip` and `venv` entirely (no `pip` installed by design):
+
+```bash
+uv pip install --system <pkg>                 # system-wide
+uv venv env --system-site-packages            # venv that also sees pwntools, pycryptodome…
+uvx <tool>                                     # run a tool one-off
+```
+
+### CyberChef
+
+Runs as a local-only web service. From your laptop:
+
+```bash
+ssh -L 8000:127.0.0.1:8000 azureuser@<vm-ip>   # then open http://localhost:8000
+```
+
+> **Notes** · *Autopsy* and *Wireshark* are provided as their CLI engines (Sleuth Kit, TShark)
+> by team preference. · The lab network runs at **MTU 1400** so `uv`/pip can reach PyPI from
+> inside containers on this VM.
+
+---
+
 ## Resources
 
 - [National Cyber Drill 2020 — Forensic Challenges Writeup (rayhan0x01)](https://rayhan0x01.github.io/ctf/2020/12/15/national-cyberdrill-2020-forensic-challenges.html)
