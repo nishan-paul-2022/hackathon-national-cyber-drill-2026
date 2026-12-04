@@ -6,6 +6,7 @@ ENV DEBIAN_FRONTEND=noninteractive
 ENV GHIDRA_HEADLESS="/usr/share/ghidra/support/analyzeHeadless"
 ENV UV_LINK_MODE=copy
 ENV UV_SYSTEM_PYTHON=1
+ENV UV_TOOL_BIN_DIR=/usr/local/bin
 
 RUN echo "wireshark-common wireshark-common/install-setuid boolean false" | debconf-set-selections
 
@@ -59,6 +60,59 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       ltrace \
       strace \
       netcat-traditional \
+      tcpdump \
+      net-tools \
+      traceroute \
+      dnsutils \
+      whois \
+      arp-scan \
+      hping3 \
+      python3-scapy \
+      nikto \
+      whatweb \
+      wpscan \
+      testdisk \
+      ewf-tools \
+      bulk-extractor \
+      dc3dd \
+      plaso \
+      lsof \
+      psmisc \
+      exploitdb \
+      enum4linux-ng \
+      smbclient \
+      smbmap \
+      impacket-scripts \
+      netexec \
+      onesixtyone \
+      hashid \
+      crunch \
+      cewl \
+      pngcheck \
+      ffmpeg \
+      sox \
+      gdb-multiarch \
+      patchelf \
+      checksec \
+      hexedit \
+      python3-keystone-engine \
+      python3-unicorn \
+      ropper \
+      theharvester \
+      recon-ng \
+      dnsrecon \
+      subfinder \
+      clamav \
+      lynis \
+      chkrootkit \
+      rkhunter \
+      auditd \
+      rsync \
+      openscap-scanner \
+      libgmp-dev \
+      libmpfr-dev \
+      libmpc-dev \
+      libssl-dev \
     && rm -rf /var/lib/apt/lists/*
 
 RUN ln -sf /usr/lib/python3/dist-packages/Cryptodome /usr/lib/python3/dist-packages/Crypto
@@ -67,7 +121,7 @@ RUN git clone --depth 1 https://github.com/volatilityfoundation/volatility3.git 
     && ln -sf /opt/volatility3/vol.py /usr/local/bin/vol \
     && chmod +x /opt/volatility3/vol.py
 
-RUN gem install --no-document zsteg
+RUN gem install --no-document zsteg one_gadget
 
 RUN curl -sSL -o /tmp/pwndbg.deb \
        https://github.com/pwndbg/pwndbg/releases/download/2026.10.28/pwndbg_2026.10.28_amd64.deb \
@@ -86,7 +140,24 @@ RUN mkdir -p /opt/peass \
     && curl -sSL -o /opt/peass/linpeas.sh \
        https://github.com/peass-ng/PEASS-ng/releases/latest/download/linpeas.sh \
     && chmod +x /opt/peass/linpeas.sh \
-    && ln -sf /opt/peass/linpeas.sh /usr/local/bin/linpeas
+    && ln -sf /opt/peass/linpeas.sh /usr/local/bin/linpeas \
+    && curl -sSL -o /opt/peass/winPEASx64.exe https://github.com/peass-ng/PEASS-ng/releases/latest/download/winPEASx64.exe \
+    && curl -sSL -o /opt/peass/winPEASx86.exe https://github.com/peass-ng/PEASS-ng/releases/latest/download/winPEASx86.exe \
+    && curl -sSL -o /opt/peass/winPEAS.bat https://github.com/peass-ng/PEASS-ng/releases/latest/download/winPEAS.bat
+
+RUN curl -sSL -o /tmp/stegseek.deb \
+       https://github.com/RickdeJager/stegseek/releases/download/v0.6/stegseek_0.6-1.deb \
+    && apt-get update \
+    && apt-get install -y --no-install-recommends /tmp/stegseek.deb \
+    && rm -rf /var/lib/apt/lists/* /tmp/stegseek.deb
+
+RUN git clone --depth 1 https://github.com/RsaCtfTool/RsaCtfTool.git /opt/RsaCtfTool \
+    && uv venv --system-site-packages /opt/RsaCtfTool/.venv \
+    && uv pip install --python /opt/RsaCtfTool/.venv/bin/python -r /opt/RsaCtfTool/requirements.txt \
+    && printf '#!/bin/sh\nexec /opt/RsaCtfTool/.venv/bin/python /opt/RsaCtfTool/RsaCtfTool.py "$@"\n' > /usr/local/bin/rsactftool \
+    && chmod +x /usr/local/bin/rsactftool
+
+RUN uv tool install holehe
 
 RUN GDBINIT=$(find / -name gdbinit.py -path '*pwndbg*' 2>/dev/null | head -1) \
     && if [ -n "$GDBINIT" ]; then echo "source $GDBINIT" > /root/.gdbinit; fi

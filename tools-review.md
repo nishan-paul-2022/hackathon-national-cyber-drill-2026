@@ -75,7 +75,6 @@ Filtered a teammate's 8-batch setup against our lab. Below: what's worth adding,
 ### Incident Response / Blue / GRC — `apt`
 | Tool | Why |
 | :--- | :--- |
-| `zeek` | turn pcaps into connection logs |
 | `clamav` | malware scanning |
 | `lynis` | system security audit (GRC) |
 | `chkrootkit` | rootkit detection |
@@ -115,7 +114,7 @@ Filtered a teammate's 8-batch setup against our lab. Below: what's worth adding,
 | `amass` | `subfinder` |
 | `python3-ropgadget` | `ropper` |
 | `outguess` | `steghide` / `stegseek` |
-| `suricata` | `zeek` + `tshark` |
+| `suricata`, `zeek` | `tshark` + `chainsaw` (zeek also broken in kali-rolling) |
 | `python3-pip`, `python3-venv`, `pipx` | `uv` |
 
 ### GUI only (no CLI, headless box can't use)
