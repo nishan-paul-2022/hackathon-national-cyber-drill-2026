@@ -82,55 +82,49 @@ The drill covers the following **11** categories:
 
 ## Lab Environment
 
-A self-contained, **CLI-first Kali toolbox** in Docker. All 29 tools live inside one
-image — the host VM stays clean, so the whole lab can be scrapped or rebuilt anytime.
+CLI-first Kali toolbox in Docker — 29 tools in one image, host stays clean.
 
-### Quick Start
-
-```bash
-cd lab
-./lab.sh build      # one-time: build the Kali image + pull CyberChef
-./lab.sh up         # start the lab
-./lab.sh shell      # drop into the box
-```
-
-Work inside `lab/workspace/` (host) → appears at `/root/workspace` (container).
-Your files survive container removal.
-
-### Commands
+### Control (from repo root)
 
 | Command | Action |
 | :--- | :--- |
-| `./lab.sh build` | Build image, pull CyberChef |
-| `./lab.sh up` | Start lab (background) |
-| `./lab.sh shell` | Shell into the Kali box |
-| `./lab.sh tools` | Verify every tool is installed |
-| `./lab.sh status` | Show running containers |
-| `./lab.sh stop` | Stop (keeps image + workspace) |
-| `./lab.sh scrap` | Remove image + containers (keeps workspace) |
-| `./lab.sh nuke` | Remove everything, workspace included |
+| `./lab/lab.sh build` | Build image + pull CyberChef (one-time) |
+| `./lab/lab.sh up` | Start |
+| `./lab/lab.sh shell` | Enter the box |
+| `./lab/lab.sh tools` | Verify tools |
+| `./lab/lab.sh status` | Running containers |
+| `./lab/lab.sh stop` | Stop |
+| `./lab/lab.sh scrap` | Remove image + containers, keep files |
+| `./lab/lab.sh nuke` | Remove everything |
 
-### Python Packages — use `uv`
+### Working with files
 
-`uv` replaces `pip` and `venv` entirely (no `pip` installed by design):
+Host `lab/workspace/` ↔ container `/root/workspace`.
 
 ```bash
-uv pip install --system <pkg>                 # system-wide
-uv venv env --system-site-packages            # venv that also sees pwntools, pycryptodome…
-uvx <tool>                                     # run a tool one-off
+cp evidence.E01 mem.raw capture.pcap lab/workspace/   # host: stage files
+./lab/lab.sh shell && cd ~/workspace                  # enter + go to them
+mmls evidence.E01                                     # disk image
+vol -f mem.raw windows.pslist                         # memory dump
+tshark -r capture.pcap                                # pcap
+binwalk -e firmware.bin                               # carve
+steghide extract -sf image.jpg                        # stego
+```
+
+### Python
+
+```bash
+uv pip install --system <pkg>
+uv venv env --system-site-packages        # inherits pwntools, pycryptodome…
 ```
 
 ### CyberChef
 
-Runs as a local-only web service. From your laptop:
-
 ```bash
-ssh -L 8000:127.0.0.1:8000 azureuser@<vm-ip>   # then open http://localhost:8000
+ssh -L 8000:127.0.0.1:8000 azureuser@<vm-ip>    # → http://localhost:8000
 ```
 
-> **Notes** · *Autopsy* and *Wireshark* are provided as their CLI engines (Sleuth Kit, TShark)
-> by team preference. · The lab network runs at **MTU 1400** so `uv`/pip can reach PyPI from
-> inside containers on this VM.
+Autopsy→Sleuth Kit, Wireshark→TShark (CLI). Lab network MTU 1400 for PyPI.
 
 ---
 
