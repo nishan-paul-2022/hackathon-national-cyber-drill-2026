@@ -1,0 +1,12 @@
+title: Suspicious Interactive cmd.exe Shell
+id: c0ffee00-dead-beef-cafe-000000000001
+status: experimental
+description: Detects an interactive cmd.exe process creation (possible shell/beacon)
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    Image|endswith: '\cmd.exe'
+  condition: selection
+level: high
