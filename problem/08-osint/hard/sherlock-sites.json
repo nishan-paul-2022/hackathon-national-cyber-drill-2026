@@ -1,0 +1,16 @@
+{
+  "AcmeConnect": {
+    "errorType": "status_code",
+    "url": "http://127.0.0.1:8899/user/{}",
+    "urlMain": "http://127.0.0.1:8899/",
+    "username_claimed": "acme_sysadmin",
+    "username_unclaimed": "noshotthisexists12345"
+  },
+  "AcmeDevBlog": {
+    "errorType": "status_code",
+    "url": "http://127.0.0.1:8899/blog/{}",
+    "urlMain": "http://127.0.0.1:8899/",
+    "username_claimed": "acme_sysadmin",
+    "username_unclaimed": "noshotthisexists12345"
+  }
+}

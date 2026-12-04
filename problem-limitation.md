@@ -23,9 +23,10 @@ Legend for tool status:
 | `one_gadget` | ✅ exercised | — | **CLOSED.** 07-pwn/hard upgraded to **ret2libc**: leak `puts@libc` → `one_gadget ./libc.so.6` (execve `0xdff8f`) → shell → read flag. Solve verified live (3/3). |
 | `patchelf` | ✅ exercised | — | **CLOSED.** Same challenge ships `libc.so.6` + `ld-linux-x86-64.so.2`; solver runs `patchelf --set-interpreter/--set-rpath` to bind `pwn3` to them. Verified. |
 | `lynis` | ✅ exercised | — | **CLOSED.** 01-grc/easy now runs `lynis audit system` live; the deterministic warning `LOGG-2138` (klogd not running in a container) is the flag. Canned `.dat` removed. Verified across two runs. |
-| `theHarvester` | ❌ unused | Live-internet passive recon; needs API keys / net; not verifiable offline. | Point it at our **local DNS server** (Cat 8) for DNS enumeration mode, or stand up a tiny local source it can scrape; flag = a planted record. If truly infeasible, build a local HTML/email corpus it harvests. |
-| `recon-ng` | ❌ unused | Modules mostly hit live APIs. | Use an offline module (e.g. DNS/record parsing) against our local DNS/whois servers; or a local module source. |
-| `holehe` / `sherlock` | ❌ unused | Check **real** accounts on real sites → can't self-contain and unethical to demo against actual identities. | Hardest to close honestly. Option: run against a few **local mock profile pages** (static HTTP) so the tool's logic is exercised without touching real people. Else: accept as live-engagement-only (document). |
+| `sherlock` | ✅ **CLOSED** | Checks accounts on real sites → unethical/impossible offline. | **08-osint/hard upgraded** to whois→sherlock pivot: WHOIS leaks a reused handle; `sherlock --local` (site list swapped to a local mock set pointing at a local identity server) confirms the account and the profile holds the flag. Verified live; tool's site list restored on teardown. |
+| `theHarvester` | ❌ live-engagement-only (documented) | Passive sources all hit live APIs/net; its DNS brute uses its own resolvers and ignores both `-e` and `/etc/resolv.conf`, so it won't honor the lab's local DNS. | Empirically not honestly closable in this air-gapped lab (tested: `-c -e 127.0.0.1` and resolv.conf swap → no local subdomains found). The lab's DNS-enum need is met genuinely by `dig`/AXFR in **08-osint/medium**. Document as live-engagement-only. |
+| `recon-ng` | ❌ live-engagement-only (documented) | Modules query live third-party APIs; marketplace module install needs network. | Not honestly closable offline here. Document as live-engagement-only. |
+| `holehe` | ❌ live-engagement-only (documented) | Probes live email-provider endpoints; no custom/local target mechanism. | Not honestly closable offline here. Document as live-engagement-only. |
 
 ---
 
@@ -89,8 +90,9 @@ Legend for tool status:
 ### 08-osint
 - **easy** ✅ `exiftool`.
 - **medium** ✅ `dig` `nslookup` `host` `dnsrecon` (local DNS server).
-- **hard** ✅ `whois` (local whois server).
-- ❌ **`theHarvester` `holehe` `sherlock` `recon-ng`** unused (see §0).
+- **hard** ✅ `whois` + `sherlock` — **upgraded** from a flag-in-whois-field to a **pivot**: WHOIS `Remarks` leaks a reused handle → `sherlock --local` (offline mock site list → local identity server) finds the account → profile holds the flag. Verified live; sherlock's packaged site list backed up and restored on teardown.
+- ✅ **`sherlock`** now exercised here (see §0 — CLOSED).
+- ❌ **`theHarvester` `recon-ng` `holehe`** = live-engagement-only (documented in §0): all require live third-party internet services that can't be honestly mocked in an air-gapped lab. theHarvester's DNS brute ignores the local resolver; the lab's genuine DNS-enum coverage is `dig`/AXFR in medium.
 
 ### 09-ir
 - **easy** ✅ `jq`.
@@ -121,4 +123,8 @@ Legend for tool status:
 5. ~~**Multi-host `labnet`** (2–3 service containers) → `arp-scan` + `traceroute` recon challenge.~~ ✅ **DONE** — routed `reconnet`/`dmznet` topology + router; 10-vapt/easy upgraded; arp-scan + 2-hop traceroute verified live.
 6. ~~**`volatility3`**: fetch/prepare a Linux memory sample + ISF via setup script; derived-artifact flag.~~ ✅ **DONE** — built our own QEMU dump + `dwarf2json` ISF with a *real planted flag*; folded into 02-forensics/hard Part B; solve verified live.
 7. ~~**`lynis`** run-live variant; **`chainsaw hunt`** EVTX variant; **`ltrace`/`strace`** + **UPX** RE variant.~~ ✅ **DONE** — lynis live (01-grc/easy), chainsaw hunt over EVTX (09-ir/medium), UPX+ltrace (06-reversing/easy); all verified live.
-8. **`theHarvester`/`recon-ng`/`holehe`/`sherlock`**: local mock sources (hardest; close last).
+8. ~~**`theHarvester`/`recon-ng`/`holehe`/`sherlock`**: local mock sources (hardest; close last).~~ ✅ **DONE** — **`sherlock`** genuinely closed via 08-osint/hard (whois→sherlock pivot against a local mock identity server + swapped offline site list); solve verified live and the tool restored to pristine on teardown. **`theHarvester`/`recon-ng`/`holehe`** are documented as **live-engagement-only**: empirically none can be honestly exercised in an air-gapped lab (theHarvester's DNS brute ignores the local resolver; recon-ng/holehe require live third-party APIs/endpoints). The lab's genuine DNS-enum coverage is `dig`/AXFR (08-osint/medium).
+
+---
+
+**Status: all 8 priority items addressed.** Every lab-installed tool that can be honestly exercised offline now has a verified challenge; the only remaining `❌` tools (`theHarvester`, `recon-ng`, `holehe`) are documented live-engagement-only because they fundamentally require live internet third-party services.

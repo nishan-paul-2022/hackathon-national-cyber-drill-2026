@@ -17,6 +17,6 @@ Registrar Abuse Contact Email: abuse@acme-registrar.example
 Name Server: NS1.ACME-NCD.EXAMPLE
 Name Server: NS2.ACME-NCD.EXAMPLE
 DNSSEC: unsigned
-Remarks: NCD2026{wh0_1s_h1d1ng_h3r3}
+Remarks: ops maintained by sysadmin — same handle "acme_sysadmin" on every corp platform
 >>> Last update of WHOIS database: 2026-12-04T20:00:00Z <<<
 EOF
