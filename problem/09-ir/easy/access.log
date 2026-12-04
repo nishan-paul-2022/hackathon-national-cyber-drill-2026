@@ -1,0 +1,8 @@
+{"ip":"10.0.0.5","ts":"2026-03-10T01:59:01Z","method":"GET","path":"/","status":200,"ua":"Mozilla/5.0"}
+{"ip":"10.66.6.6","ts":"2026-03-10T02:10:11Z","method":"GET","path":"/admin","status":404,"ua":"curl/8.0"}
+{"ip":"10.66.6.6","ts":"2026-03-10T02:10:12Z","method":"GET","path":"/backup","status":404,"ua":"curl/8.0"}
+{"ip":"10.66.6.6","ts":"2026-03-10T02:10:13Z","method":"GET","path":"/.git","status":404,"ua":"curl/8.0"}
+{"ip":"10.0.0.8","ts":"2026-03-10T02:11:00Z","method":"GET","path":"/products","status":200,"ua":"Mozilla/5.0"}
+{"ip":"10.66.6.6","ts":"2026-03-10T02:12:40Z","method":"POST","path":"/admin/upload","status":200,"ua":"NCD2026{l0g_4n4lys1s_c4ught_1t}"}
+{"ip":"10.66.6.6","ts":"2026-03-10T02:12:55Z","method":"GET","path":"/uploads/shell.php","status":200,"ua":"curl/8.0"}
+{"ip":"10.0.0.9","ts":"2026-03-10T02:13:00Z","method":"GET","path":"/","status":200,"ua":"Mozilla/5.0"}

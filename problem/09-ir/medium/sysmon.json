@@ -1,0 +1,6 @@
+[
+{"EventID":1,"Image":"C:\\Windows\\System32\\cmd.exe","CommandLine":"cmd /c whoami","User":"CORP\\alice","UtcTime":"2026-03-10 02:15:01"},
+{"EventID":1,"Image":"C:\\Windows\\System32\\svchost.exe","CommandLine":"svchost -k netsvcs","User":"NT AUTHORITY\\SYSTEM","UtcTime":"2026-03-10 02:15:30"},
+{"EventID":1,"Image":"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe","CommandLine":"powershell.exe -nop -w hidden -enc TgBDAEQAMgAwADIANgB7AHAAMAB3ADMAcgBzAGgAMwBsAGwAXwAzAG4AYwAwAGQAMwBkAF8AYgAzADQAYwAwAG4AfQA=","User":"CORP\\alice","UtcTime":"2026-03-10 02:16:44"},
+{"EventID":3,"Image":"C:\\Users\\alice\\AppData\\beacon.exe","DestinationIp":"10.66.6.6","DestinationPort":4444,"User":"CORP\\alice","UtcTime":"2026-03-10 02:17:03"}
+]

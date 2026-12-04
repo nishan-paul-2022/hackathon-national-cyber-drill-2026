@@ -1,0 +1,4 @@
+type=SYSCALL msg=audit(1773360000.123:401): arch=c000003e syscall=59 success=yes exit=0 a0=55f1 a1=55f2 a2=55f3 items=2 ppid=2210 pid=2250 auid=0 uid=0 gid=0 comm="curl" exe="/usr/bin/curl" key="exec"
+type=EXECVE msg=audit(1773360000.123:401): argc=3 a0="curl" a1="-s" a2="http://10.66.6.6/beacon"
+type=SYSCALL msg=audit(1773360050.456:402): arch=c000003e syscall=59 success=yes exit=0 a0=55a1 a1=55a2 a2=55a3 items=2 ppid=2210 pid=2251 auid=0 uid=0 gid=0 comm="bash" exe="/usr/bin/bash" key="exec"
+type=EXECVE msg=audit(1773360050.456:402): argc=3 a0="/bin/bash" a1="-c" a2=6563686f204e4344323032367b34756431745f747234316c5f723363306e73747275637433647d
