@@ -216,35 +216,6 @@ CLI-first Kali toolbox in Docker — 96 tools in one image, host stays clean.
 | `./lab/lab.sh scrap` | Remove image + containers, keep files |
 | `./lab/lab.sh nuke` | Remove everything |
 
-### 📂 Working with files
-
-Host `lab/workspace/` ↔ container `/root/workspace`.
-
-```bash
-cp evidence.E01 mem.raw capture.pcap lab/workspace/   # host: stage files
-./lab/lab.sh shell && cd ~/workspace                  # enter + go to them
-mmls evidence.E01                                     # disk image
-vol -f mem.raw windows.pslist                         # memory dump
-tshark -r capture.pcap                                # pcap
-binwalk -e firmware.bin                               # carve
-steghide extract -sf image.jpg                        # stego
-```
-
-### 🐍 Python
-
-```bash
-uv pip install --system <pkg>
-uv venv env --system-site-packages        # inherits pwntools, pycryptodome…
-```
-
-### 🧪 CyberChef
-
-```bash
-ssh -L 8000:127.0.0.1:8000 azureuser@<vm-ip>    # → http://localhost:8000
-```
-
----
-
 ## 6️⃣ Resources
 
 **📝 Writeups**
