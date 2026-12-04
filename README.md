@@ -97,6 +97,8 @@ The drill covers the following **11** categories:
 | **hashcat** | High-speed CPU/GPU password hash recovery |
 | **fcrackzip** | Password cracking for ZIP archives |
 | **pdfcrack** | Password recovery for PDF documents |
+| **qpdf** | Decrypt / transform PDFs (e.g. strip weak RC4 encryption) |
+| **pdftotext (poppler-utils)** | Extract text from PDF documents |
 | **GnuPG (gpg)** | Encryption, decryption, and signature verification |
 | **PyCryptodome** | Python cryptographic library for cipher implementation and attacks |
 | **SymPy** | Symbolic mathematics for number theory and cryptanalysis |
@@ -113,6 +115,9 @@ The drill covers the following **11** categories:
 | **radare2** | Command-line disassembler, debugger, and binary analysis |
 | **gdb-multiarch** | Debugging for ARM/MIPS/other architectures |
 | **hexedit** | Interactive hex viewing and editing |
+| **UPX** | Pack / unpack executables (`upx -d`) |
+| **ltrace** | Trace library calls at runtime (e.g. `strcmp` comparisons) |
+| **strace** | Trace system calls at runtime |
 
 **💥 Binary Exploit**
 
@@ -127,6 +132,7 @@ The drill covers the following **11** categories:
 | **Keystone** | Assembler engine for shellcode |
 | **Unicorn** | CPU emulator for analysis/exploitation |
 | **ropper** | Find ROP gadgets |
+| **ROPgadget** | Find ROP gadgets (e.g. `pop rdi ; ret`) |
 | **one_gadget** | Find one-shot RCE gadgets in libc |
 
 **🕵️ OSINT**
@@ -195,7 +201,7 @@ The drill covers the following **11** categories:
 
 ## 5️⃣ Lab Environment
 
-CLI-first Kali toolbox in Docker — 36 tools in one image, host stays clean.
+CLI-first Kali toolbox in Docker — 96 tools in one image, host stays clean.
 
 ### 🎮 Control (from repo root)
 
