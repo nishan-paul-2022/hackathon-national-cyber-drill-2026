@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oval_definitions xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5"
+  xmlns:ind="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent"
+  xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <generator><oval:product_name>ncd2026</oval:product_name><oval:schema_version>5.11</oval:schema_version><oval:timestamp>2026-01-01T00:00:00</oval:timestamp></generator>
+  <definitions>
+    <definition class="vulnerability" id="oval:ncd:def:1" version="1"><metadata><title>NCD2026{sc4p_b4nner_d1sclosure}</title><description>ServerTokens Full leaks version.</description></metadata><criteria><criterion test_ref="oval:ncd:tst:1"/></criteria></definition>
+    <definition class="vulnerability" id="oval:ncd:def:2" version="1"><metadata><title>NCD2026{decoy_tls_weak}</title><description>decoy.</description></metadata><criteria><criterion test_ref="oval:ncd:tst:2"/></criteria></definition>
+    <definition class="vulnerability" id="oval:ncd:def:3" version="1"><metadata><title>NCD2026{decoy_dir_listing}</title><description>decoy.</description></metadata><criteria><criterion test_ref="oval:ncd:tst:3"/></criteria></definition>
+  </definitions>
+  <tests>
+    <ind:textfilecontent54_test id="oval:ncd:tst:1" version="1" check="all" comment="ServerTokens Full"><ind:object object_ref="oval:ncd:obj:1"/></ind:textfilecontent54_test>
+    <ind:textfilecontent54_test id="oval:ncd:tst:2" version="1" check="all" comment="SSLProtocol"><ind:object object_ref="oval:ncd:obj:2"/></ind:textfilecontent54_test>
+    <ind:textfilecontent54_test id="oval:ncd:tst:3" version="1" check="all" comment="Indexes"><ind:object object_ref="oval:ncd:obj:3"/></ind:textfilecontent54_test>
+  </tests>
+  <objects>
+    <ind:textfilecontent54_object id="oval:ncd:obj:1" version="1"><ind:filepath>/root/httpd.conf</ind:filepath><ind:pattern operation="pattern match">ServerTokens Full</ind:pattern><ind:instance datatype="int">1</ind:instance></ind:textfilecontent54_object>
+    <ind:textfilecontent54_object id="oval:ncd:obj:2" version="1"><ind:filepath>/root/httpd.conf</ind:filepath><ind:pattern operation="pattern match">SSLProtocol .*TLSv1\b</ind:pattern><ind:instance datatype="int">1</ind:instance></ind:textfilecontent54_object>
+    <ind:textfilecontent54_object id="oval:ncd:obj:3" version="1"><ind:filepath>/root/httpd.conf</ind:filepath><ind:pattern operation="pattern match">Options .*Indexes</ind:pattern><ind:instance datatype="int">1</ind:instance></ind:textfilecontent54_object>
+  </objects>
+</oval_definitions>
