@@ -1,4 +1,4 @@
-# 🛡️ National Cyber Drill 2026 — Team SAYFSEC
+# 🛡️ National Cyber Drill 2026 — Team `SAYFSEC`
 
 Official workspace and writeup repository for **Team SAYFSEC** competing in the **National Cyber Drill 2026**, organized by the **ICT Division**, **Bangladesh Computer Council (BCC)**, and **BGD e-GOV CIRT**.
 
