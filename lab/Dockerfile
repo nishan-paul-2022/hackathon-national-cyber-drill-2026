@@ -154,7 +154,7 @@ RUN curl -sSL -o /tmp/stegseek.deb \
 RUN git clone --depth 1 https://github.com/RsaCtfTool/RsaCtfTool.git /opt/RsaCtfTool \
     && uv venv --system-site-packages /opt/RsaCtfTool/.venv \
     && uv pip install --python /opt/RsaCtfTool/.venv/bin/python -r /opt/RsaCtfTool/requirements.txt \
-    && printf '#!/bin/sh\nexec /opt/RsaCtfTool/.venv/bin/python /opt/RsaCtfTool/RsaCtfTool.py "$@"\n' > /usr/local/bin/rsactftool \
+    && printf '#!/bin/sh\nexec env PYTHONPATH=/opt/RsaCtfTool/src /opt/RsaCtfTool/.venv/bin/python -m RsaCtfTool.main "$@"\n' > /usr/local/bin/rsactftool \
     && chmod +x /usr/local/bin/rsactftool
 
 RUN uv tool install holehe
