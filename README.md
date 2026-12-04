@@ -4,7 +4,7 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ---
 
-## 📅 Event Schedule
+## 1️⃣ Event Schedule
 
 | Round | Date |
 | :--- | :--- |
@@ -13,7 +13,7 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ---
 
-## 👥 Team Members — SAYFSEC
+## 2️⃣ Team Members — SAYFSEC
 
 | Name | Email |
 | :--- | :--- |
@@ -24,7 +24,7 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ---
 
-## 🎯 Challenge Categories
+## 3️⃣ Challenge Categories
 
 The drill covers the following **11** categories:
 
@@ -44,7 +44,7 @@ The drill covers the following **11** categories:
 
 ---
 
-## 🧰 Tools
+## 4️⃣ Tools
 
 **🔬 Digital Forensics**
 
@@ -134,7 +134,7 @@ The drill covers the following **11** categories:
 
 ---
 
-## 🐳 Lab Environment
+## 5️⃣ Lab Environment
 
 CLI-first Kali toolbox in Docker — 36 tools in one image, host stays clean.
 
@@ -180,7 +180,7 @@ ssh -L 8000:127.0.0.1:8000 azureuser@<vm-ip>    # → http://localhost:8000
 
 ---
 
-## 🔗 Resources
+## 6️⃣ Resources
 
 **📝 Writeups**
 
