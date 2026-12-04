@@ -113,6 +113,18 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       libmpfr-dev \
       libmpc-dev \
       libssl-dev \
+      sudo \
+      iproute2 \
+      iputils-ping \
+      openssh-server \
+      qpdf \
+      poppler-utils \
+      upx-ucl \
+      wordlists \
+      xxd \
+      dosfstools \
+      mtools \
+      fdisk \
     && rm -rf /var/lib/apt/lists/*
 
 RUN ln -sf /usr/lib/python3/dist-packages/Cryptodome /usr/lib/python3/dist-packages/Crypto
