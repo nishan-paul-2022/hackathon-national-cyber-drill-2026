@@ -20,49 +20,70 @@ cd ~/workspace
 chmod +x crackme1
 ```
 
-### Step 3 — Identify the file (file)
+### Step 3 — Identify the file (file + strings)
 
 **Command**
 ```bash
 file crackme1
+strings crackme1 | grep -i upx
 ```
 
 **Expected output**
 ```
-crackme1: ELF 64-bit LSB pie executable, x86-64, ...
+crackme1: ELF 64-bit LSB pie executable, x86-64, ... statically linked, no section header
+UPX!
+...$Info: This file is packed with the UPX executable packer...
 ```
+"No section header" + the `UPX!` marker = the binary is **UPX-packed**. A plain
+`strings` reveals neither the password nor the flag.
 
-### Step 4 — Pull readable strings and spot the password (strings)
+### Step 4 — Unpack it with UPX
 
 **Command**
 ```bash
-strings crackme1 | grep -iE 'pass|usage|denied|granted|s3sam3'
+upx -d crackme1 -o crackme1.unpacked
 ```
 
 **Expected output**
 ```
-op3n_s3sam3
-usage: %s <password>
-Access denied
-Access granted. Flag: %s
+Unpacked 1 file.
 ```
-The hardcoded password is `op3n_s3sam3`. (Note the flag itself is **not** in the
-strings output — it is decoded at runtime.)
 
-### Step 5 — Run with the password to reveal the flag
+### Step 5 — Recover the password (strings, or ltrace)
+
+**Option A — read it from the unpacked binary:**
+```bash
+strings crackme1.unpacked | grep -iE 'unp4ck|pass'
+```
+```
+upx_unp4ck_me
+```
+
+**Option B — trace the comparison live with ltrace:**
+```bash
+echo 'wrongguess' | ltrace ./crackme1.unpacked
+```
+```
+strcmp("wrongguess", "upx_unp4ck_me")   = 2
+```
+Either way the password is `upx_unp4ck_me`. (Note the flag itself is **not** in
+the strings output — it's XOR-decoded at runtime only when the password matches.)
+
+### Step 6 — Run with the password to reveal the flag
 
 **Command**
 ```bash
-./crackme1 op3n_s3sam3
+echo 'upx_unp4ck_me' | ./crackme1.unpacked
 ```
+(the still-packed `crackme1` runs identically)
 
 **Expected output**
 ```
-Access granted. Flag: NCD2026{str1ngs_r3v34l_s3cr3ts}
+NCD2026{unp4ck3d_str1ngs_n_ltr4c3}
 ```
 
 ### Flag
 
 ```
-NCD2026{str1ngs_r3v34l_s3cr3ts}
+NCD2026{unp4ck3d_str1ngs_n_ltr4c3}
 ```
