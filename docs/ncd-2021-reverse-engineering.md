@@ -1,7 +1,7 @@
 # 🧩 National Cyber Drill 2021: Reverse Engineering Challenges
 
-> ✍️ **Author:** Irfanul Montasir · 📅 **Date:** Dec 13, 2021 · 🟠 **Medium** · ⏱️ 2 min read
-> 📂 CTF Writeups
+> ✍️ **Author:** Irfanul Montasir · 📅 **Date:** Dec 13, 2021 · 🟠 **Medium** · ⏱️ 2 min read    
+> 📂 CTF Writeups   
 > 🏷️ `#cyberdrill` `#ctf` `#reverse-engineering` `#gdb` `#ghidra` `#bangladesh`
 
 Detailed writeups for the reverse engineering challenges from Bangladesh's National Cyber Drill 2021 organized by BGD e-GOV CIRT - binary analysis, GDB debugging, and flag extraction.
