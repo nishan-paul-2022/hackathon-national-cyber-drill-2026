@@ -46,44 +46,91 @@ The drill covers the following **11** categories:
 
 ## 🧰 Tools
 
-| # | Tool | Category | Purpose |
-| :---: | :--- | :--- | :--- |
-| **1** | **The Sleuth Kit** | Digital Forensics | Command-line file system and disk image analysis |
-| **2** | **Volatility 3 Framework** | Digital Forensics | Memory dump analysis and volatile artifact extraction |
-| **3** | **Binwalk** | Digital Forensics / Misc. | Firmware analysis and embedded file extraction |
-| **4** | **Foremost** | Digital Forensics | Header/footer-based file carving and recovery |
-| **5** | **Zed Attack Proxy (ZAP)** | Web | Web application intercepting proxy and vulnerability scanning |
-| **6** | **Fuzz Faster U Fool (ffuf)** | Web | Fast web fuzzing for directories, endpoints, and parameters |
-| **7** | **sqlmap** | Web | Automated SQL injection detection and exploitation |
-| **8** | **Gobuster** | Web | Directory, DNS, and vhost brute-force discovery |
-| **9** | **TShark** | Networking | Terminal-based packet capture and protocol analysis |
-| **10** | **CyberChef** | Cryptography / Misc. | Encoding, decoding, encryption, and data transformation |
-| **11** | **John the Ripper** | Cryptography | Password hash cracking and auditing |
-| **12** | **hashcat** | Cryptography | High-speed CPU/GPU password hash recovery |
-| **13** | **fcrackzip** | Cryptography | Password cracking for ZIP archives |
-| **14** | **pdfcrack** | Cryptography | Password recovery for PDF documents |
-| **15** | **GnuPG (gpg)** | Cryptography | Encryption, decryption, and signature verification |
-| **16** | **PyCryptodome** | Cryptography | Python cryptographic library for cipher implementation and attacks |
-| **17** | **SymPy** | Cryptography | Symbolic mathematics for number theory and cryptanalysis |
-| **18** | **Ghidra** | Reverse Engineering | Software reverse engineering, disassembly, and decompilation (headless) |
-| **19** | **radare2** | Reverse Engineering | Command-line disassembler, debugger, and binary analysis |
-| **20** | **GNU Debugger (GDB)** | Reverse Engineering / Binary Exploit | Runtime debugging and binary state inspection |
-| **21** | **pwndbg** | Binary Exploit | GDB plugin tailored for exploit development and heap/stack inspection |
-| **22** | **pwntools** | Binary Exploit | CTF framework and exploit development library in Python |
-| **23** | **socat** | Binary Exploit / Networking | Bidirectional relays, reverse shells, and remote exploit interaction |
-| **24** | **ExifTool** | OSINT / Misc. | Metadata reading, writing, and inspection across media and documents |
-| **25** | **Sherlock** | OSINT | Username hunting across social networks and public platforms |
-| **26** | **Chainsaw** | Incident Response | Rapid hunting and analysis of Windows event logs (EVTX) |
-| **27** | **jq** | Incident Response | Command-line JSON parsing, filtering, and log transformation |
-| **28** | **GNU grep** | Incident Response | Fast pattern and regex searching across logs and files |
-| **29** | **Network Mapper (Nmap)** | Boot 2 Root / VAPT | Network discovery, port scanning, and service enumeration |
-| **30** | **Metasploit Framework** | Boot 2 Root / VAPT | Penetration testing framework for exploit execution and post-exploitation |
-| **31** | **Hydra** | Boot 2 Root / VAPT | Fast online brute-force against network login services |
-| **32** | **Linux Privilege Escalation Awesome Script (LinPEAS)** | Boot 2 Root / VAPT | Automated Linux local privilege escalation enumeration |
-| **33** | **SecLists** | Web / Boot 2 Root / VAPT | Collection of wordlists for fuzzing, discovery, and password cracking |
-| **34** | **Steghide** | Misc. (Steganography) | Embedding and extracting hidden data in image and audio files |
-| **35** | **zsteg** | Misc. (Steganography) | LSB steganography and hidden data detection in PNG/BMP images |
-| **36** | **7-Zip (7z)** | Misc. | Archive extraction and inspection across many formats |
+**🔬 Digital Forensics**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **The Sleuth Kit** | Command-line file system and disk image analysis |
+| **Volatility 3 Framework** | Memory dump analysis and volatile artifact extraction |
+| **Binwalk** | Firmware analysis and embedded file extraction |
+| **Foremost** | Header/footer-based file carving and recovery |
+
+**🌐 Web**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Zed Attack Proxy (ZAP)** | Web application intercepting proxy and vulnerability scanning |
+| **Fuzz Faster U Fool (ffuf)** | Fast web fuzzing for directories, endpoints, and parameters |
+| **sqlmap** | Automated SQL injection detection and exploitation |
+| **Gobuster** | Directory, DNS, and vhost brute-force discovery |
+
+**📡 Networking**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **TShark** | Terminal-based packet capture and protocol analysis |
+
+**🔐 Cryptography**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **CyberChef** | Encoding, decoding, encryption, and data transformation |
+| **John the Ripper** | Password hash cracking and auditing |
+| **hashcat** | High-speed CPU/GPU password hash recovery |
+| **fcrackzip** | Password cracking for ZIP archives |
+| **pdfcrack** | Password recovery for PDF documents |
+| **GnuPG (gpg)** | Encryption, decryption, and signature verification |
+| **PyCryptodome** | Python cryptographic library for cipher implementation and attacks |
+| **SymPy** | Symbolic mathematics for number theory and cryptanalysis |
+
+**⚙️ Reverse Engineering**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Ghidra** | Software reverse engineering, disassembly, and decompilation (headless) |
+| **radare2** | Command-line disassembler, debugger, and binary analysis |
+
+**💥 Binary Exploit**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **GNU Debugger (GDB)** | Runtime debugging and binary state inspection |
+| **pwndbg** | GDB plugin tailored for exploit development and heap/stack inspection |
+| **pwntools** | CTF framework and exploit development library in Python |
+| **socat** | Bidirectional relays, reverse shells, and remote exploit interaction |
+
+**🕵️ OSINT**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **ExifTool** | Metadata reading, writing, and inspection across media and documents |
+| **Sherlock** | Username hunting across social networks and public platforms |
+
+**🚨 Incident Response**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Chainsaw** | Rapid hunting and analysis of Windows event logs (EVTX) |
+| **jq** | Command-line JSON parsing, filtering, and log transformation |
+| **GNU grep** | Fast pattern and regex searching across logs and files |
+
+**🧗 Boot 2 Root / VAPT**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Network Mapper (Nmap)** | Network discovery, port scanning, and service enumeration |
+| **Metasploit Framework** | Penetration testing framework for exploit execution and post-exploitation |
+| **Hydra** | Fast online brute-force against network login services |
+| **LinPEAS** | Automated Linux local privilege escalation enumeration |
+| **SecLists** | Collection of wordlists for fuzzing, discovery, and password cracking |
+
+**🧩 Misc. (Steganography)**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Steghide** | Embedding and extracting hidden data in image and audio files |
+| **zsteg** | LSB steganography and hidden data detection in PNG/BMP images |
+| **7-Zip (7z)** | Archive extraction and inspection across many formats |
 
 ---
 
