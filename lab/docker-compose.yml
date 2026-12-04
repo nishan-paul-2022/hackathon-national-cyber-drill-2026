@@ -30,3 +30,5 @@ services:
 networks:
   labnet:
     name: sayfsec-labnet
+    driver_opts:
+      com.docker.network.driver.mtu: "1400"
