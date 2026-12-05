@@ -15,7 +15,6 @@
 | 5 | [Climb the Ladder](#5--climb-the-ladder) | `http://114.130.119.18:10011` | `FLAG{flag}` |
 | 6 | [Box Office Secrets](#6--box-office-secrets) | `http://114.130.119.18:10012/` | `FLAG{flag}` |
 | 7 | [Square One](#7--square-one) | `http://114.130.119.18:10013` | `flag{flag}` |
-| 8 | [The Hidden Payload](#8--the-hidden-payload) | `http://114.130.119.18:10014` | `flag{flag}` |
 
 ---
 
@@ -95,16 +94,4 @@
 | | |
 |:--|:--|
 | **URL** | http://114.130.119.18:10013 |
-| **Flag format** | `flag{flag}` |
-
----
-
-## 8 · The Hidden Payload
-
-> The way something is packed may matter when it is unpacked. Can you uncover
-> what lies within?
-
-| | |
-|:--|:--|
-| **URL** | http://114.130.119.18:10014 |
 | **Flag format** | `flag{flag}` |

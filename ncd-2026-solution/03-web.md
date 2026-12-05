@@ -4,7 +4,7 @@
 >
 > **Toolkit:** `curl` · `python3` · `gobuster`
 
-Eight live web challenges. Flags are filled in as each is confirmed.
+Seven live web challenges. Flags are filled in as each is confirmed.
 
 ## Index
 
@@ -17,7 +17,6 @@ Eight live web challenges. Flags are filled in as each is confirmed.
 | 5 | [Climb the Ladder](#5--climb-the-ladder) | *in progress — mechanics mapped* |
 | 6 | [Box Office Secrets](#6--box-office-secrets) | `FLAG[*BaTtleofRobert4VS@RoBerT1]` |
 | 7 | Square One | — |
-| 8 | The Hidden Payload | — (host down) |
 
 ---
 
