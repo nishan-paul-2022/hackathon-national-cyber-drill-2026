@@ -44,7 +44,35 @@ The drill covers the following **11** categories:
 
 ---
 
-## 4️⃣ Tools
+## 4️⃣ Problems
+
+One challenge set per category — here's what each one asks you to do, in plain words:
+
+| # | Category | What you have to do |
+| :---: | :--- | :--- |
+| **1** | 📋 **Risk, Audit, GRC, Backup** | Audit a server, prove it follows the rules, and keep the backups safe. |
+| **2** | 🔬 **Digital Forensics** | Dig through disks, logs, and memory to recover what was deleted or hidden. |
+| **3** | 🌐 **Web** | Break into a vulnerable website the way a real attacker would. |
+| **4** | 📡 **Networking** | Read captured traffic to find out what was sent across the wire. |
+| **5** | 🔐 **Cryptography** | Crack the weak encryption and reveal the hidden message. |
+| **6** | ⚙️ **Reverse Engineering** | Take a program apart to find the secret it's hiding inside. |
+| **7** | 💥 **Binary Exploit** | Abuse a buggy program's memory to hijack and control it. |
+| **8** | 🕵️ **OSINT** | Track someone down using only the clues they left in public. |
+| **9** | 🚨 **Incident Response** | Investigate a hacked machine and rebuild the story of the attack. |
+| **10** | 🧗 **Boot 2 Root / VAPT** | Find a way in, then climb from a normal user up to full root. |
+| **11** | 🧩 **Misc. (Steganography)** | Spot the messages hidden inside images, files, and archives. |
+
+---
+
+## 5️⃣ Tools
+
+**📋 Risk / Audit / GRC / Backup**
+
+| Tool | Purpose |
+| :--- | :--- |
+| **Lynis** | System security auditing and hardening checks |
+| **OpenSCAP (oscap)** | Compliance and configuration scanning |
+| **rsync** | File synchronization and backups |
 
 **🔬 Digital Forensics**
 
@@ -189,17 +217,9 @@ The drill covers the following **11** categories:
 | **FFmpeg** | Audio/video extraction and manipulation |
 | **SoX** | Audio analysis and spectrogram generation |
 
-**📋 Risk / Audit / GRC / Backup**
-
-| Tool | Purpose |
-| :--- | :--- |
-| **Lynis** | System security auditing and hardening checks |
-| **OpenSCAP (oscap)** | Compliance and configuration scanning |
-| **rsync** | File synchronization and backups |
-
 ---
 
-## 5️⃣ Lab Environment
+## 6️⃣ Lab Environment
 
 CLI-first Kali toolbox in Docker — 96 tools in one image, host stays clean.
 
@@ -216,7 +236,7 @@ CLI-first Kali toolbox in Docker — 96 tools in one image, host stays clean.
 | `./lab/lab.sh scrap` | Remove image + containers, keep files |
 | `./lab/lab.sh nuke` | Remove everything |
 
-## 6️⃣ Resources
+## 7️⃣ Resources
 
 **📝 Writeups**
 

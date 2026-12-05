@@ -128,3 +128,37 @@ Legend for tool status:
 ---
 
 **Status: all 8 priority items addressed.** Every lab-installed tool that can be honestly exercised offline now has a verified challenge; the only remaining `❌` tools (`theHarvester`, `recon-ng`, `holehe`) are documented live-engagement-only because they fundamentally require live internet third-party services.
+
+---
+
+## 4. Post-review verification (2026-12-05)
+
+Independent pass: all **9 upgraded challenges were re-run live in the lab** and every
+flag was recovered end-to-end. Two documentation defects were found and fixed, plus a
+few hygiene issues. All fixes re-verified.
+
+### Defects found & fixed
+| # | Where | Defect | Fix (verified) |
+|---|---|---|---|
+| D1 | `03-web/hard` Step 3 | `wpscan --no-update` aborts with *"Scan Aborted: Update required"* on a freshly built/recreated container — the vuln DB wasn't baked in or persisted, and no `wpscan --update` step was documented. | Added `RUN wpscan --update --no-banner` as a late layer in `lab/Dockerfile` so the DB ships in the image. Rebuilt; confirmed `--no-update -e u` enumerates `admin`+`blogadmin` on a force-recreated container. Solution note added. |
+| D2 | `02-forensics/hard` Step 11 | ISF-install used `python3 -c 'import volatility3…'` to locate `symbols/linux`, but vol3 is a **git checkout** here (not a pip module) → `ModuleNotFoundError`, ISF never installed, `pslist`/`envars` returned nothing. | Solution now uses the real path `/opt/volatility3/volatility3/symbols/linux`. Verified `linux.pslist`/`linux.envars` recover `sysupdated` (pid 413) + the C2 token. |
+
+### Hygiene fixes
+- **No-comments rule** restored: stripped comments from `lab/docker-compose.yml` (recon topology), `problem/08-osint/hard/id-server.py` (docstring + inline), and `problem/08-osint/hard/osint-id.sh` (header block).
+- `03-web/hard` Step 3 expected output corrected (`blogadmin` is found via *Wp Json Api*, not *Author Id Brute Forcing*).
+
+### Live re-verification matrix
+| Challenge | Result |
+|---|---|
+| 01-grc/easy (lynis) | ✅ `LOGG-2138` fires on a full audit → flag |
+| 02-forensics/hard (vol3) | ✅ Part A fd-recovery + Part B pslist/envars → both flags (after D2 fix) |
+| 03-web/hard (wpscan) | ✅ user-enum + hydra + private-post read → flag (after D1 fix) |
+| 06-reversing/easy (UPX) | ✅ `upx -d` + password → flag |
+| 07-pwn/hard (ret2libc) | ✅ full exploit, `one_gadget 0xdff8f` matches shipped libc → flag |
+| 08-osint/hard (sherlock) | ✅ whois pivot + `sherlock --local` → flag; site list restored |
+| 09-ir/medium (chainsaw) | ✅ search+decode (Part 1) + `chainsaw hunt` detection (Part 2) → flag |
+| 10-vapt/easy (arp-scan/traceroute) | ✅ arp-scan finds the segment + real 2-hop traceroute → flag |
+| 11-misc/medium (pdfcrack) | ✅ fcrackzip → pdfcrack → pdftotext → flag |
+
+> Note: D1's fix lives in the Docker image — teammates must `./lab/lab.sh build` once to
+> pick up the baked-in wpscan DB.
