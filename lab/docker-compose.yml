@@ -15,6 +15,7 @@ services:
       - NET_RAW
     volumes:
       - ./workspace:/root/workspace
+      - ../ncd-2026-problem:/root/problem:ro
     networks:
       - labnet
       - reconnet

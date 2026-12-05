@@ -1,0 +1,6494 @@
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+ipconfig /all
+net user
+net view
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net user
+cmdkey /list
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net view
+net user
+dir C:\\Users
+ipconfig /all
+net view
+net user
+systeminfo
+cmdkey /list
+net localgroup administrators
+net view
+whoami
+net view
+net view
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+net view
+net user
+net user
+net user
+net user
+ipconfig /all
+cmdkey /list
+whoami
+systeminfo
+systeminfo
+systeminfo
+dir C:\\Users
+cmdkey /list
+net user
+cmdkey /list
+net user
+dir C:\\Users
+cmdkey /list
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net localgroup administrators
+net localgroup administrators
+whoami
+net user
+dir C:\\Users
+net user
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+net user
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+systeminfo
+net view
+net view
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+ipconfig /all
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+dir C:\\Users
+whoami
+net user
+net user
+ipconfig /all
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+cmdkey /list
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+net localgroup administrators
+cmdkey /list
+net localgroup administrators
+net localgroup administrators
+ipconfig /all
+whoami
+net localgroup administrators
+whoami
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+dir C:\\Users
+net view
+dir C:\\Users
+net user
+cmdkey /list
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+whoami
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+net view
+systeminfo
+cmdkey /list
+net localgroup administrators
+ipconfig /all
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net localgroup administrators
+whoami
+cmdkey /list
+dir C:\\Users
+systeminfo
+whoami
+whoami
+systeminfo
+ipconfig /all
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+whoami
+ipconfig /all
+cmdkey /list
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+cmdkey /list
+systeminfo
+net localgroup administrators
+dir C:\\Users
+systeminfo
+dir C:\\Users
+net view
+whoami
+systeminfo
+ipconfig /all
+net user
+cmdkey /list
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+ipconfig /all
+systeminfo
+whoami
+net localgroup administrators
+whoami
+whoami
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+ipconfig /all
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+systeminfo
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+whoami
+systeminfo
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+net user
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+systeminfo
+dir C:\\Users
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+whoami
+cmdkey /list
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net view
+dir C:\\Users
+cmdkey /list
+net user
+whoami
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net view
+ipconfig /all
+systeminfo
+ipconfig /all
+cmdkey /list
+net user
+net user
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+cmdkey /list
+whoami
+ipconfig /all
+net view
+net localgroup administrators
+net localgroup administrators
+whoami
+net localgroup administrators
+net view
+cmdkey /list
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net localgroup administrators
+ipconfig /all
+net user
+net localgroup administrators
+systeminfo
+cmdkey /list
+net view
+whoami
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+net user
+net localgroup administrators
+whoami
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net view
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+net localgroup administrators
+net localgroup administrators
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net view
+net localgroup administrators
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+systeminfo
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+whoami
+systeminfo
+whoami
+ipconfig /all
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+whoami
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+systeminfo
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+net view
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net localgroup administrators
+whoami
+net view
+net user
+net localgroup administrators
+whoami
+whoami
+net user
+systeminfo
+net localgroup administrators
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+systeminfo
+whoami
+net localgroup administrators
+net view
+systeminfo
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+cmdkey /list
+whoami
+net localgroup administrators
+cmdkey /list
+systeminfo
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+systeminfo
+systeminfo
+ipconfig /all
+systeminfo
+whoami
+net user
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+net view
+net localgroup administrators
+net user
+ipconfig /all
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+cmdkey /list
+net view
+cmdkey /list
+net view
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+net localgroup administrators
+net view
+net localgroup administrators
+whoami
+net localgroup administrators
+ipconfig /all
+ipconfig /all
+net localgroup administrators
+cmdkey /list
+net user
+ipconfig /all
+dir C:\\Users
+cmdkey /list
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+cmdkey /list
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+systeminfo
+ipconfig /all
+net localgroup administrators
+whoami
+net view
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net user
+net user
+systeminfo
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+ipconfig /all
+net view
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net user
+whoami
+net localgroup administrators
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+whoami
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+dir C:\\Users
+cmdkey /list
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+net localgroup administrators
+net user
+whoami
+net user
+net user
+ipconfig /all
+net view
+net localgroup administrators
+whoami
+net user
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+dir C:\\Users
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+net view
+net user
+systeminfo
+net view
+net localgroup administrators
+systeminfo
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+ipconfig /all
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net view
+whoami
+cmdkey /list
+systeminfo
+ipconfig /all
+cmdkey /list
+whoami
+cmdkey /list
+ipconfig /all
+ipconfig /all
+whoami
+whoami
+cmdkey /list
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net user
+ipconfig /all
+systeminfo
+net user
+whoami
+cmdkey /list
+whoami
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+whoami
+cmdkey /list
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+whoami
+net view
+ipconfig /all
+systeminfo
+whoami
+ipconfig /all
+ipconfig /all
+net localgroup administrators
+net view
+ipconfig /all
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+whoami
+dir C:\\Users
+dir C:\\Users
+net user
+whoami
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+cmdkey /list
+ipconfig /all
+net user
+net localgroup administrators
+net view
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+whoami
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net view
+dir C:\\Users
+systeminfo
+net view
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+systeminfo
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+systeminfo
+net user
+net user
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net user
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+systeminfo
+ipconfig /all
+ipconfig /all
+net view
+whoami
+systeminfo
+net user
+systeminfo
+net view
+whoami
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+ipconfig /all
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+whoami
+whoami
+net localgroup administrators
+whoami
+whoami
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+whoami
+dir C:\\Users
+whoami
+net user
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+whoami
+net user
+cmdkey /list
+ipconfig /all
+whoami
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+whoami
+systeminfo
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net view
+cmdkey /list
+net user
+cmdkey /list
+net view
+net localgroup administrators
+net view
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+cmdkey /list
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+cmdkey /list
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net user
+dir C:\\Users
+cmdkey /list
+systeminfo
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+ipconfig /all
+net view
+net localgroup administrators
+ipconfig /all
+whoami
+systeminfo
+net localgroup administrators
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net user
+systeminfo
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+systeminfo
+dir C:\\Users
+dir C:\\Users
+net localgroup administrators
+systeminfo
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net user
+ipconfig /all
+ipconfig /all
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net view
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+dir C:\\Users
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+whoami
+whoami
+dir C:\\Users
+net view
+dir C:\\Users
+net localgroup administrators
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+systeminfo
+ipconfig /all
+net view
+ipconfig /all
+ipconfig /all
+systeminfo
+systeminfo
+net view
+systeminfo
+net user
+systeminfo
+net view
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+whoami
+net localgroup administrators
+net localgroup administrators
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+net localgroup administrators
+ipconfig /all
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+net view
+cmdkey /list
+cmdkey /list
+net view
+net localgroup administrators
+cmdkey /list
+net user
+ipconfig /all
+systeminfo
+whoami
+net localgroup administrators
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+ipconfig /all
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+systeminfo
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+net user
+whoami
+net user
+ipconfig /all
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+cmdkey /list
+systeminfo
+whoami
+net user
+nltest /dsgetdc:ad.lab.test
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net view
+whoami
+net user
+net localgroup administrators
+net localgroup administrators
+whoami
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+net user
+cmdkey /list
+dir C:\\Users
+net view
+cmdkey /list
+net user
+net user
+systeminfo
+cmdkey /list
+systeminfo
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+dir C:\\Users
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net user
+systeminfo
+net localgroup administrators
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+dir C:\\Users
+systeminfo
+net view
+dir C:\\Users
+net localgroup administrators
+net user
+ipconfig /all
+systeminfo
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net view
+systeminfo
+cmdkey /list
+net localgroup administrators
+net user
+whoami
+dir C:\\Users
+net view
+dir C:\\Users
+net view
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+whoami
+dir C:\\Users
+net view
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net user
+net localgroup administrators
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+net user
+net localgroup administrators
+dir C:\\Users
+net view
+ipconfig /all
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+net localgroup administrators
+net user
+net user
+net localgroup administrators
+cmdkey /list
+whoami
+systeminfo
+net user
+net user
+nltest /dsgetdc:ad.lab.test
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+cmdkey /list
+dir C:\\Users
+systeminfo
+ipconfig /all
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+systeminfo
+net view
+systeminfo
+whoami
+net localgroup administrators
+dir C:\\Users
+ipconfig /all
+net user
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+net user
+net localgroup administrators
+dir C:\\Users
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+dir C:\\Users
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net view
+net user
+ipconfig /all
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net user
+net user
+net user
+dir C:\\Users
+dir C:\\Users
+net view
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+systeminfo
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+cmdkey /list
+net user
+net localgroup administrators
+systeminfo
+net user
+ipconfig /all
+systeminfo
+ipconfig /all
+net view
+net user
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net view
+net localgroup administrators
+systeminfo
+cmdkey /list
+cmdkey /list
+dir C:\\Users
+net user
+net localgroup administrators
+ipconfig /all
+dir C:\\Users
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+dir C:\\Users
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net user
+net view
+ipconfig /all
+net view
+cmdkey /list
+whoami
+cmdkey /list
+whoami
+whoami
+net view
+systeminfo
+cmdkey /list
+net view
+whoami
+dir C:\\Users
+cmdkey /list
+net localgroup administrators
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+net localgroup administrators
+whoami
+net user
+whoami
+net user
+net user
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+net localgroup administrators
+ipconfig /all
+net view
+net localgroup administrators
+net localgroup administrators
+systeminfo
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+whoami
+net view
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+net view
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net user
+net view
+whoami
+net user
+cmdkey /list
+dir C:\\Users
+ipconfig /all
+net user
+net view
+net user
+net view
+net view
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+cmdkey /list
+net user
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+whoami
+net view
+ipconfig /all
+cmdkey /list
+net localgroup administrators
+whoami
+cmdkey /list
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+systeminfo
+cmdkey /list
+ipconfig /all
+ipconfig /all
+net user
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net view
+net user
+whoami
+cmdkey /list
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net user
+whoami
+whoami
+systeminfo
+cmdkey /list
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+dir C:\\Users
+systeminfo
+cmdkey /list
+systeminfo
+ipconfig /all
+whoami
+whoami
+net localgroup administrators
+net user
+dir C:\\Users
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+whoami
+net localgroup administrators
+net localgroup administrators
+whoami
+cmdkey /list
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+dir C:\\Users
+net user
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net user
+net localgroup administrators
+ipconfig /all
+systeminfo
+net localgroup administrators
+systeminfo
+net user
+net user
+net localgroup administrators
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+whoami
+net user
+net localgroup administrators
+cmdkey /list
+net user
+net localgroup administrators
+net user
+whoami
+systeminfo
+dir C:\\Users
+systeminfo
+net user
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+net localgroup administrators
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+systeminfo
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+net user
+net user
+dir C:\\Users
+systeminfo
+net localgroup administrators
+systeminfo
+systeminfo
+systeminfo
+dir C:\\Users
+net view
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net localgroup administrators
+systeminfo
+net user
+systeminfo
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+ipconfig /all
+cmdkey /list
+ipconfig /all
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+cmdkey /list
+net user
+systeminfo
+net localgroup administrators
+systeminfo
+cmdkey /list
+ipconfig /all
+net view
+ipconfig /all
+systeminfo
+dir C:\\Users
+net user
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+ipconfig /all
+whoami
+dir C:\\Users
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net localgroup administrators
+net view
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net view
+cmdkey /list
+net user
+whoami
+systeminfo
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+ipconfig /all
+dir C:\\Users
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+whoami
+dir C:\\Users
+ipconfig /all
+net user
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+systeminfo
+ipconfig /all
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+whoami
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+ipconfig /all
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+cmdkey /list
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+whoami
+net view
+net view
+cmdkey /list
+systeminfo
+systeminfo
+net view
+net user
+cmdkey /list
+cmdkey /list
+net localgroup administrators
+net view
+cmdkey /list
+cmdkey /list
+whoami
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net view
+ipconfig /all
+systeminfo
+net localgroup administrators
+cmdkey /list
+net view
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+net view
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+net localgroup administrators
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+cmdkey /list
+net localgroup administrators
+dir C:\\Users
+net user
+net localgroup administrators
+net localgroup administrators
+net user
+dir C:\\Users
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net user
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+net user
+systeminfo
+ipconfig /all
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+dir C:\\Users
+ipconfig /all
+cmdkey /list
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+systeminfo
+systeminfo
+net user
+net localgroup administrators
+cmdkey /list
+systeminfo
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+cmdkey /list
+net user
+cmdkey /list
+net user
+systeminfo
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+ipconfig /all
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net user
+net view
+whoami
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net user
+dir C:\\Users
+net view
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+cmdkey /list
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net view
+whoami
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+systeminfo
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+whoami
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+dir C:\\Users
+systeminfo
+dir C:\\Users
+systeminfo
+ipconfig /all
+net user
+dir C:\\Users
+systeminfo
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+dir C:\\Users
+net view
+net user
+dir C:\\Users
+systeminfo
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net localgroup administrators
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+cmdkey /list
+cmdkey /list
+cmdkey /list
+whoami
+dir C:\\Users
+whoami
+whoami
+dir C:\\Users
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+systeminfo
+cmdkey /list
+systeminfo
+dir C:\\Users
+net view
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+whoami
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net user
+ipconfig /all
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net view
+whoami
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+ipconfig /all
+net user
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net localgroup administrators
+dir C:\\Users
+whoami
+systeminfo
+whoami
+nltest /dsgetdc:ad.lab.test
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+ipconfig /all
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+whoami
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+net user
+systeminfo
+systeminfo
+net view
+ipconfig /all
+cmdkey /list
+ipconfig /all
+systeminfo
+systeminfo
+systeminfo
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+ipconfig /all
+net user
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+cmdkey /list
+whoami
+net view
+ipconfig /all
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net localgroup administrators
+whoami
+cmdkey /list
+whoami
+dir C:\\Users
+systeminfo
+dir C:\\Users
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net localgroup administrators
+systeminfo
+cmdkey /list
+ipconfig /all
+net view
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+whoami
+net user
+net user
+net user
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+cmdkey /list
+net localgroup administrators
+net localgroup administrators
+systeminfo
+cmdkey /list
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+net user
+whoami
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+net view
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+ipconfig /all
+dir C:\\Users
+net view
+cmdkey /list
+ipconfig /all
+net view
+net user
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+dir C:\\Users
+net view
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net view
+systeminfo
+ipconfig /all
+cmdkey /list
+net user
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net user
+ipconfig /all
+dir C:\\Users
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+ipconfig /all
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+whoami
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+whoami
+net localgroup administrators
+net user
+systeminfo
+whoami
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+systeminfo
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+net view
+net user
+dir C:\\Users
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+cmdkey /list
+net view
+cmdkey /list
+systeminfo
+net localgroup administrators
+ipconfig /all
+whoami
+net view
+net user
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+systeminfo
+net user
+systeminfo
+systeminfo
+whoami
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net user
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+net user
+net user
+net localgroup administrators
+net localgroup administrators
+net user
+ipconfig /all
+whoami
+ipconfig /all
+net localgroup administrators
+net user
+net user
+cmdkey /list
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+systeminfo
+ipconfig /all
+systeminfo
+whoami
+net localgroup administrators
+systeminfo
+dir C:\\Users
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+ipconfig /all
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net view
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+ipconfig /all
+cmdkey /list
+net localgroup administrators
+net user
+systeminfo
+ipconfig /all
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+systeminfo
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+net view
+cmdkey /list
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+net user
+cmdkey /list
+net localgroup administrators
+dir C:\\Users
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+whoami
+systeminfo
+ipconfig /all
+net view
+whoami
+whoami
+net user
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+whoami
+whoami
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+systeminfo
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+net user
+cmdkey /list
+ipconfig /all
+net localgroup administrators
+systeminfo
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+systeminfo
+net view
+net user
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+whoami
+whoami
+cmdkey /list
+net user
+net localgroup administrators
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net user
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+whoami
+net localgroup administrators
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+dir C:\\Users
+net view
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+cmdkey /list
+whoami
+ipconfig /all
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+cmdkey /list
+ipconfig /all
+cmdkey /list
+ipconfig /all
+cmdkey /list
+systeminfo
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+dir C:\\Users
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+net localgroup administrators
+systeminfo
+net view
+net view
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+ipconfig /all
+whoami
+ipconfig /all
+net view
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+whoami
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+systeminfo
+net user
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+net user
+net view
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+ipconfig /all
+systeminfo
+cmdkey /list
+net view
+whoami
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+net view
+net localgroup administrators
+net view
+nltest /dsgetdc:ad.lab.test
+whoami
+net view
+net user
+nltest /dsgetdc:ad.lab.test
+net user
+net user
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+systeminfo
+nltest /dsgetdc:ad.lab.test
+whoami
+net user
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+cmdkey /list
+ipconfig /all
+net view
+whoami
+dir C:\\Users
+cmdkey /list
+net view
+whoami
+net localgroup administrators
+dir C:\\Users
+net view
+net localgroup administrators
+systeminfo
+cmdkey /list
+cmdkey /list
+ipconfig /all
+cmdkey /list
+ipconfig /all
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net localgroup administrators
+net user
+net localgroup administrators
+systeminfo
+dir C:\\Users
+ipconfig /all
+dir C:\\Users
+systeminfo
+systeminfo
+whoami
+net user
+ipconfig /all
+net view
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net user
+ipconfig /all
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+net user
+net localgroup administrators
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+whoami
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net view
+dir C:\\Users
+systeminfo
+net view
+net view
+cmdkey /list
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+net localgroup administrators
+whoami
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+whoami
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+net localgroup administrators
+net localgroup administrators
+net user
+dir C:\\Users
+systeminfo
+net user
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+systeminfo
+net user
+systeminfo
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net view
+net user
+whoami
+cmdkey /list
+net view
+whoami
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+net localgroup administrators
+net localgroup administrators
+net localgroup administrators
+net user
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+net user
+systeminfo
+systeminfo
+dir C:\\Users
+net user
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+systeminfo
+net localgroup administrators
+ipconfig /all
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+systeminfo
+systeminfo
+net user
+dir C:\\Users
+net user
+net localgroup administrators
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+net view
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+net user
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+net user
+net localgroup administrators
+net user
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net localgroup administrators
+systeminfo
+net user
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+whoami
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+dir C:\\Users
+net user
+net view
+net view
+net user
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+net view
+net view
+whoami
+net view
+dir C:\\Users
+ipconfig /all
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+net localgroup administrators
+net view
+systeminfo
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+ipconfig /all
+net view
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net user
+systeminfo
+net view
+ipconfig /all
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+cmdkey /list
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+dir C:\\Users
+net localgroup administrators
+systeminfo
+cmdkey /list
+net localgroup administrators
+net user
+net user
+net view
+net user
+net view
+cmdkey /list
+whoami
+net user
+systeminfo
+net user
+whoami
+whoami
+cmdkey /list
+net view
+ipconfig /all
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+net view
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+net view
+systeminfo
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net view
+net user
+systeminfo
+net view
+whoami
+dir C:\\Users
+ipconfig /all
+net user
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+dir C:\\Users
+net view
+dir C:\\Users
+net localgroup administrators
+ipconfig /all
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+net view
+net localgroup administrators
+systeminfo
+whoami
+net user
+net view
+net localgroup administrators
+net view
+net localgroup administrators
+ipconfig /all
+net view
+dir C:\\Users
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+net user
+whoami
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+net localgroup administrators
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+whoami
+net localgroup administrators
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+net user
+ipconfig /all
+net view
+whoami
+systeminfo
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+net localgroup administrators
+systeminfo
+cmdkey /list
+whoami
+systeminfo
+net localgroup administrators
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net view
+whoami
+net user
+net localgroup administrators
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+net user
+ipconfig /all
+dir C:\\Users
+net user
+net view
+cmdkey /list
+whoami
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+systeminfo
+whoami
+net localgroup administrators
+ipconfig /all
+net user
+cmdkey /list
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net localgroup administrators
+net view
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+net user
+cmdkey /list
+net user
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net user
+cmdkey /list
+whoami
+ipconfig /all
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+ipconfig /all
+cmdkey /list
+net user
+net user
+net user
+net view
+whoami
+cmdkey /list
+whoami
+ipconfig /all
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+ipconfig /all
+dir C:\\Users
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+systeminfo
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net user
+ipconfig /all
+whoami
+cmdkey /list
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+ipconfig /all
+net localgroup administrators
+net view
+whoami
+ipconfig /all
+systeminfo
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+cmdkey /list
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+whoami
+systeminfo
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+ipconfig /all
+ipconfig /all
+net user
+net view
+dir C:\\Users
+net localgroup administrators
+systeminfo
+systeminfo
+net localgroup administrators
+whoami
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+net localgroup administrators
+whoami
+net view
+net user
+net user
+dir C:\\Users
+cmdkey /list
+net user
+net localgroup administrators
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+systeminfo
+ipconfig /all
+net view
+whoami
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+whoami
+net localgroup administrators
+cmdkey /list
+net user
+net user
+dir C:\\Users
+ipconfig /all
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+systeminfo
+cmdkey /list
+net user
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+systeminfo
+net view
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+systeminfo
+systeminfo
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+ipconfig /all
+net user
+dir C:\\Users
+whoami
+cmdkey /list
+systeminfo
+systeminfo
+net view
+net localgroup administrators
+net localgroup administrators
+net view
+cmdkey /list
+dir C:\\Users
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net user
+net localgroup administrators
+net localgroup administrators
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+whoami
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+whoami
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+systeminfo
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net user
+systeminfo
+net view
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+cmdkey /list
+dir C:\\Users
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+systeminfo
+systeminfo
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+whoami
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+net view
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+cmdkey /list
+cmdkey /list
+ipconfig /all
+whoami
+ipconfig /all
+net view
+net user
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+ipconfig /all
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+whoami
+dir C:\\Users
+systeminfo
+dir C:\\Users
+net user
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+net localgroup administrators
+ipconfig /all
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+net localgroup administrators
+net user
+systeminfo
+cmdkey /list
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net view
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+net view
+cmdkey /list
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+whoami
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net view
+whoami
+net localgroup administrators
+cmdkey /list
+systeminfo
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+ipconfig /all
+systeminfo
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+systeminfo
+net user
+ipconfig /all
+net view
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+nltest /dsgetdc:ad.lab.test
+whoami
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+ipconfig /all
+whoami
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+cmdkey /list
+net user
+systeminfo
+net user
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+whoami
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+net view
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net user
+net localgroup administrators
+net view
+net localgroup administrators
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+systeminfo
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net user
+ipconfig /all
+systeminfo
+dir C:\\Users
+net view
+whoami
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+net localgroup administrators
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+systeminfo
+net view
+whoami
+ipconfig /all
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+whoami
+whoami
+net localgroup administrators
+ipconfig /all
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+net view
+systeminfo
+dir C:\\Users
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+net view
+systeminfo
+cmdkey /list
+systeminfo
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+systeminfo
+net localgroup administrators
+dir C:\\Users
+net view
+cmdkey /list
+dir C:\\Users
+net view
+dir C:\\Users
+net view
+net user
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+net view
+net view
+net localgroup administrators
+net view
+whoami
+dir C:\\Users
+net view
+net localgroup administrators
+dir C:\\Users
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net view
+systeminfo
+net view
+dir C:\\Users
+cmdkey /list
+net view
+net user
+whoami
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+net user
+net view
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net localgroup administrators
+net view
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+net localgroup administrators
+net user
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net user
+net user
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net localgroup administrators
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+cmdkey /list
+net view
+cmdkey /list
+whoami
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net user
+net user
+cmdkey /list
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+whoami
+net localgroup administrators
+net view
+ipconfig /all
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+cmdkey /list
+systeminfo
+dir C:\\Users
+systeminfo
+systeminfo
+whoami
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+dir C:\\Users
+cmdkey /list
+net view
+ipconfig /all
+ipconfig /all
+ipconfig /all
+cmdkey /list
+net view
+net user
+net user
+cmdkey /list
+net view
+dir C:\\Users
+whoami
+systeminfo
+net user
+cmdkey /list
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+systeminfo
+net localgroup administrators
+net localgroup administrators
+systeminfo
+ipconfig /all
+cmdkey /list
+ipconfig /all
+systeminfo
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+systeminfo
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+whoami
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+cmdkey /list
+net view
+cmdkey /list
+ipconfig /all
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+net user
+whoami
+dir C:\\Users
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+systeminfo
+whoami
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+net user
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+net user
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+systeminfo
+dir C:\\Users
+dir C:\\Users
+systeminfo
+net user
+whoami
+net view
+whoami
+systeminfo
+net localgroup administrators
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+dir C:\\Users
+net view
+systeminfo
+systeminfo
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+net user
+systeminfo
+ipconfig /all
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+systeminfo
+ipconfig /all
+whoami
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+ipconfig /all
+net user
+dir C:\\Users
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+systeminfo
+cmdkey /list
+whoami
+ipconfig /all
+whoami
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+net user
+net localgroup administrators
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+dir C:\\Users
+systeminfo
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net view
+systeminfo
+ipconfig /all
+net user
+systeminfo
+whoami
+net view
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+ipconfig /all
+ipconfig /all
+whoami
+dir C:\\Users
+net localgroup administrators
+whoami
+net view
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+cmdkey /list
+net localgroup administrators
+whoami
+whoami
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+systeminfo
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+net localgroup administrators
+whoami
+whoami
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+net user
+systeminfo
+net user
+systeminfo
+net view
+systeminfo
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net view
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+net user
+cmdkey /list
+whoami
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+cmdkey /list
+systeminfo
+ipconfig /all
+cmdkey /list
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+cmdkey /list
+net localgroup administrators
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+cmdkey /list
+systeminfo
+whoami
+systeminfo
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+whoami
+systeminfo
+systeminfo
+systeminfo
+ipconfig /all
+whoami
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+net localgroup administrators
+dir C:\\Users
+systeminfo
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net view
+net localgroup administrators
+systeminfo
+cmdkey /list
+whoami
+whoami
+systeminfo
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+net user
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+ipconfig /all
+net user
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+cmdkey /list
+net user
+cmdkey /list
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+cmdkey /list
+net user
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+whoami
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+ipconfig /all
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net view
+systeminfo
+dir C:\\Users
+systeminfo
+net user
+whoami
+cmdkey /list
+net localgroup administrators
+net view
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+net view
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net localgroup administrators
+net view
+systeminfo
+cmdkey /list
+dir C:\\Users
+net user
+whoami
+cmdkey /list
+ipconfig /all
+net view
+whoami
+whoami
+net user
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+ipconfig /all
+ipconfig /all
+systeminfo
+net view
+dir C:\\Users
+systeminfo
+net localgroup administrators
+dir C:\\Users
+net view
+systeminfo
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+whoami
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+cmdkey /list
+net view
+systeminfo
+systeminfo
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+dir C:\\Users
+whoami
+ipconfig /all
+whoami
+net localgroup administrators
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+net user
+net localgroup administrators
+net view
+cmdkey /list
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+systeminfo
+ipconfig /all
+net view
+net user
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+dir C:\\Users
+systeminfo
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+cmdkey /list
+dir C:\\Users
+ipconfig /all
+cmdkey /list
+cmdkey /list
+ipconfig /all
+cmdkey /list
+systeminfo
+net view
+net localgroup administrators
+dir C:\\Users
+net user
+net user
+net user
+whoami
+cmdkey /list
+dir C:\\Users
+net user
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+net view
+systeminfo
+ipconfig /all
+systeminfo
+net localgroup administrators
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+systeminfo
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+systeminfo
+ipconfig /all
+cmdkey /list
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+whoami
+ipconfig /all
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+whoami
+net view
+net user
+ipconfig /all
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+cmdkey /list
+ipconfig /all
+ipconfig /all
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+net view
+whoami
+net localgroup administrators
+dir C:\\Users
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+ipconfig /all
+ipconfig /all
+whoami
+cmdkey /list
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+cmdkey /list
+net localgroup administrators
+net user
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+systeminfo
+dir C:\\Users
+net view
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+cmdkey /list
+cmdkey /list
+whoami
+cmdkey /list
+ipconfig /all
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net view
+cmdkey /list
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+whoami
+cmdkey /list
+systeminfo
+ipconfig /all
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+cmdkey /list
+cmdkey /list
+systeminfo
+dir C:\\Users
+net view
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+net localgroup administrators
+whoami
+net localgroup administrators
+cmdkey /list
+whoami
+systeminfo
+net user
+cmdkey /list
+whoami
+net view
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+systeminfo
+net view
+net view
+net localgroup administrators
+net user
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+ipconfig /all
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+whoami
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+ipconfig /all
+systeminfo
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+cmdkey /list
+net user
+ipconfig /all
+whoami
+whoami
+net view
+systeminfo
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+cmdkey /list
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net view
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+net user
+ipconfig /all
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+whoami
+ipconfig /all
+cmdkey /list
+ipconfig /all
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net view
+cmdkey /list
+net user
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net localgroup administrators
+ipconfig /all
+whoami
+ipconfig /all
+net localgroup administrators
+cmdkey /list
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net view
+systeminfo
+cmdkey /list
+systeminfo
+dir C:\\Users
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+systeminfo
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net user
+systeminfo
+systeminfo
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net user
+ipconfig /all
+net user
+net localgroup administrators
+net user
+net localgroup administrators
+dir C:\\Users
+net user
+net localgroup administrators
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+net localgroup administrators
+cmdkey /list
+whoami
+net user
+net localgroup administrators
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+whoami
+whoami
+net localgroup administrators
+net user
+net view
+net localgroup administrators
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net localgroup administrators
+net view
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net view
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net view
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+systeminfo
+whoami
+net view
+net view
+net user
+ipconfig /all
+dir C:\\Users
+cmdkey /list
+net user
+cmdkey /list
+net user
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+ipconfig /all
+systeminfo
+net user
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+net view
+net user
+dir C:\\Users
+ipconfig /all
+cmdkey /list
+cmdkey /list
+systeminfo
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+whoami
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+net user
+ipconfig /all
+net view
+dir C:\\Users
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+systeminfo
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+cmdkey /list
+net user
+net view
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net localgroup administrators
+net view
+net user
+systeminfo
+systeminfo
+systeminfo
+whoami
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+whoami
+net user
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net view
+net view
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net view
+ipconfig /all
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+systeminfo
+ipconfig /all
+cmdkey /list
+ipconfig /all
+whoami
+dir C:\\Users
+ipconfig /all
+ipconfig /all
+whoami
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+net view
+net localgroup administrators
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+whoami
+whoami
+ipconfig /all
+systeminfo
+ipconfig /all
+net view
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+whoami
+net view
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+systeminfo
+net user
+net localgroup administrators
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+net user
+ipconfig /all
+ipconfig /all
+net user
+net user
+net view
+net localgroup administrators
+net user
+whoami
+net view
+systeminfo
+whoami
+ipconfig /all
+net user
+systeminfo
+systeminfo
+dir C:\\Users
+dir C:\\Users
+net localgroup administrators
+systeminfo
+cmdkey /list
+net user
+whoami
+net localgroup administrators
+dir C:\\Users
+net user
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+whoami
+net localgroup administrators
+net view
+dir C:\\Users
+net localgroup administrators
+whoami
+net view
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+whoami
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+systeminfo
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+whoami
+systeminfo
+dir C:\\Users
+systeminfo
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+net localgroup administrators
+net localgroup administrators
+systeminfo
+systeminfo
+whoami
+dir C:\\Users
+systeminfo
+net user
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+whoami
+systeminfo
+systeminfo
+dir C:\\Users
+net user
+whoami
+systeminfo
+cmdkey /list
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+ipconfig /all
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+ipconfig /all
+net localgroup administrators
+net user
+net user
+net view
+whoami
+net view
+systeminfo
+systeminfo
+net user
+whoami
+cmdkey /list
+net user
+net view
+whoami
+cmdkey /list
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+cmdkey /list
+systeminfo
+cmdkey /list
+systeminfo
+ipconfig /all
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+ipconfig /all
+whoami
+net view
+net user
+net view
+ipconfig /all
+net view
+whoami
+systeminfo
+dir C:\\Users
+net user
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+systeminfo
+cmdkey /list
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+ipconfig /all
+whoami
+whoami
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+whoami
+ipconfig /all
+ipconfig /all
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+cmdkey /list
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net localgroup administrators
+net view
+net localgroup administrators
+net view
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+dir C:\\Users
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+net view
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+net user
+ipconfig /all
+net view
+net user
+nltest /dsgetdc:ad.lab.test
+net view
+net user
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+dir C:\\Users
+whoami
+net view
+net user
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+ipconfig /all
+net localgroup administrators
+whoami
+systeminfo
+ipconfig /all
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+net user
+net user
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+whoami
+dir C:\\Users
+systeminfo
+whoami
+net user
+whoami
+net user
+whoami
+cmdkey /list
+whoami
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+systeminfo
+whoami
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+net user
+whoami
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+net user
+net localgroup administrators
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+ipconfig /all
+dir C:\\Users
+cmdkey /list
+net localgroup administrators
+net localgroup administrators
+ipconfig /all
+net view
+whoami
+dir C:\\Users
+systeminfo
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+net user
+net user
+nltest /dsgetdc:ad.lab.test
+net user
+net localgroup administrators
+net localgroup administrators
+net localgroup administrators
+ipconfig /all
+whoami
+ipconfig /all
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+ipconfig /all
+cmdkey /list
+dir C:\\Users
+net user
+net user
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+cmdkey /list
+systeminfo
+net view
+net localgroup administrators
+dir C:\\Users
+cmdkey /list
+whoami
+net view
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+net user
+systeminfo
+systeminfo
+net view
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+systeminfo
+net view
+net user
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+systeminfo
+net view
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+net user
+net view
+whoami
+ipconfig /all
+net user
+cmdkey /list
+whoami
+systeminfo
+systeminfo
+dir C:\\Users
+whoami
+ipconfig /all
+net localgroup administrators
+cmdkey /list
+systeminfo
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+cmdkey /list
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+dir C:\\Users
+net view
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net user
+net localgroup administrators
+systeminfo
+net localgroup administrators
+systeminfo
+net user
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+ipconfig /all
+net view
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+systeminfo
+net view
+systeminfo
+whoami
+ipconfig /all
+net view
+cmdkey /list
+whoami
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net localgroup administrators
+whoami
+whoami
+net user
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+ipconfig /all
+whoami
+net user
+net view
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+dir C:\\Users
+net localgroup administrators
+net view
+net user
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+net user
+net user
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+dir C:\\Users
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+net user
+net view
+dir C:\\Users
+net view
+ipconfig /all
+net localgroup administrators
+net view
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net localgroup administrators
+dir C:\\Users
+net user
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net localgroup administrators
+cmdkey /list
+net user
+net user
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+cmdkey /list
+systeminfo
+net localgroup administrators
+net user
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+dir C:\\Users
+net user
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+cmdkey /list
+whoami
+ipconfig /all
+net view
+net view
+ipconfig /all
+net user
+whoami
+ipconfig /all
+whoami
+net view
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+systeminfo
+cmdkey /list
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+systeminfo
+net view
+whoami
+whoami
+systeminfo
+cmdkey /list
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+systeminfo
+net localgroup administrators
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+systeminfo
+ipconfig /all
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+net user
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net localgroup administrators
+net user
+ipconfig /all
+cmdkey /list
+net localgroup administrators
+cmdkey /list
+cmdkey /list
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+whoami
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net user
+net view
+dir C:\\Users
+systeminfo
+net localgroup administrators
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+ipconfig /all
+cmdkey /list
+whoami
+whoami
+dir C:\\Users
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net view
+cmdkey /list
+whoami
+ipconfig /all
+net localgroup administrators
+net user
+ipconfig /all
+dir C:\\Users
+whoami
+net localgroup administrators
+dir C:\\Users
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+ipconfig /all
+cmdkey /list
+systeminfo
+net view
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+ipconfig /all
+systeminfo
+net user
+cmdkey /list
+whoami
+net view
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net view
+ipconfig /all
+net view
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+whoami
+cmdkey /list
+whoami
+cmdkey /list
+ipconfig /all
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+net view
+cmdkey /list
+systeminfo
+cmdkey /list
+whoami
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+cmdkey /list
+net view
+net localgroup administrators
+net view
+dir C:\\Users
+systeminfo
+dir C:\\Users
+cmdkey /list
+net view
+dir C:\\Users
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+whoami
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+dir C:\\Users
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+dir C:\\Users
+systeminfo
+dir C:\\Users
+systeminfo
+cmdkey /list
+net view
+systeminfo
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+systeminfo
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net user
+net user
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+dir C:\\Users
+whoami
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net localgroup administrators
+net user
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net localgroup administrators
+whoami
+dir C:\\Users
+net view
+dir C:\\Users
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+systeminfo
+dir C:\\Users
+systeminfo
+net view
+cmdkey /list
+net localgroup administrators
+dir C:\\Users
+whoami
+cmdkey /list
+net localgroup administrators
+ipconfig /all
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+systeminfo
+net view
+cmdkey /list
+net localgroup administrators
+net user
+net view
+ipconfig /all
+net view
+cmdkey /list
+net view
+ipconfig /all
+whoami
+net user
+net localgroup administrators
+whoami
+net localgroup administrators
+net view
+net localgroup administrators
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+cmdkey /list
+systeminfo
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+systeminfo
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+systeminfo
+net view
+whoami
+net view
+net localgroup administrators
+net localgroup administrators
+systeminfo
+systeminfo
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net view
+net user
+dir C:\\Users
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+systeminfo
+dir C:\\Users
+net user
+net localgroup administrators
+net view
+net view
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+systeminfo
+net user
+dir C:\\Users
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+net user
+net user
+dir C:\\Users
+cmdkey /list
+net view
+net view
+systeminfo
+net localgroup administrators
+ipconfig /all
+net localgroup administrators
+dir C:\\Users
+systeminfo
+dir C:\\Users
+net localgroup administrators
+net user
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net view
+net view
+net view
+cmdkey /list
+net user
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net view
+dir C:\\Users
+net user
+systeminfo
+net view
+cmdkey /list
+systeminfo
+whoami
+whoami
+cmdkey /list
+cmdkey /list
+whoami
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net user
+dir C:\\Users
+dir C:\\Users
+systeminfo
+net user
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+whoami
+net user
+systeminfo
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+cmdkey /list
+net view
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+systeminfo
+cmdkey /list
+dir C:\\Users
+cmdkey /list
+ipconfig /all
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+whoami
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+whoami
+net view
+ipconfig /all
+dir C:\\Users
+whoami
+net user
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+whoami
+cmdkey /list
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+whoami
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net view
+whoami
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+net localgroup administrators
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+ipconfig /all
+net localgroup administrators
+whoami
+systeminfo
+ipconfig /all
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net view
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net view
+cmdkey /list
+net user
+dir C:\\Users
+cmdkey /list
+net view
+net view
+net user
+cmdkey /list
+net localgroup administrators
+ipconfig /all
+cmdkey /list
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+cmdkey /list
+ipconfig /all
+cmdkey /list
+net view
+net view
+ipconfig /all
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+net view
+cmdkey /list
+net user
+whoami
+ipconfig /all
+whoami
+whoami
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+whoami
+cmdkey /list
+whoami
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+systeminfo
+net user
+ipconfig /all
+net user
+whoami
+net localgroup administrators
+net view
+net view
+net user
+whoami
+systeminfo
+net view
+ipconfig /all
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+ipconfig /all
+whoami
+systeminfo
+systeminfo
+net view
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+whoami
+cmdkey /list
+systeminfo
+systeminfo
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+cmdkey /list
+systeminfo
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+net view
+systeminfo
+whoami
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+systeminfo
+cmdkey /list
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+whoami
+cmdkey /list
+net view
+net localgroup administrators
+net view
+whoami
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+systeminfo
+dir C:\\Users
+whoami
+net localgroup administrators
+whoami
+systeminfo
+net view
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+whoami
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+net view
+dir C:\\Users
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net user
+net localgroup administrators
+net view
+whoami
+systeminfo
+whoami
+whoami
+dir C:\\Users
+systeminfo
+net localgroup administrators
+whoami
+net user
+net view
+nltest /dsgetdc:ad.lab.test
+net view
+net localgroup administrators
+cmdkey /list
+net user
+whoami
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+dir C:\\Users
+ipconfig /all
+net user
+ipconfig /all
+ipconfig /all
+dir C:\\Users
+net user
+dir C:\\Users
+dir C:\\Users
+cmdkey /list
+net user
+ipconfig /all
+dir C:\\Users
+cmdkey /list
+dir C:\\Users
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+whoami
+net view
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+cmdkey /list
+cmdkey /list
+net view
+net localgroup administrators
+net user
+net view
+dir C:\\Users
+net user
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net view
+dir C:\\Users
+ipconfig /all
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+dir C:\\Users
+ipconfig /all
+whoami
+net view
+systeminfo
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+systeminfo
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+net user
+dir C:\\Users
+whoami
+net localgroup administrators
+net user
+cmdkey /list
+dir C:\\Users
+whoami
+systeminfo
+dir C:\\Users
+ipconfig /all
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+whoami
+dir C:\\Users
+net localgroup administrators
+ipconfig /all
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+cmdkey /list
+net view
+cmdkey /list
+whoami
+net view
+whoami
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+net view
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net view
+systeminfo
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+nltest /dsgetdc:ad.lab.test
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+whoami
+whoami
+dir C:\\Users
+cmdkey /list
+systeminfo
+dir C:\\Users
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net view
+net user
+cmdkey /list
+net user
+whoami
+cmdkey /list
+ipconfig /all
+net user
+systeminfo
+cmdkey /list
+whoami
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+cmdkey /list
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+cmdkey /list
+net localgroup administrators
+net view
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+whoami
+whoami
+systeminfo
+cmdkey /list
+dir C:\\Users
+net view
+net user
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net user
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+systeminfo
+systeminfo
+ipconfig /all
+dir C:\\Users
+ipconfig /all
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+whoami
+systeminfo
+systeminfo
+whoami
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+dir C:\\Users
+whoami
+ipconfig /all
+systeminfo
+whoami
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+net user
+net user
+cmdkey /list
+cmdkey /list
+net user
+net user
+systeminfo
+cmdkey /list
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+net user
+net localgroup administrators
+cmdkey /list
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+net user
+cmdkey /list
+dir C:\\Users
+net localgroup administrators
+cmdkey /list
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+net user
+whoami
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+systeminfo
+nltest /dsgetdc:ad.lab.test
+cmdkey /list
+net user
+systeminfo
+net view
+ipconfig /all
+dir C:\\Users
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+systeminfo
+systeminfo
+dir C:\\Users
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+net user
+net view
+ipconfig /all
+systeminfo
+cmdkey /list
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+ipconfig /all
+systeminfo
+ipconfig /all
+cmdkey /list
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+net view
+nltest /dsgetdc:ad.lab.test
+nltest /dsgetdc:ad.lab.test
+net view
+net view
+whoami
+cmdkey /list
+dir C:\\Users
+net localgroup administrators
+systeminfo
+net user
+systeminfo
+net localgroup administrators
+systeminfo
+net view
+net user
+net view
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net view
+systeminfo
+dir C:\\Users
+net localgroup administrators
+net view
+net user
+whoami
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+whoami
+systeminfo
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+net localgroup administrators
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net localgroup administrators
+net localgroup administrators
+whoami
+dir C:\\Users
+ipconfig /all
+net user
+cmdkey /list
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+whoami
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+ipconfig /all
+cmdkey /list
+cmdkey /list
+ipconfig /all
+dir C:\\Users
+net view
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+systeminfo
+net view
+net user
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+whoami
+ipconfig /all
+whoami
+net view
+ipconfig /all
+systeminfo
+net view
+net view
+cmdkey /list
+systeminfo
+net user
+net localgroup administrators
+dir C:\\Users
+net localgroup administrators
+net localgroup administrators
+cmdkey /list
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+cmdkey /list
+ipconfig /all
+systeminfo
+whoami
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net view
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+systeminfo
+net localgroup administrators
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+dir C:\\Users
+net localgroup administrators
+dir C:\\Users
+dir C:\\Users
+ipconfig /all
+net view
+whoami
+systeminfo
+net view
+systeminfo
+systeminfo
+nltest /dsgetdc:ad.lab.test
+systeminfo
+net user
+dir C:\\Users
+ipconfig /all
+cmdkey /list
+cmdkey /list
+net view
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+ipconfig /all
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+cmdkey /list
+net user
+ipconfig /all
+systeminfo
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+ipconfig /all
+net user
+whoami
+net localgroup administrators
+dir C:\\Users
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+nltest /dsgetdc:ad.lab.test
+net user
+net user
+net localgroup administrators
+ipconfig /all
+ipconfig /all
+net user
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+net localgroup administrators
+whoami
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+net user
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net user
+cmdkey /list
+type C:\\inetpub\\NexusPortal\\Web.config
+net user
+net localgroup administrators
+dir C:\\Users
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+whoami
+dir C:\\Users
+systeminfo
+systeminfo
+type C:\\inetpub\\NexusPortal\\Web.config
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+type C:\\inetpub\\NexusPortal\\Web.config
+net view
+cmdkey /list
+systeminfo
+net localgroup administrators
+systeminfo
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net localgroup administrators
+net user
+ipconfig /all
+net view
+net view
+whoami
+net user
+systeminfo
+net user
+whoami
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+dir C:\\Users
+cmdkey /list
+net view
+dir C:\\Users
+ipconfig /all
+whoami
+cmdkey /list
+nltest /dsgetdc:ad.lab.test
+systeminfo
+whoami
+dir C:\\Users
+net view
+net user
+whoami
+dir C:\\Users
+nltest /dsgetdc:ad.lab.test
+net view
