@@ -1,34 +1,41 @@
-# Digital Forensics
+# 02 · Digital Forensics
 
-## **INDEX**
-
-1. [**Question 1: Evidence Integrity**](#question-1-evidence-integrity)
-2. [**Question 2: File System Identification**](#question-2-file-system-identification)
-3. [**Question 3: Disk Geometry**](#question-3-disk-geometry)
-4. [**Question 4**](#question-4)
-5. [**Question 5: User Account Attribution**](#question-5-user-account-attribution)
-6. [**Question 6: File Content Analysis**](#question-6-file-content-analysis)
-7. [**Question 7: Hash-Based File Identification**](#question-7-hash-based-file-identification)
-8. [**Question 8: Browser History Analysis**](#question-8-browser-history-analysis)
-9. [**Question 9: Thinking Beyond the Evidence**](#question-9-thinking-beyond-the-evidence)
-10. [**Question 10**](#question-10)
-11. [**Question 11**](#question-11)
-12. [**Question 12: Password-Protected Documents**](#question-12-password-protected-documents)
-13. [**Question 13**](#question-13)
-14. [**Question 14**](#question-14)
-15. [**Question 15: NTFS File Timestamps**](#question-15-ntfs-file-timestamps)
-16. [**Question 16: Security Identifiers**](#question-16-security-identifiers)
-17. [**Question 17: Location Analysis**](#question-17-location-analysis)
-18. [**Question 18**](#question-18)
+> **National Cyber Drill 2026** — Digital Forensics category (BGD e-GOV CIRT)
 
 ---
 
-## Instructions
+## About this challenge
 
-- All timestamps must be submitted in BDT (GMT+6 / UTC+6), using the 24-hour format.
-- Use the artifact for all forensic question and follow the specified answer format in each question.
+A single forensic image drives all 18 questions below. Follow the answer format
+stated in each question.
 
-**Artifact Link:** `ncd-2026-problem/02-forensics/evidence.001`
+| | |
+|:--|:--|
+| **Artifact** | `ncd-2026-problem/02-forensics/evidence.001` |
+| **Timestamps** | submit in BDT (GMT+6 / UTC+6), 24-hour format |
+
+## Question index
+
+| # | Question | Flag format |
+|:-:|:--|:--|
+| 1 | [Evidence Integrity](#question-1-evidence-integrity) | `NCD2026{last 8 of SHA-1}` |
+| 2 | [File System Identification](#question-2-file-system-identification) | `NCD2026{File system name}` |
+| 3 | [Disk Geometry](#question-3-disk-geometry) | `NCD2026{Sector size in bytes}` |
+| 4 | [Starting Sector](#question-4) | `NCD2026{Sector number}` |
+| 5 | [User Account Attribution](#question-5-user-account-attribution) | `NCD2026{Full Name, Email Address}` |
+| 6 | [File Content Analysis](#question-6-file-content-analysis) | `NCD2026{Email address}` |
+| 7 | [Hash-Based File Identification](#question-7-hash-based-file-identification) | `NCD2026{filename.extension}` |
+| 8 | [Browser History Analysis](#question-8-browser-history-analysis) | `NCD2026{YYYY-MM-DD, HH:MM}` |
+| 9 | [Thinking Beyond the Evidence](#question-9-thinking-beyond-the-evidence) | `NCD2026{Place, City}` |
+| 10 | [Concert Name](#question-10) | `NCD2026{Concert name}` |
+| 11 | [Concert Year](#question-11) | `NCD2026{YYYY}` |
+| 12 | [Password-Protected Documents](#question-12-password-protected-documents) | `NCD2026{filename.extension, YYYY-MM-DD, HH:MM}` |
+| 13 | [Excel Password](#question-13) | `NCD2026{Password}` |
+| 14 | [Excel Author](#question-14) | `NCD2026{Author's name}` |
+| 15 | [NTFS File Timestamps](#question-15-ntfs-file-timestamps) | `NCD2026{YYYY-MM-DD, HH:MM}` |
+| 16 | [Security Identifiers](#question-16-security-identifiers) | `NCD2026{last 8 of SID}` |
+| 17 | [Location Analysis](#question-17-location-analysis) | `NCD2026{Full Name, Number of Photos}` |
+| 18 | [US Location & Date](#question-18) | `NCD2026{Place, YYYY-MM-DD, HH:MM}` |
 
 ---
 
