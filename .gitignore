@@ -1,5 +1,5 @@
 __pycache__/
 .vscode/
-problem/06-reversing/ncd-2026-digital-forensic/evidence.001
-problem/06-reversing/ncd-2026-network/AD_Traffic_NCD.pcapng
-problem/06-reversing/ncd-2026-network/IIS_Traffic_NCD.pcapng
+ncd-2026-problem/ncd-2026-digital-forensic/evidence.001
+ncd-2026-problem/ncd-2026-network/AD_Traffic_NCD.pcapng
+ncd-2026-problem/ncd-2026-network/IIS_Traffic_NCD.pcapng

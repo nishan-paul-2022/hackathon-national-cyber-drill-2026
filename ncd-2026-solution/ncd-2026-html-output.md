@@ -1,6 +1,6 @@
 # Solution — 06-reversing / ncd-2026-html-output ("Html Output")
 
-**Given to you:** `problem/06-reversing/ncd-2026-html-output/` → `problem.md`,
+**Given to you:** `ncd-2026-problem/ncd-2026-html-output/` → `problem.md`,
 `Html Output.zip` (unpacks to `Html Output.exe`)
 
 The EXE prompts for a sentence, runs a transform + PBKDF2 check, and writes a
@@ -24,7 +24,7 @@ transform used on the **solution_sentence**.
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
 mkdir -p lab/workspace/html && \
-unzip -o problem/06-reversing/ncd-2026-html-output/"Html Output.zip" -d lab/workspace/html
+unzip -o ncd-2026-problem/ncd-2026-html-output/"Html Output.zip" -d lab/workspace/html
 file "lab/workspace/html/Html Output.exe"
 ```
 

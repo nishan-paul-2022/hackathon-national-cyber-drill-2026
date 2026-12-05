@@ -1,6 +1,6 @@
 # Solution — 06-reversing / ncd-2026-select-certain-words ("Certain Words")
 
-**Given to you:** `problem/06-reversing/ncd-2026-select-certain-words/` → `problem.md`,
+**Given to you:** `ncd-2026-problem/ncd-2026-select-certain-words/` → `problem.md`,
 `Certain Words.zip` (unpacks to `Certain Words.exe` + `words.txt`)
 
 The EXE reads `words.txt` (2000 one-word lines), picks 15 specific lines,
@@ -16,7 +16,7 @@ their correct order, and the sentence.
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
 mkdir -p lab/workspace/cw && \
-unzip -o problem/06-reversing/ncd-2026-select-certain-words/"Certain Words.zip" -d lab/workspace/cw
+unzip -o ncd-2026-problem/ncd-2026-select-certain-words/"Certain Words.zip" -d lab/workspace/cw
 file "lab/workspace/cw/Certain Words.exe"
 wc -l lab/workspace/cw/words.txt
 ```

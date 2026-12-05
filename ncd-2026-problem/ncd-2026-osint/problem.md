@@ -13,7 +13,7 @@
 
 Where was this photo taken?
 
-**Artifact Link:** `problem/06-reversing/ncd-2026-osint/challenge1.jpeg`
+**Artifact Link:** `ncd-2026-problem/ncd-2026-osint/challenge1.jpeg`
 
 **Flag format:** `NCD2026{flag}`
 

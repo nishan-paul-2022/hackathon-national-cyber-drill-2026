@@ -1,6 +1,6 @@
 # Solution — 06-reversing / ncd-2026-digital-forensic ("Digital Forensics")
 
-**Given to you:** `problem/06-reversing/ncd-2026-digital-forensic/` → `problem.md`,
+**Given to you:** `ncd-2026-problem/ncd-2026-digital-forensic/` → `problem.md`,
 `evidence.001` (the artifact; a raw `dd` disk image, 2,006,974,464 bytes).
 
 A 10-part forensic examination of a single-partition disk image (an EC-Council
@@ -19,7 +19,7 @@ browser-history artifacts, and finish with an OSINT pivot off a cached video.
 **Command**
 ```bash
 sudo apt-get install -y sleuthkit pst-utils libimage-exiftool-perl
-cd /home/azureuser/hackathon-national-cyber-drill-2026/problem/06-reversing/ncd-2026-digital-forensic
+cd /home/azureuser/hackathon-national-cyber-drill-2026/ncd-2026-problem/ncd-2026-digital-forensic
 WORK=/tmp/ncd-df; mkdir -p "$WORK"
 ```
 
