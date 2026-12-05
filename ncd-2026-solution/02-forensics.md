@@ -1,4 +1,8 @@
-# Solution — ncd-2026-digital-forensic ("Digital Forensics")
+# Solutions — 02 · Digital Forensics
+
+> **National Cyber Drill 2026** — Digital Forensics category (BGD e-GOV CIRT)
+>
+> **Toolkit:** `sleuthkit` (`mmls` · `fsstat` · `fls` · `icat` · `tsk_recover`) · `readpst` · `exiftool` · `python3`
 
 **Given to you:** `ncd-2026-problem/02-forensics/` → `problem.md`,
 `evidence.001` (the artifact; a raw `dd` disk image, 2,006,974,464 bytes).

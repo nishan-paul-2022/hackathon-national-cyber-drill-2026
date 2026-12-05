@@ -1,4 +1,8 @@
-# Solution — ncd-2026-email-forensic ("Email Security")
+# Solutions — 08 · Email Security
+
+> **National Cyber Drill 2026** — Email Security category (BGD e-GOV CIRT)
+>
+> **Toolkit:** `curl` · `base64` · `python3`
 
 **Target:** `http://114.130.119.18:10006/` (live cyber-range; 5 gated questions that
 unlock one at a time). The evidence is a single email served at `/artifact`, with

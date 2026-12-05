@@ -1,4 +1,8 @@
-# Solution — ncd-2026-cryptography ("Peel the Onion")
+# Solutions — 05 · Cryptography
+
+> **National Cyber Drill 2026** — Cryptography category (BGD e-GOV CIRT)
+>
+> **Toolkit:** `xxd` · `base64` · `python3`
 
 **Given to you:** `ncd-2026-problem/05-cryptography/` → `problem.md`,
 `peel-the-onion.zip` (unpacks to `peel-the-onion.txt`).

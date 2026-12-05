@@ -1,4 +1,8 @@
-# Solution — ncd-2026-osint ("OSINT Challenges")
+# Solutions — 04 · OSINT
+
+> **National Cyber Drill 2026** — OSINT category (BGD e-GOV CIRT)
+>
+> **Toolkit:** `curl` · `exiftool` · reverse-image search · web OSINT
 
 **Given to you:** `ncd-2026-problem/04-osint/` → `problem.md`, `challenge1.jpeg`
 

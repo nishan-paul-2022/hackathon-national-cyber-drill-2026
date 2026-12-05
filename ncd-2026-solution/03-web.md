@@ -1,4 +1,8 @@
-# Solution — ncd-2026-web ("Web Challenges")
+# Solutions — 03 · Web
+
+> **National Cyber Drill 2026** — Web category (BGD e-GOV CIRT)
+>
+> **Toolkit:** `curl` · `python3` · `gobuster`
 
 Eight live web challenges. Flags are filled in as each is confirmed.
 
