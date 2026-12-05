@@ -1,20 +1,20 @@
 # Solution — ncd-2026-scattered-image ("Scattered Image")
 
 **Given to you:** `ncd-2026-problem/01-reversing/scattered-image/` → `problem.md`,
-`scrambled.jpg`, `Scattered Image.exe`
+`artifacts.zip` (unpacks to `scrambled.jpg` + `Scattered Image.exe`)
 
 A Windows PE un-scrambles a shuffled JPEG — but it never writes the result. We
 reverse the shuffle, re-implement its inverse, and read the flag off the
 recovered image.
 
-### Step 1 — Copy the artifacts into the lab working area
+### Step 1 — Unpack the artifacts into the lab working area
 
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-cp "ncd-2026-problem/01-reversing/scattered-image/scrambled.jpg" \
-   "ncd-2026-problem/01-reversing/scattered-image/Scattered Image.exe" \
-   lab/workspace/
+mkdir -p lab/workspace/scattered-image
+unzip -o "ncd-2026-problem/01-reversing/scattered-image/artifacts.zip" \
+      -d lab/workspace/scattered-image
 ```
 
 ### Step 2 — Start the lab and open a shell
@@ -23,7 +23,7 @@ cp "ncd-2026-problem/01-reversing/scattered-image/scrambled.jpg" \
 ```bash
 ./lab/lab.sh up
 ./lab/lab.sh shell
-cd ~/workspace
+cd ~/workspace/scattered-image
 ```
 
 ### Step 3 — Identify the files
