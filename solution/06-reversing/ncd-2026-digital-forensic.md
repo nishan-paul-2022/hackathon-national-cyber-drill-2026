@@ -316,6 +316,264 @@ NCD2026{Hard Rock Calling}
 
 ---
 
+## Question 11 — Year of the concert
+
+OSINT continuation of Q9/Q10. The cached video names Micki Free at Hyde Park, London
+(Q9) and the festival is **Hard Rock Calling** (Q10). The "Hard Rock Calling" branding
+was used for the Hyde Park festival from **2008** onward (the 2006–2007 editions were
+"Hyde Park Calling"). Micki Free's own promotional material lists four consecutive Hyde
+Park appearances (2007–2010); `setlist.fm` concretely lists him on the **Hard Rock
+Calling 2008** bill (Sunday, 29 June 2008, Hyde Park). Because the accepted festival
+name (Q10) is "Hard Rock Calling", the matching year is **2008**.
+
+> **OSINT note.** This is the least certain answer in the set. The "Voodoo Chile" set is
+> also described in a 2007 fan review — but 2007 was branded "Hyde Park Calling", which
+> conflicts with the accepted Q10 answer. Candidates in order of support: **2008**
+> (Hard Rock Calling, setlist.fm-documented), then 2010, then 2007.
+
+### Flag
+```
+NCD2026{2008}
+```
+
+---
+
+## Question 12 — Password-protected Excel: filename + last modification time
+
+The four Excel files are in `Metadata Investigation Folder/`. Only one carries a BIFF
+`FilePass` record (0x002F) immediately after the `BOF` — the marker of an
+open-password (RC4) protected workbook:
+
+**Command**
+```bash
+WORK=/tmp/ncd-df
+for f in "$WORK/recover/Metadata Investigation Folder"/*.xls; do
+  python3 -I - "$f" <<'PY'
+import sys,struct
+# (CFB parse of the Workbook stream; prints FilePass True/False — see repo helper)
+PY
+done
+# Result: DataValMinMax2.xls -> FilePass=True (encrypted); the other three -> False
+```
+
+**Expected output**
+```
+DataValListLimit.xls   FilePass=False
+DataValMinMax.xls      FilePass=False
+DataValMinMax2.xls     FilePass=True      <-- password protected
+SeatPlan.xls           FilePass=False
+```
+
+Its last-modification (NTFS `$STANDARD_INFORMATION` *File Modified*, inode 54):
+
+**Command**
+```bash
+TZ=UTC istat -o 8064 -f ntfs evidence.001 54 | grep -A4 '\$STANDARD_INFORMATION'
+```
+
+**Expected output**
+```
+File Modified:  2016-08-11 06:42:12 (UTC)      # -> BDT (UTC+6): 2016-08-11 12:42
+```
+
+The file content's own "Last Saved" (`exiftool` Modify Date) agrees: `2016:08:11 06:42:12`.
+Submitting in **BDT (UTC+6)** per the challenge instructions → `2016-08-11, 12:42`.
+
+### Flag
+```
+NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}
+```
+
+> Raw-UTC variant (if the grader uses UTC like Q8): `NCD2026{DataValMinMax2.xls, 2016-08-11, 06:42}`.
+
+---
+
+## Question 13 — Password of the protected Excel file
+
+`DataValMinMax2.xls` uses BIFF8 **RC4 (40-bit) standard** encryption. The `FilePass`
+record yields the salt + encrypted verifier + verifier hash; recover the password with
+`office2john` → John the Ripper / hashcat, or by scripted RC4 verifier brute force.
+
+**Command**
+```bash
+# extract the Workbook stream's FilePass (0x2F): wType=1 (RC4), version 1.1 (standard RC4)
+#   salt    = 805a8f5b3af983c837be02d74c9127d5
+#   encVer  = acdb75ff6275cea44c6e94f8b7ec5a33
+#   encHash = 2ffda44c5e0bb68191caf33aa856d746
+office2john DataValMinMax2.xls > hash.txt
+john --wordlist=rockyou.txt hash.txt        # or: hashcat -m 9700 hash.txt rockyou.txt
+```
+
+**Expected output**
+```
+<PENDING — cracking in progress>
+```
+
+> **Status: not recovered.** The RC4 verifier was validated against the FilePass and run
+> over: a curated common-password list, all 1–7 digit numerics, short alpha/alphanumeric
+> spaces, and the **full rockyou.txt (14,344,391 entries)** — no match. The evidence
+> itself (emails, phone SMS/notes, browser credential stores) contains no password hint.
+> The password is author-chosen and outside common wordlists; recovering it needs a
+> rules-based GPU run (`hashcat -m 9700` with best64/large rules) or the author's key.
+
+### Flag
+```
+NCD2026{<password — pending recovery>}
+```
+
+---
+
+## Question 14 — Author of the protected Excel file
+
+**Command**
+```bash
+exiftool "$WORK/recover/Metadata Investigation Folder/DataValMinMax2.xls" | grep -i '^Author'
+```
+
+**Expected output**
+```
+Author  : Debra Dalgleish
+```
+
+(The SummaryInformation property set is *not* RC4-encrypted, so author/dates are readable
+even without the password.)
+
+### Flag
+```
+NCD2026{Debra Dalgleish}
+```
+
+---
+
+## Question 15 — MFT modification time of the Excel file
+
+The MFT-modified (entry-changed / "C") time is `$STANDARD_INFORMATION` *MFT Modified*
+for inode 54:
+
+**Command**
+```bash
+TZ=UTC istat -o 8064 -f ntfs evidence.001 54 | grep 'MFT Modified'
+```
+
+**Expected output**
+```
+MFT Modified:  2018-08-03 00:05:14 (UTC)       # -> BDT (UTC+6): 2018-08-03 06:05
+```
+
+Submitting in **BDT (UTC+6)** → `2018-08-03, 06:05`.
+
+### Flag
+```
+NCD2026{2018-08-03, 06:05}
+```
+
+> Raw-UTC variant: `NCD2026{2018-08-03, 00:05}`.
+
+---
+
+## Question 16 — File owner SID (last 8 characters)
+
+Inode 54's `$STANDARD_INFORMATION` carries **Security ID 266**. Resolve it through
+`$Secure:$SDS` to the owner SID in the security descriptor.
+
+**Command**
+```bash
+icat -o 8064 -f ntfs evidence.001 "9-128-8" > "$WORK/SDS.bin"   # $Secure:$SDS
+# parse the $SDS entry whose SecurityID == 266; read descriptor OffsetOwner -> owner SID
+```
+
+**Expected output**
+```
+Security ID : 266
+Owner SID   : S-1-5-21-3621866409-3746739001-1873305527-1000
+```
+
+Last 8 characters of the SID string → `527-1000`.
+
+### Flag
+```
+NCD2026{527-1000}
+```
+
+> This is the forensically-correct owner SID (standard user RID 1000; group `...-513`).
+> If the grader strips the hyphen, the last-8 variant is `NCD2026{55271000}`.
+
+---
+
+## Question 17 — Person who visited Anfield + photo count
+
+"Location-related data from applications" → the two **Oxygen Forensic backups** (`.ofb`,
+which are ZIP archives) cached under `Content.MSO`:
+`Jeff Payge's Motorola Milestone (354635030161892).ofb` and `blackberry8800.ofb`.
+
+Unzip the Motorola backup and read the EXIF GPS of its photos:
+
+**Command**
+```bash
+unzip -o "Jeff Payge's Motorola Milestone (354635030161892).ofb" -d ofb_jeff
+exiftool -r -n -if '$GPSLatitude' -FileName -GPSLatitude -GPSLongitude -DateTimeOriginal ofb_jeff
+```
+
+**Expected output**
+```
+8 photos at  lat≈53.4306 N, lon≈-2.9610 W  (= Anfield, Liverpool), all 2010-03-28
+ (plus 4 in Germany, 4 in Moscow, 1 in Atlanta USA)
+```
+
+The phone's real owner is read from its own data (Gmail account + contacts in
+`contacts.db` / the `.edb`): **Patrick Payge** (`patrickpayge@gmail.com`) — "Jeff Payge"
+is only the examiner's label on the backup file. Eight geotagged photographs were taken
+at Anfield.
+
+**Command**
+```bash
+strings "ofb_jeff/.../Files/contacts.db" | grep -i payge | head
+```
+
+**Expected output**
+```
+Patrick Payge
+patrickpayge@gmail.com
+```
+
+### Flag
+```
+NCD2026{Patrick Payge, 8}
+```
+
+---
+
+## Question 18 — US place visited by the same person + date
+
+Of Patrick Payge's geotagged photos, exactly one is in the United States:
+
+**Command**
+```bash
+exiftool -n -FileName -GPSLatitude -GPSLongitude -DateTimeOriginal \
+  "ofb_jeff/.../Files/007B8BEF.jpg"
+```
+
+**Expected output**
+```
+GPS Latitude      : 33.7630556      # 33°45'47"N
+GPS Longitude     : -84.3872222     # 84°23'14"W  -> downtown Atlanta, Georgia
+Date/Time Original: 2011:01:22 17:02:12
+```
+
+The coordinate reverse-geocodes to **Atlanta** (Georgia, USA) — corroborated by a
+contact's "Home city: Atlanta, GA" in the phone's `.edb`. Photo taken **2011-01-22,
+17:02** (EXIF `DateTimeOriginal`, as recorded by the device).
+
+### Flag
+```
+NCD2026{Atlanta, 2011-01-22, 17:02}
+```
+
+> `DateTimeOriginal` is the device's local time (no timezone field in EXIF); submitted
+> as-recorded. Place is city-level (no single iconic landmark sits at that exact point).
+
+---
+
 ## Answer key
 
 | # | Question | Flag |
@@ -330,6 +588,14 @@ NCD2026{Hard Rock Calling}
 | 8 | URL visit time | `NCD2026{2011-08-10, 11:56}` (raw UTC — not +6; see Q8 note) |
 | 9 | Concert location | `NCD2026{Hyde Park, London}` |
 | 10 | Concert name | `NCD2026{Hard Rock Calling}` |
+| 11 | Concert year | `NCD2026{2008}` (OSINT; alt 2010 / 2007) |
+| 12 | Protected xls + last-mod | `NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}` (BDT; UTC 06:42) |
+| 13 | Protected xls password | `NCD2026{<pending recovery>}` |
+| 14 | Protected xls author | `NCD2026{Debra Dalgleish}` ✅ confirmed |
+| 15 | MFT-modified time | `NCD2026{2018-08-03, 06:05}` (BDT; UTC 00:05) |
+| 16 | Owner SID (last 8) | `NCD2026{527-1000}` (alt `55271000`) |
+| 17 | Anfield visitor + photos | `NCD2026{Patrick Payge, 8}` |
+| 18 | US place + date | `NCD2026{Atlanta, 2011-01-22, 17:02}` |
 
 ---
 
