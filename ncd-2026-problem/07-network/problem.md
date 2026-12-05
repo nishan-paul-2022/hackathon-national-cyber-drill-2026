@@ -14,9 +14,9 @@ Nexus Dynamics runs an internal staff portal (NexusPortal) on a Windows web serv
 
 ## Artifacts
 
-### IIS_Traffic_NCD.pcapng: `ncd-2026-problem/07-network/network/IIS_Traffic_NCD.pcapng`
+### IIS_Traffic_NCD.pcapng: `ncd-2026-problem/07-network/IIS_Traffic_NCD.pcapng`
 
-### AD_Traffic_NCD.pcapng: `ncd-2026-problem/07-network/network/AD_Traffic_NCD.pcapng`
+### AD_Traffic_NCD.pcapng: `ncd-2026-problem/07-network/AD_Traffic_NCD.pcapng`
 
 ---
 
