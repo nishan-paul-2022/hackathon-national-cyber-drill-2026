@@ -10,13 +10,13 @@ two attachments. **All 5 answers below were verified correct by the server.**
 
 ## Index
 
-| Q | Answer |
-| :-- | :-- |
-| 1 | `NDC2026{api-worker-09.internal}` |
-| 2 | `NDC2026{192.0.2.88, -0300}` |
-| 3 | `NDC2026{vendor-bi1ling.example.net}` |
-| 4 | `CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}` |
-| 5 | `CTF{html_smuggling_payload_detected}` |
+| # | Question | Flag |
+|:-:|:--|:--|
+| 1 | [Internal relay first verified](#question-1--internal-relay-where-the-attacker-first-verified) | `NDC2026{api-worker-09.internal}` |
+| 2 | [Earliest XFF IP + TZ offset](#question-2--earliest-upstream-ip-in-xff--sender-workstation-tz-offset) | `NDC2026{192.0.2.88, -0300}` |
+| 3 | [Lookalike Reply-To domain](#question-3--lookalike-domain-in-reply-to) | `NDC2026{vendor-bi1ling.example.net}` |
+| 4 | [Urgency lure link](#question-4--urgency-lure-link-nested-base64) | `CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}` |
+| 5 | [Suspicious attachment](#question-5--suspicious-attachment-html-smuggling) | `CTF{html_smuggling_payload_detected}` |
 
 ---
 

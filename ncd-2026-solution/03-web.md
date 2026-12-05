@@ -8,16 +8,16 @@ Eight live web challenges. Flags are filled in as each is confirmed.
 
 ## Index
 
-| # | Title | URL | Status | Flag |
-| :-- | :-- | :-- | :-- | :-- |
-| 1 | Volatile Bank: Break | `:9801` | open | — |
-| 2 | Volatile Bank: Key | `:9802` | open | — |
-| 3 | Volatile Bank: Laser Light | `:9803` | open | — |
-| 4 | Volatile Bank: Far Away | `:9804` | open | — |
-| 5 | Climb the Ladder | `:10011` | open | — |
-| 6 | Box Office Secrets | `:10012` | **solved** | `FLAG[*BaTtleofRobert4VS@RoBerT1]` |
-| 7 | Square One | `:10013` | open | — |
-| 8 | The Hidden Payload | `:10014` | open (host down) | — |
+| # | Challenge | Flag |
+|:-:|:--|:--|
+| 1 | Volatile Bank: Break | — |
+| 2 | Volatile Bank: Key | — |
+| 3 | Volatile Bank: Laser Light | — |
+| 4 | Volatile Bank: Far Away | — |
+| 5 | [Climb the Ladder](#5--climb-the-ladder) | *in progress — mechanics mapped* |
+| 6 | [Box Office Secrets](#6--box-office-secrets) | `FLAG[*BaTtleofRobert4VS@RoBerT1]` |
+| 7 | Square One | — |
+| 8 | The Hidden Payload | — (host down) |
 
 ---
 

@@ -21,25 +21,25 @@ browser-history artifacts, and finish with an OSINT pivot off a cached video.
 ## Index
 
 | # | Question | Flag |
-|---|----------|------|
-| 1 | Image SHA-1 (last 8) | `NCD2026{790f263c}` |
-| 2 | File system | `NCD2026{NTFS}` |
-| 3 | Sector size | `NCD2026{512}` |
-| 4 | Start sector | `NCD2026{8064}` |
-| 5 | "Smith" account | `NCD2026{Martin Smith, martinsmith61725@gmail.com}` |
-| 6 | Globalization first-author email | `NCD2026{broadech@nhc.edu}` |
-| 7 | File matching MD5 | `NCD2026{animals.jpg}` |
-| 8 | URL visit time | `NCD2026{2011-08-10, 11:56}` (raw UTC — not +6; see Q8 note) |
-| 9 | Concert location | `NCD2026{Hyde Park, London}` |
-| 10 | Concert name | `NCD2026{Hard Rock Calling}` |
-| 11 | Concert year | `NCD2026{2008}` (OSINT; alt 2010 / 2007) |
-| 12 | Protected xls + last-mod | `NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}` (BDT; UTC 06:42) |
-| 13 | Protected xls password | `NCD2026{<pending recovery>}` |
-| 14 | Protected xls author | `NCD2026{Debra Dalgleish}` (confirmed) |
-| 15 | MFT-modified time | `NCD2026{2018-08-03, 06:05}` (BDT; UTC 00:05) |
-| 16 | Owner SID (last 8) | `NCD2026{527-1000}` (alt `55271000`) |
-| 17 | Anfield visitor + photos | `NCD2026{Patrick Payge, 8}` |
-| 18 | US place + date | `NCD2026{Atlanta, 2011-01-23, 04:02}` (BDT of EST; `17:02`/`23:02` burned) |
+|:-:|:--|:--|
+| 1 | [Evidence Integrity](#question-1--evidence-integrity-sha-1-of-the-image) | `NCD2026{790f263c}` |
+| 2 | [File System Identification](#question-2--file-system-identification) | `NCD2026{NTFS}` |
+| 3 | [Disk Geometry](#question-3--disk-geometry-sector-size) | `NCD2026{512}` |
+| 4 | [Starting Sector](#question-4--starting-sector-of-the-allocated-space) | `NCD2026{8064}` |
+| 5 | [User Account Attribution](#question-5--user-account-attribution-smith) | `NCD2026{Martin Smith, martinsmith61725@gmail.com}` |
+| 6 | [File Content Analysis](#question-6--file-content-analysis-measuring-the-impact-of-globalization) | `NCD2026{broadech@nhc.edu}` |
+| 7 | [Hash-Based File Identification](#question-7--hash-based-file-identification-md5-36bf3bc4) | `NCD2026{animals.jpg}` |
+| 8 | [Browser History Analysis](#question-8--browser-history-analysis-image-url-visit-time) | `NCD2026{2011-08-10, 11:56}` |
+| 9 | [Thinking Beyond the Evidence](#question-9--thinking-beyond-the-evidence-micki-frees-concert-location) | `NCD2026{Hyde Park, London}` |
+| 10 | [Concert Name](#question-10--name-of-the-concert) | `NCD2026{Hard Rock Calling}` |
+| 11 | [Concert Year](#question-11--year-of-the-concert) | `NCD2026{2008}` |
+| 12 | [Password-Protected Documents](#question-12--password-protected-excel-filename--last-modification-time) | `NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}` |
+| 13 | [Excel Password](#question-13--password-of-the-protected-excel-file) | `NCD2026{<pending recovery>}` |
+| 14 | [Excel Author](#question-14--author-of-the-protected-excel-file) | `NCD2026{Debra Dalgleish}` |
+| 15 | [NTFS File Timestamps](#question-15--mft-modification-time-of-the-excel-file) | `NCD2026{2018-08-03, 06:05}` |
+| 16 | [Security Identifiers](#question-16--file-owner-sid-last-8-characters) | `NCD2026{527-1000}` |
+| 17 | [Location Analysis](#question-17--person-who-visited-anfield--photo-count) | `NCD2026{Patrick Payge, 8}` |
+| 18 | [US Location & Date](#question-18--us-place-visited-by-the-same-person--date) | `NCD2026{Atlanta, 2011-01-23, 04:02}` |
 
 ---
 

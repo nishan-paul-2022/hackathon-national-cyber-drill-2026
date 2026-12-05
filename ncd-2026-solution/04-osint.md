@@ -10,12 +10,12 @@ Four independent OSINT sub-challenges. Answers are filled in as each is confirme
 
 ## Index
 
-| # | Title | Status | Flag |
-| :-- | :-- | :-- | :-- |
-| 1 | A Picture Tells a Story | open | — |
-| 2 | The Dadaab Trail | open | Dagahaley RULED OUT by grader; Ifo food-dist. area is next candidate |
-| 3 | Who's Behind the Pawprints? | open | — (needs interactive browsing) |
-| 4 | Chasing the Digital Ghost | **solved** | `NCD2026{Ro@d_T0_R0m3}` |
+| # | Challenge | Flag |
+|:-:|:--|:--|
+| 1 | [A Picture Tells a Story](#1--a-picture-tells-a-story) | — |
+| 2 | [The Dadaab Trail](#2--the-dadaab-trail) | *Dagahaley ruled out; Ifo candidate* |
+| 3 | [Who's Behind the Pawprints?](#3--whos-behind-the-pawprints) | — |
+| 4 | [Chasing the Digital Ghost](#4--chasing-the-digital-ghost) | `NCD2026{Ro@d_T0_R0m3}` |
 
 ---
 
