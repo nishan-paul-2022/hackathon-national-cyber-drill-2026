@@ -7,8 +7,8 @@ Four independent OSINT sub-challenges. Answers are filled in as each is confirme
 | # | Title | Status | Flag |
 | :-- | :-- | :-- | :-- |
 | 1 | A Picture Tells a Story | open | — |
-| 2 | The Dadaab Trail | open | — |
-| 3 | Who's Behind the Pawprints? | open | — |
+| 2 | The Dadaab Trail | candidate | `NCD2026{00.19_40.29}` (Dagahaley, unconfirmed) |
+| 3 | Who's Behind the Pawprints? | open | — (needs interactive browsing) |
 | 4 | Chasing the Digital Ghost | **solved** | `NCD2026{Ro@d_T0_R0m3}` |
 
 ---
@@ -97,29 +97,79 @@ greenery, warm/overcast climate — consistent with East Asia (Chongqing / Hong
 Kong / Taiwan region). Low resolution; signage not readable. Needs a reverse-image
 search tool to pin the exact location. **Not yet confirmed.**
 
-## 2. The Dadaab Trail — OPEN (video identified)
+## 2. The Dadaab Trail — STRONG CANDIDATE (needs 1-min video confirm)
 
 Video `https://www.youtube.com/watch?v=61q-kVKiLBQ` is confirmed (via oEmbed):
 **"Dadaab: A Forgotten Crisis | A Documentary | By Immanuel Ndungu"**, channel
-**Citizen TV Kenya** (`@kenyacitizentv`).
+**Citizen TV Kenya** (`@kenyacitizentv`). Pulled description (static HTML):
+"Conflict and instability across the Eastern Africa region... Kakuma and Dadaab
+refugee settlements..." — i.e. the film covers both Kakuma and Dadaab, so the
+question narrows to the Dadaab segment.
 
-Flag format `NCD2026{XX.XX_XX.XX}` = `lat_lon` to 2 decimals. The remaining step
-is to watch the documentary and identify which Dadaab sub-camp it was *mostly*
-shot in, then submit that camp's coordinates. Dadaab's three main camps:
+**Candidate: Dagahaley camp.** Reasoning (OSINT, not yet eyes-on-video):
+the same journalist, **Immanuel Ndungu**, published a companion Citizen Digital
+feature from the same field trip — "From refugee to lifesaver: Farah Hassan's
+journey of hope in Dadaab" (21 Jun 2025) — which is set entirely in the
+**Dagahaley camp** and its **MSF-run hospital**. MSF's Dadaab hospital is in
+Dagahaley, so a Citizen TV documentary foregrounding MSF would be mostly shot
+there.
 
-| Camp | approx lat | approx lon |
-| :-- | :-- | :-- |
-| Dagahaley | 0.18 | 40.29 |
-| Ifo | 0.12 | 40.32 |
-| Hagadera | 0.00 | 40.34 |
+Camp coordinates (authoritative, via OSM Nominatim):
 
-**Not yet confirmed** — no video playback / transcript tool on this box
-(`yt-dlp` unavailable, pypi blocked, Invidious/Piped instances returned
-403/525/DNS errors). Watch the video to pin the exact camp + coordinates.
+| Camp | lat | lon | 2-dp flag form |
+| :-- | :-- | :-- | :-- |
+| **Dagahaley** (candidate) | 0.1901 | 40.2863 | `00.19_40.29` |
+| Ifo | 0.1133 | 40.3157 | `00.11_40.32` |
+| Hagadera | 0.0031 | 40.3702 | `00.00_40.37` |
+| Dadaab town | 0.0526 | 40.3076 | `00.05_40.31` |
 
-## 3. Who's Behind the Pawprints? — OPEN
+**Best guess flag:** `NCD2026{00.19_40.29}` (Dagahaley). Second-decimal is
+sensitive to the exact spot the author pinned — if rejected, also try
+`00.18_40.29`.
 
-Find "Nikolas the pup" (a dog social-media account) and his owner ("daddy")'s
-full name → lowercase, spaces→underscores. Needs social-platform browsing
-(Instagram/TikTok/Facebook); web search returned nothing definitive.
-**Not yet confirmed.**
+**Command (metadata — the only part reproducible on this box)**
+```bash
+curl -s "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=61q-kVKiLBQ&format=json"
+```
+**Expected output**
+```
+title: "Dadaab: A Forgotten Crisis | A Documentary | By Immanuel Ndungu"
+author_name: "Citizen TV Kenya"
+```
+
+**Not fully confirmed** — no video playback / transcript tool on this box
+(`yt-dlp` unavailable, pypi blocked; Invidious/Piped/youtubetranscript/tactiq
+all returned 403 / 525 / Cloudflare / auth errors; youtubei caption call blocked
+by the access policy). Final step: open the video, watch ~1 min of the Dadaab
+segment, read the chyron / signage (MSF Dagahaley Hospital, camp name boards),
+confirm the camp, and submit its coords.
+
+## 3. Who's Behind the Pawprints? — OPEN (needs interactive browsing)
+
+Goal: find the dog account "Nikolas the pup", identify the owner the dog calls
+"daddy", submit the owner's full name lowercased with spaces→underscores
+(e.g. `NCD2026{john_doe}`).
+
+**What was tried (all dead-ended on this box):**
+- Web search for `"Nikolas the pup"`, `nikolas pup dog instagram/tiktok/youtube`,
+  `pup Nikolas daddy`, exact-phrase across reddit/fb/ig/tiktok — no matching
+  pet account. Search engines don't index small IG/TikTok/FB profiles.
+- TikTok oEmbed probe of plausible handles (`nikolasthepup`, `nikolas_the_pup`,
+  `nikolaspup`, `nikolas.pup`, `nikolasthepuppy`, `nikolasthedog`, …) — none exist.
+- Instagram `og:` scrape of the same handles — IG serves login-wall HTML to curl.
+- Instagram `web_profile_info` private-API lookup — **blocked by the access
+  policy** (app-id spoofing flagged as unauthorized); not bypassed.
+- Bing / DuckDuckGo SERP fetch for `"Nikolas the pup"` — Bing returns unrelated
+  (song-lyric) pages, DDG throws a bot CAPTCHA.
+
+**Only concrete "Nikolas" dog on the open web:** a viral singing border-collie
+**"Nikolas"** (Newsweek, "Born to Be Opera Singer", Dec 2022), clip posted by
+TikTok **`julia.szypulska02`**. No "daddy" reference found and the poster name is
+female — **weak match, probably not it.** Noted only so it isn't re-chased.
+
+**Next step (do interactively / with a logged-in browser):** search Instagram,
+TikTok, Facebook and YouTube in-app for "Nikolas the pup" / "Nikolas pup"; open
+the profile; the owner ("daddy") is almost certainly named in the bio or pinned
+posts. Then: full name → lowercase, spaces→`_`.
+
+**Not confirmed — no name fabricated.**
