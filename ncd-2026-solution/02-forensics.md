@@ -18,7 +18,32 @@ browser-history artifacts, and finish with an OSINT pivot off a cached video.
 
 ---
 
-## Setup — tools
+## Index
+
+| # | Question | Flag |
+|---|----------|------|
+| 1 | Image SHA-1 (last 8) | `NCD2026{790f263c}` |
+| 2 | File system | `NCD2026{NTFS}` |
+| 3 | Sector size | `NCD2026{512}` |
+| 4 | Start sector | `NCD2026{8064}` |
+| 5 | "Smith" account | `NCD2026{Martin Smith, martinsmith61725@gmail.com}` |
+| 6 | Globalization first-author email | `NCD2026{broadech@nhc.edu}` |
+| 7 | File matching MD5 | `NCD2026{animals.jpg}` |
+| 8 | URL visit time | `NCD2026{2011-08-10, 11:56}` (raw UTC — not +6; see Q8 note) |
+| 9 | Concert location | `NCD2026{Hyde Park, London}` |
+| 10 | Concert name | `NCD2026{Hard Rock Calling}` |
+| 11 | Concert year | `NCD2026{2008}` (OSINT; alt 2010 / 2007) |
+| 12 | Protected xls + last-mod | `NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}` (BDT; UTC 06:42) |
+| 13 | Protected xls password | `NCD2026{<pending recovery>}` |
+| 14 | Protected xls author | `NCD2026{Debra Dalgleish}` (confirmed) |
+| 15 | MFT-modified time | `NCD2026{2018-08-03, 06:05}` (BDT; UTC 00:05) |
+| 16 | Owner SID (last 8) | `NCD2026{527-1000}` (alt `55271000`) |
+| 17 | Anfield visitor + photos | `NCD2026{Patrick Payge, 8}` |
+| 18 | US place + date | `NCD2026{Atlanta, 2011-01-23, 04:02}` (BDT of EST; `17:02`/`23:02` burned) |
+
+---
+
+## Setup · tools
 
 **Command**
 ```bash
@@ -32,7 +57,7 @@ The Sleuth Kit (`mmls`, `fsstat`, `fls`, `icat`, `tsk_recover`), `readpst`, and
 
 ---
 
-## Question 1 — Evidence Integrity (SHA-1 of the image)
+## Question 1 · Evidence Integrity (SHA-1 of the image)
 
 The acquisition hash of a raw image is the SHA-1 of the whole image stream.
 
@@ -55,7 +80,7 @@ NCD2026{790f263c}
 
 ---
 
-## Question 2 — File System Identification
+## Question 2 · File System Identification
 
 **Command**
 ```bash
@@ -95,7 +120,7 @@ NCD2026{NTFS}
 
 ---
 
-## Question 3 — Disk Geometry (sector size)
+## Question 3 · Disk Geometry (sector size)
 
 Bytes-per-sector is a 16-bit little-endian field at offset `0x0B` of the NTFS VBR,
 and `fsstat` prints it directly.
@@ -117,7 +142,7 @@ NCD2026{512}
 
 ---
 
-## Question 4 — Starting sector of the allocated space
+## Question 4 · Starting sector of the allocated space
 
 From the `mmls` table above, the NTFS partition starts at sector **8064**.
 
@@ -128,7 +153,7 @@ NCD2026{8064}
 
 ---
 
-## Question 5 — User Account Attribution ("Smith")
+## Question 5 · User Account Attribution ("Smith")
 
 Account artifacts live in the Outlook PST files. Extract and parse them.
 
@@ -156,7 +181,7 @@ NCD2026{Martin Smith, martinsmith61725@gmail.com}
 
 ---
 
-## Question 6 — File Content Analysis ("Measuring the Impact of Globalization")
+## Question 6 · File Content Analysis ("Measuring the Impact of Globalization")
 
 The document is `Metadata Investigation Folder/Globalization.doc`. Read its OLE
 metadata.
@@ -184,7 +209,7 @@ NCD2026{broadech@nhc.edu}
 
 ---
 
-## Question 7 — Hash-Based File Identification (MD5 `36bf3bc4...`)
+## Question 7 · Hash-Based File Identification (MD5 `36bf3bc4...`)
 
 Recover every file (allocated, deleted, and email attachments) and match the MD5.
 The target is an attachment carried inside the PSTs, so include the `readpst`
@@ -212,7 +237,7 @@ NCD2026{animals.jpg}
 
 ---
 
-## Question 8 — Browser History Analysis (image URL visit time)
+## Question 8 · Browser History Analysis (image URL visit time)
 
 The URL `http://www.passwordunlocker.com/images/how_to_use/sta-reset-button.jpg`
 is an embedded image, so it is not a navigation row in the history DB — it is a
@@ -280,7 +305,7 @@ NCD2026{2011-08-10, 11:56}
 
 ---
 
-## Question 9 — Thinking Beyond the Evidence (Micki Free's concert location)
+## Question 9 · Thinking Beyond the Evidence (Micki Free's concert location)
 
 "Micki Free" appears nowhere as plain text in the image — it is an OSINT pivot off
 a cached media file. Recovering the IE `Content.MSO` cache surfaces a downloaded
@@ -306,7 +331,7 @@ NCD2026{Hyde Park, London}
 
 ---
 
-## Question 10 — Name of the concert
+## Question 10 · Name of the concert
 
 OSINT on Micki Free's Hyde Park appearances: he performed for several consecutive
 years at the annual Hyde Park music festival **Hard Rock Calling** (held in Hyde
@@ -320,7 +345,7 @@ NCD2026{Hard Rock Calling}
 
 ---
 
-## Question 11 — Year of the concert
+## Question 11 · Year of the concert
 
 OSINT continuation of Q9/Q10. The cached video names Micki Free at Hyde Park, London
 (Q9) and the festival is **Hard Rock Calling** (Q10). The "Hard Rock Calling" branding
@@ -342,7 +367,7 @@ NCD2026{2008}
 
 ---
 
-## Question 12 — Password-protected Excel: filename + last modification time
+## Question 12 · Password-protected Excel: filename + last modification time
 
 The four Excel files are in `Metadata Investigation Folder/`. Only one carries a BIFF
 `FilePass` record (0x002F) immediately after the `BOF` — the marker of an
@@ -392,7 +417,7 @@ NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}
 
 ---
 
-## Question 13 — Password of the protected Excel file
+## Question 13 · Password of the protected Excel file
 
 `DataValMinMax2.xls` uses BIFF8 **RC4 (40-bit) standard** encryption. The `FilePass`
 record yields the salt + encrypted verifier + verifier hash; recover the password with
@@ -427,7 +452,7 @@ NCD2026{<password — pending recovery>}
 
 ---
 
-## Question 14 — Author of the protected Excel file
+## Question 14 · Author of the protected Excel file
 
 **Command**
 ```bash
@@ -449,7 +474,7 @@ NCD2026{Debra Dalgleish}
 
 ---
 
-## Question 15 — MFT modification time of the Excel file
+## Question 15 · MFT modification time of the Excel file
 
 The MFT-modified (entry-changed / "C") time is `$STANDARD_INFORMATION` *MFT Modified*
 for inode 54:
@@ -475,7 +500,7 @@ NCD2026{2018-08-03, 06:05}
 
 ---
 
-## Question 16 — File owner SID (last 8 characters)
+## Question 16 · File owner SID (last 8 characters)
 
 Inode 54's `$STANDARD_INFORMATION` carries **Security ID 266**. Resolve it through
 `$Secure:$SDS` to the owner SID in the security descriptor.
@@ -504,7 +529,7 @@ NCD2026{527-1000}
 
 ---
 
-## Question 17 — Person who visited Anfield + photo count
+## Question 17 · Person who visited Anfield + photo count
 
 "Location-related data from applications" → the two **Oxygen Forensic backups** (`.ofb`,
 which are ZIP archives) cached under `Content.MSO`:
@@ -547,7 +572,7 @@ NCD2026{Patrick Payge, 8}
 
 ---
 
-## Question 18 — US place visited by the same person + date
+## Question 18 · US place visited by the same person + date
 
 Of Patrick Payge's geotagged photos, exactly one is in the United States:
 
@@ -581,31 +606,6 @@ NCD2026{Atlanta, 2011-01-23, 04:02}
 > UTC) were both rejected. `2011-01-23, 04:02` is the timezone-correct BDT and the
 > remaining untried time. Residual risk: the phone-clock timezone at capture (EST assumed
 > from the device's `America/New_York` home zone).
-
----
-
-## Answer key
-
-| # | Question | Flag |
-|---|----------|------|
-| 1 | Image SHA-1 (last 8) | `NCD2026{790f263c}` |
-| 2 | File system | `NCD2026{NTFS}` |
-| 3 | Sector size | `NCD2026{512}` |
-| 4 | Start sector | `NCD2026{8064}` |
-| 5 | "Smith" account | `NCD2026{Martin Smith, martinsmith61725@gmail.com}` |
-| 6 | Globalization first-author email | `NCD2026{broadech@nhc.edu}` |
-| 7 | File matching MD5 | `NCD2026{animals.jpg}` |
-| 8 | URL visit time | `NCD2026{2011-08-10, 11:56}` (raw UTC — not +6; see Q8 note) |
-| 9 | Concert location | `NCD2026{Hyde Park, London}` |
-| 10 | Concert name | `NCD2026{Hard Rock Calling}` |
-| 11 | Concert year | `NCD2026{2008}` (OSINT; alt 2010 / 2007) |
-| 12 | Protected xls + last-mod | `NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}` (BDT; UTC 06:42) |
-| 13 | Protected xls password | `NCD2026{<pending recovery>}` |
-| 14 | Protected xls author | `NCD2026{Debra Dalgleish}` ✅ confirmed |
-| 15 | MFT-modified time | `NCD2026{2018-08-03, 06:05}` (BDT; UTC 00:05) |
-| 16 | Owner SID (last 8) | `NCD2026{527-1000}` (alt `55271000`) |
-| 17 | Anfield visitor + photos | `NCD2026{Patrick Payge, 8}` |
-| 18 | US place + date | `NCD2026{Atlanta, 2011-01-23, 04:02}` (BDT of EST; `17:02`/`23:02` burned) |
 
 ---
 
