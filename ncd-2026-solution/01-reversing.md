@@ -4,7 +4,7 @@
 >
 > **Toolkit:** `ghidra` · `objdump` · `nm` · `strings` · `python3` · `hashcat`
 >
-> **Lab:** artifacts unpack into `lab/workspace/<challenge>/`; the problem folder (`ncd-2026-problem/01-reversing/`) holds only the packaged archives.
+> **Lab:** unpack each archive into `lab/workspace/<challenge>/` — the source folder `ncd-2026-problem/01-reversing/` holds only the packaged archives.
 
 ---
 

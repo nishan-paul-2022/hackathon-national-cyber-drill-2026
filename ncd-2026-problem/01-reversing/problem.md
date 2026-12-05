@@ -1,27 +1,20 @@
-<div align="center">
-
 # 01 · Reverse Engineering
 
-### National Cyber Drill 2026 — BGD e-GOV CIRT
-
-![Category](https://img.shields.io/badge/category-reversing-8957e5)
-![Challenges](https://img.shields.io/badge/challenges-8-blue)
-![Flag](https://img.shields.io/badge/flag-NCD2026%7B...%7D-brightgreen)
-
-*Peel apart Windows binaries, home-grown ciphers and a broken image-fixer to
-recover eight hidden flags.*
-
-</div>
+> **National Cyber Drill 2026** — Reverse Engineering category (BGD e-GOV CIRT)
 
 ---
 
 ## How to use this pack
 
-- All artifacts live directly in this folder — `ncd-2026-problem/01-reversing/`.
-- Unzip each archive into your own working area (e.g. `lab/workspace/<challenge>/`);
-  do not work on the files in place.
-- Most flags follow **`NCD2026{...}`**; two warm-ups use **`DRILL{...}`** — the
-  format is noted under every challenge.
+Each challenge below ships a single packaged artifact. Work on a copy — never in place:
+
+| | |
+|:--|:--|
+| **Artifacts** | `ncd-2026-problem/01-reversing/` — packaged archives only |
+| **Working area** | unpack each archive into `lab/workspace/<challenge>/` |
+
+Most flags follow **`NCD2026{...}`**; two warm-ups use **`DRILL{...}`** — the
+format is noted under every challenge.
 
 ## Challenge index
 
