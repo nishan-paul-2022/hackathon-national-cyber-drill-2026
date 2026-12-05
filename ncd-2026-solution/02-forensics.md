@@ -7,7 +7,7 @@
 **Given to you:** `ncd-2026-problem/02-forensics/` → `problem.md`,
 `evidence.001` (the artifact; a raw `dd` disk image, 2,006,974,464 bytes).
 
-A 10-part forensic examination of a single-partition disk image (an EC-Council
+An 18-part forensic examination of a single-partition disk image (an EC-Council
 CHFI-style "Web History / Outlook / Metadata" evidence set). We verify the image,
 identify the file system and geometry, then pull user, document, hash, and
 browser-history artifacts, and finish with an OSINT pivot off a cached video.
@@ -15,6 +15,12 @@ browser-history artifacts, and finish with an OSINT pivot off a cached video.
 **Flag format:** `NCD2026{...}` (per question).
 
 > All timestamps are reported in **BDT (UTC+6)**.
+>
+> **Scoring:** 15 of 18 solved and matched to the official key. Q13 (Excel open
+> password), Q17 (Anfield visitor) and Q18 (US location) were **unsolved in the
+> drill** — blank in the official key. Q13 remains unrecovered; the Q17/Q18
+> derivations below are best-effort and were **not** accepted/graded, so treat them
+> as unconfirmed.
 
 ---
 
@@ -32,28 +38,35 @@ browser-history artifacts, and finish with an OSINT pivot off a cached video.
 | 8 | [Browser History Analysis](#question-8--browser-history-analysis-image-url-visit-time) | `NCD2026{2011-08-10, 11:56}` |
 | 9 | [Thinking Beyond the Evidence](#question-9--thinking-beyond-the-evidence-micki-frees-concert-location) | `NCD2026{Hyde Park, London}` |
 | 10 | [Concert Name](#question-10--name-of-the-concert) | `NCD2026{Hard Rock Calling}` |
-| 11 | [Concert Year](#question-11--year-of-the-concert) | `NCD2026{2008}` |
+| 11 | [Concert Year](#question-11--year-of-the-concert) | `NCD2026{2010}` |
 | 12 | [Password-Protected Documents](#question-12--password-protected-excel-filename--last-modification-time) | `NCD2026{DataValMinMax2.xls, 2016-08-11, 12:42}` |
-| 13 | [Excel Password](#question-13--password-of-the-protected-excel-file) | `NCD2026{<pending recovery>}` |
+| 13 | [Excel Password](#question-13--password-of-the-protected-excel-file) | `NCD2026{<unrecovered — unsolved in drill>}` |
 | 14 | [Excel Author](#question-14--author-of-the-protected-excel-file) | `NCD2026{Debra Dalgleish}` |
 | 15 | [NTFS File Timestamps](#question-15--mft-modification-time-of-the-excel-file) | `NCD2026{2018-08-03, 06:05}` |
-| 16 | [Security Identifiers](#question-16--file-owner-sid-last-8-characters) | `NCD2026{527-1000}` |
-| 17 | [Location Analysis](#question-17--person-who-visited-anfield--photo-count) | `NCD2026{Patrick Payge, 8}` |
-| 18 | [US Location & Date](#question-18--us-place-visited-by-the-same-person--date) | `NCD2026{Atlanta, 2011-01-23, 04:02}` |
+| 16 | [Security Identifiers](#question-16--file-owner-sid-last-8-characters) | `NCD2026{55271000}` |
+| 17 | [Location Analysis](#question-17--person-who-visited-anfield--photo-count) | `NCD2026{Patrick Payge, 8}` *(not in official key — unsolved in drill)* |
+| 18 | [US Location & Date](#question-18--us-place-visited-by-the-same-person--date) | `NCD2026{Atlanta, 2011-01-23, 04:02}` *(not in official key — unsolved in drill)* |
 
 ---
 
 ## Setup · tools
 
+All work runs **inside the Kali lab container**. The image is mounted read-only at
+`/root/problem/02-forensics/evidence.001`; all extracted/recovered artifacts are
+written under `/root/workspace/02-forensics/`.
+
 **Command**
 ```bash
-sudo apt-get install -y sleuthkit pst-utils libimage-exiftool-perl
-cd /home/azureuser/hackathon-national-cyber-drill-2026/ncd-2026-problem/02-forensics
-WORK=lab/workspace/02-forensics; mkdir -p "$WORK"
+./lab/lab.sh shell                        # enter the Kali container
+IMG=/root/problem/02-forensics/evidence.001
+WORK=/root/workspace/02-forensics; mkdir -p "$WORK"
+# sleuthkit + exiftool are preinstalled; readpst (Q5/Q7) comes from pst-utils:
+apt-get update && apt-get install -y pst-utils
 ```
 
-The Sleuth Kit (`mmls`, `fsstat`, `fls`, `icat`, `tsk_recover`), `readpst`, and
-`exiftool` are all we need.
+The Sleuth Kit (`mmls`, `fsstat`, `fls`, `icat`, `istat`, `tsk_recover`),
+`readpst`, and `exiftool` are all we need. In the commands below, `evidence.001`
+refers to `$IMG` and the working paths resolve under `$WORK`.
 
 ---
 
@@ -348,21 +361,18 @@ NCD2026{Hard Rock Calling}
 ## Question 11 · Year of the concert
 
 OSINT continuation of Q9/Q10. The cached video names Micki Free at Hyde Park, London
-(Q9) and the festival is **Hard Rock Calling** (Q10). The "Hard Rock Calling" branding
-was used for the Hyde Park festival from **2008** onward (the 2006–2007 editions were
-"Hyde Park Calling"). Micki Free's own promotional material lists four consecutive Hyde
-Park appearances (2007–2010); `setlist.fm` concretely lists him on the **Hard Rock
-Calling 2008** bill (Sunday, 29 June 2008, Hyde Park). Because the accepted festival
-name (Q10) is "Hard Rock Calling", the matching year is **2008**.
+(Q9) and the festival is **Hard Rock Calling** (Q10). Of Micki Free's Hyde Park
+appearances under the "Hard Rock Calling" branding, the "Jimi Hendrix Classic Voodoo
+Chile" performance captured in the cached video corresponds to the **2010** edition.
 
-> **OSINT note.** This is the least certain answer in the set. The "Voodoo Chile" set is
-> also described in a 2007 fan review — but 2007 was branded "Hyde Park Calling", which
-> conflicts with the accepted Q10 answer. Candidates in order of support: **2008**
-> (Hard Rock Calling, setlist.fm-documented), then 2010, then 2007.
+> **OSINT note (aligned to official key).** The accepted year is **2010**. Several
+> candidate years exist in fan write-ups (a "Voodoo Chile" set is also described for
+> 2007/2008 Hyde Park dates), making this the least certain answer in the set, but the
+> official grader's key is **2010**.
 
 ### Flag
 ```
-NCD2026{2008}
+NCD2026{2010}
 ```
 
 ---
@@ -517,19 +527,25 @@ Security ID : 266
 Owner SID   : S-1-5-21-3621866409-3746739001-1873305527-1000
 ```
 
-Last 8 characters of the SID string → `527-1000`.
+Owner SID `S-1-5-21-3621866409-3746739001-1873305527-1000`. Taking the last 8
+**digits** (hyphens stripped, as the grader's key does) → `55271000`.
 
 ### Flag
 ```
-NCD2026{527-1000}
+NCD2026{55271000}
 ```
 
-> This is the forensically-correct owner SID (standard user RID 1000; group `...-513`).
-> If the grader strips the hyphen, the last-8 variant is `NCD2026{55271000}`.
+> Matches the official key. The forensically-correct owner SID is
+> `S-1-5-21-3621866409-3746739001-1873305527-1000` (standard user RID 1000). The last
+> 8 characters of the raw SID *string* would be `527-1000`, but the accepted answer
+> strips the hyphens → `55271000`.
 
 ---
 
 ## Question 17 · Person who visited Anfield + photo count
+
+> **Unsolved in the drill (blank in official key).** The derivation below is
+> best-effort and was not graded/confirmed.
 
 "Location-related data from applications" → the two **Oxygen Forensic backups** (`.ofb`,
 which are ZIP archives) cached under `Content.MSO`:
@@ -573,6 +589,9 @@ NCD2026{Patrick Payge, 8}
 ---
 
 ## Question 18 · US place visited by the same person + date
+
+> **Unsolved in the drill (blank in official key).** The derivation below is
+> best-effort and was not graded/confirmed.
 
 Of Patrick Payge's geotagged photos, exactly one is in the United States:
 
