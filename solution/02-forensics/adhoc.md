@@ -74,6 +74,8 @@ r/r 837:  evidence/trout.exe
 ### Step 6 — Read the suspect's email (`icat`)
 
 The leftmost number from `fls` is the inode. Dump the email:
+
+**Command**
 ```bash
 icat -f fat disk.raw 711
 ```
@@ -91,6 +93,8 @@ Sender (Challenge-2 style): **John Washer**. The hint points at the two bitmaps.
 
 Carve both bitmaps out and diff their strings (faithful to the 2020
 "strings + diff" challenge):
+
+**Command**
 ```bash
 icat -f fat disk.raw 774 > mountain1.bmp
 icat -f fat disk.raw 776 > mountain2.bmp
@@ -108,6 +112,8 @@ Passphrase: **`c0s1n3_0f_z3r0`**.
 ### Step 8 — Extract the hidden flag (`steghide`)
 
 Carve `museum.bmp` and extract with the recovered passphrase:
+
+**Command**
 ```bash
 icat -f fat disk.raw 777 > museum.bmp
 steghide extract -sf museum.bmp -p 'c0s1n3_0f_z3r0'
@@ -123,17 +129,32 @@ NCD2026{c0s1n3_0f_4n_4ngl3_1s_0n3}
 ### Step 9 — (Bonus) the two remaining 2020 artifacts
 
 **Keyword search** for the email address → the file that contains it:
+
+**Command**
 ```bash
 for i in $(fls -r -p -f fat disk.raw | grep -oE '^[a-z]/[a-z] [0-9]+' | grep -oE '[0-9]+'); do
   icat -f fat disk.raw "$i" 2>/dev/null | grep -qa 'robin.keir@foundstone.com' && echo "inode $i matches"
 done
-# -> inode 837  == evidence/trout.exe
 ```
+
+**Expected output**
+```
+inode 837 matches
+```
+Inode 837 is `evidence/trout.exe`.
+
 **Yahoo username** (profile folder name):
+
+**Command**
 ```bash
 fls -r -p -f fat disk.raw | grep Profiles/
-# -> Program_Files/Yahoo/Messenger/Profiles/incisorman420  => username "incisorman420"
 ```
+
+**Expected output**
+```
+d/d 1094:	Program_Files/Yahoo/Messenger/Profiles/incisorman420
+```
+The profile folder name is the username: **`incisorman420`**.
 
 ### Flag
 

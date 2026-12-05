@@ -47,11 +47,15 @@ is XOR-built at runtime, so you must recover the passcode.
 ### Step 4 — Recover the passcode
 
 **Option A — dynamic (GDB, the 2021 "break strcmp" trick):**
+
+**Command**
 ```bash
 echo 'guess' | gdb -q -batch \
   -ex 'break strcmp' -ex run \
   -ex 'printf "expected = %s\n", (char*)$rsi' breakme.out
 ```
+
+**Expected output**
 ```
 Enter the passcode: 
 Breakpoint 1, __strcmp_avx2 ()
@@ -98,6 +102,8 @@ correct input is `ROR3(encoded) ^ key`.
 
 Both arrays live in `.rodata`. In Ghidra read them off the listing, or with
 radare2:
+
+**Command**
 ```bash
 rabin2 -z transform.out        # confirm nothing useful in plain strings
 r2 -q -c 'iz~[2]' transform.out  # (arrays are raw bytes, not ASCII — read in Ghidra)
