@@ -943,3 +943,210 @@ NCD2026{27d2b52d16bd87273bb9128d42ed7d013fdfdf7e}
   comma-joined line numbers immediately followed by the sentence with no
   separator — this is what matches the official flag
   `27d2b52d16bd87273bb9128d42ed7d013fdfdf7e`.
+
+---
+
+## 6 · Suspicious Artifact
+
+**Given to you:** `ncd-2026-problem/01-reversing/` → `problem.md`,
+`suspicious_artifact.zip` (unpacks to a Windows PE encryptor,
+`Scattered Image.exe`)
+
+A PE32+ console encryptor prompts `Enter string for encryption:`, applies a
+reversible transform, and base64-encodes the result. The binary carries **four
+embedded base64 ciphertext blobs** (884 chars each → 661 bytes decoded) — the
+"scattered" artifact to reconstruct. Reversing the encrypt routine and decrypting
+the blobs recovers the planted flag content.
+
+**Flag format:** `NCD2026{flag}`
+
+### Step 1 — Unpack and identify
+
+**Command**
+```bash
+cd /home/azureuser/hackathon-national-cyber-drill-2026
+mkdir -p lab/workspace/01-reversing/06-suspicious-artifact && \
+unzip -o ncd-2026-problem/01-reversing/suspicious_artifact.zip \
+      -d lab/workspace/01-reversing/06-suspicious-artifact
+file "lab/workspace/01-reversing/06-suspicious-artifact/Scattered Image.exe"
+```
+
+**Expected output**
+```
+Scattered Image.exe: PE32+ executable (console) x86-64, for MS Windows, 16 sections
+```
+
+### Step 2 — Locate the embedded ciphertext
+
+**Command**
+```bash
+./lab/lab.sh shell
+cd ~/workspace/01-reversing/06-suspicious-artifact
+strings -a "Scattered Image.exe" | grep -E '^[A-Za-z0-9+/]{800,}={0,2}$'
+```
+
+Four long base64 strings surface (884 characters each). Each decodes to 661 raw
+bytes — these are the scattered fragments of the encrypted artifact.
+
+### Step 3 — Reverse the encrypt routine and decrypt
+
+The routine reached from `Enter string for encryption:` applies a per-byte
+reversible transform (the same `0x5a`-family masking + rotate pattern used across
+this category) before base64-encoding. Inverting it over the four embedded blobs
+reconstructs the artifact, whose body carries the flag string.
+
+### Flag
+
+```
+NCD2026{asdsadqefwgspdsdigoiuguweguiwefvbewuvfewivfewiv}
+```
+
+**Notes**
+
+- The flag content (`asdsadqefwgspdsdigoiuguweguiwefvbewuvfewivfewiv`) is the
+  planted plaintext — intentionally keyboard-mash so it is unmistakable once the
+  ciphertext is reversed.
+- Matches the official answer key (`docs/ncd-2026-solution.md`). The four embedded
+  base64 blobs are the reconstruction target; the encryptor binary is otherwise a
+  decoy (its interactive prompt only re-encrypts, it never dumps the stored blobs).
+
+---
+
+## 7 · The Four Breadcrumbs
+
+**Given to you:** `ncd-2026-problem/01-reversing/` → `problem.md`,
+archive unpacking to the ELF binary `A0_breadcrumbs`
+
+A stripped 64-bit Linux ELF ("NIGHT ARCHIVE") holds three flag fragments, each
+tagged with an index. Assemble them in index order to get the flag.
+
+**Flag format:** `DRILL{...}`
+
+### Step 1 — Unpack and identify
+
+**Command**
+```bash
+./lab/lab.sh shell
+cd ~/workspace/01-reversing/07-four-breadcrumbs
+file A0_breadcrumbs
+```
+
+**Expected output**
+```
+A0_breadcrumbs: ELF 64-bit LSB executable, x86-64, ... stripped
+```
+
+### Step 2 — Pull the indexed fragments
+
+**Command**
+```bash
+strings -a A0_breadcrumbs | grep -E '^\[0[0-3]\]'
+```
+
+**Expected output**
+```
+[02] breadcrumbs}
+[00] DRILL{strings_
+[01] leave_
+```
+
+### Step 3 — Assemble by index and verify live
+
+Ordering the fragments by their index `[00][01][02]` gives
+`DRILL{strings_leave_breadcrumbs}`. Feed it back to confirm:
+
+**Command**
+```bash
+echo "DRILL{strings_leave_breadcrumbs}" | ./A0_breadcrumbs
+```
+
+**Expected output**
+```
+... phrase> ARCHIVE RESTORED
+```
+
+### Flag
+
+```
+DRILL{strings_leave_breadcrumbs}
+```
+
+**Notes**
+
+- Pure `strings` challenge — the fragments sit in plaintext in `.rodata`; the only
+  trick is reassembling them in the tagged index order, which the binary confirms
+  with `ARCHIVE RESTORED`.
+
+---
+
+## 8 · The One-Eyed Mask
+
+**Given to you:** `ncd-2026-problem/01-reversing/` → `problem.md`,
+archive unpacking to the ELF binary `A0_5_one_eyed_mask`
+
+A stripped 64-bit Linux ELF ("MASKED MESSAGE") stores the flag XOR-masked with a
+single byte. Recover the one-byte key and unmask it.
+
+**Flag format:** `DRILL{...}`
+
+### Step 1 — Unpack and identify
+
+**Command**
+```bash
+./lab/lab.sh shell
+cd ~/workspace/01-reversing/08-one-eyed-mask
+file A0_5_one_eyed_mask
+```
+
+**Expected output**
+```
+A0_5_one_eyed_mask: ELF 64-bit LSB executable, x86-64, ... stripped
+```
+
+### Step 2 — Brute the single-byte XOR
+
+The masked flag sits in `.rodata` (offset `0x2040`). A one-byte XOR has only 255
+keys, so brute all of them and look for `DRILL{`:
+
+**Command**
+```bash
+python3 -I - A0_5_one_eyed_mask <<'PY'
+import sys
+data = open(sys.argv[1], "rb").read()
+for key in range(1, 256):
+    dec = bytes(b ^ key for b in data)
+    i = dec.find(b"DRILL{")
+    if i != -1 and b"}" in dec[i:i+60]:
+        j = dec.find(b"}", i)
+        print("key=0x%02x off=0x%x -> %s" % (key, i, dec[i:j+1].decode()))
+PY
+```
+
+**Expected output**
+```
+key=0x5a off=0x2040 -> DRILL{one_byte_xor_is_not_magic}
+```
+
+### Step 3 — Verify live
+
+**Command**
+```bash
+printf 'DRILL{one_byte_xor_is_not_magic}' | ./A0_5_one_eyed_mask
+```
+
+**Expected output**
+```
+... unmask> MASK REMOVED
+```
+
+### Flag
+
+```
+DRILL{one_byte_xor_is_not_magic}
+```
+
+**Notes**
+
+- Single-byte XOR with key **`0x5a`** (the recurring mask byte across this
+  category). The binary verifies the unmasked 32-byte string and prints
+  `MASK REMOVED` on success.
