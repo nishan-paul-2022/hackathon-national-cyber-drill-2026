@@ -1,5 +1,6 @@
 __pycache__/
 .vscode/
+lab/workspace/07-network/stream_*.txt
 ncd-2026-problem/02-forensics/evidence.001
 ncd-2026-problem/07-network/AD_Traffic_NCD.pcapng
 ncd-2026-problem/07-network/IIS_Traffic_NCD.pcapng
