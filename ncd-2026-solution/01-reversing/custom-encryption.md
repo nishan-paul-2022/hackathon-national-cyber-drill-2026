@@ -1,6 +1,6 @@
 # Solution — ncd-2026-custom-encryption ("Custom Encryption Algorithm")
 
-**Given to you:** `ncd-2026-problem/01-reversing/custom-encryption/` → `problem.md`,
+**Given to you:** `ncd-2026-problem/01-reversing/` → `problem.md`,
 `CustomEncryptionAlgorithm.zip` (unpacks to `CustomEncryptionAlgorithm.exe` +
 `key.txt`)
 
@@ -16,7 +16,7 @@ all 500, and one of them is the flag.
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
 mkdir -p lab/workspace/enc && \
-unzip -o ncd-2026-problem/01-reversing/custom-encryption/CustomEncryptionAlgorithm.zip \
+unzip -o ncd-2026-problem/01-reversing/CustomEncryptionAlgorithm.zip \
       -d lab/workspace/enc
 file "lab/workspace/enc/CustomEncryptionAlgorithm.exe"
 head -2 lab/workspace/enc/key.txt

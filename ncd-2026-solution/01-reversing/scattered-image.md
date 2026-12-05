@@ -1,6 +1,6 @@
 # Solution — ncd-2026-scattered-image ("Scattered Image")
 
-**Given to you:** `ncd-2026-problem/01-reversing/scattered-image/` → `problem.md`,
+**Given to you:** `ncd-2026-problem/01-reversing/` → `problem.md`,
 `artifacts.zip` (unpacks to `scrambled.jpg` + `Scattered Image.exe`)
 
 A Windows PE un-scrambles a shuffled JPEG — but it never writes the result. We
@@ -13,7 +13,7 @@ recovered image.
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
 mkdir -p lab/workspace/scattered-image
-unzip -o "ncd-2026-problem/01-reversing/scattered-image/artifacts.zip" \
+unzip -o "ncd-2026-problem/01-reversing/artifacts.zip" \
       -d lab/workspace/scattered-image
 ```
 
