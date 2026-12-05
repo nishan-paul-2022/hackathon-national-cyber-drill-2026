@@ -16,7 +16,10 @@
 | 2 | [Html Output](#2--html-output) | *pending GPU crack — see note* |
 | 3 | [Log Analysis](#3--log-analysis) | `NCD2026{5eda63865e37fc06e5a10d527bac35787a976d2d}` |
 | 4 | [Scattered Image](#4--scattered-image) | `NCD2026{b1ccf9cae788d8277693431f1a34f33fb1bd2c70}` |
-| 5 | [Select Certain Words](#5--select-certain-words) | `NCD2026{902b03a0c737deee7ebbcb77cd2d3faadd6493c3}` |
+| 5 | [Select Certain Words](#5--select-certain-words) | `NCD2026{27d2b52d16bd87273bb9128d42ed7d013fdfdf7e}` |
+| 6 | [Suspicious Artifact](#6--suspicious-artifact) | `NCD2026{asdsadqefwgspdsdigoiuguweguiwefvbewuvfewivfewiv}` |
+| 7 | [The Four Breadcrumbs](#7--the-four-breadcrumbs) | `DRILL{strings_leave_breadcrumbs}` |
+| 8 | [The One-Eyed Mask](#8--the-one-eyed-mask) | `DRILL{one_byte_xor_is_not_magic}` |
 
 > Each block below is labelled **Command** (what to run) and **Expected output**
 > (what you should see).
@@ -903,7 +906,7 @@ for k in range(15):
     words[order[k]] = buf[k]
     seq[order[k]]   = sorted(line)[k]
 sentence=" ".join(words)
-payload=",".join(map(str,seq))+"+"+sentence
+payload=",".join(map(str,seq))+sentence       # numbers then sentence, NO separator
 print(payload)
 print("NCD2026{%s}" % hashlib.sha1(payload.encode()).hexdigest())
 PY
@@ -911,14 +914,14 @@ PY
 
 **Expected output**
 ```
-1477,469,1688,1287,856,1569,1980,1008,1677,718,1068,1386,763,1590,935+She traveled because it cost the same as therapy and was a lot more enjoyable
-NCD2026{902b03a0c737deee7ebbcb77cd2d3faadd6493c3}
+1477,469,1688,1287,856,1569,1980,1008,1677,718,1068,1386,763,1590,935She traveled because it cost the same as therapy and was a lot more enjoyable
+NCD2026{27d2b52d16bd87273bb9128d42ed7d013fdfdf7e}
 ```
 
 ### Flag
 
 ```
-NCD2026{902b03a0c737deee7ebbcb77cd2d3faadd6493c3}
+NCD2026{27d2b52d16bd87273bb9128d42ed7d013fdfdf7e}
 ```
 
 **Notes**
@@ -934,3 +937,9 @@ NCD2026{902b03a0c737deee7ebbcb77cd2d3faadd6493c3}
   `reordered[k] = buf[order[k]]` (the obvious-but-wrong direction) yields a
   scrambled, non-grammatical sentence — the grammatical result confirms the
   correct direction.
+- **Concatenation format:** the `+` in the problem's format string
+  (`SHA1(line numbers + the sentence)`) is the organizers' notation for
+  "concatenate", **not** a literal character. The hashed payload is the
+  comma-joined line numbers immediately followed by the sentence with no
+  separator — this is what matches the official flag
+  `27d2b52d16bd87273bb9128d42ed7d013fdfdf7e`.
