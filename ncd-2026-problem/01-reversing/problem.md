@@ -33,14 +33,13 @@ format is noted under every challenge.
 
 ## 1 · Custom Encryption Algorithm
 
-> During a security assessment, your team discovers two files left behind by an
-> unknown developer: **`CustomEncryptionAlgorithm.exe`** and **`key.txt`**.
+During a security assessment, your team discovers two files left behind by an
+unknown developer: `CustomEncryptionAlgorithm.exe` and `key.txt`. The executable
+accepts plaintext as input and produces an encrypted hexadecimal output. The
+accompanying text file contains 500 hexadecimal strings, each believed to be the
+result of encrypting a different message.
 
-The executable accepts plaintext as input and produces an encrypted hexadecimal
-output. The accompanying text file contains **500 hexadecimal strings**, each
-believed to be the result of encrypting a different message.
-
-**Objective:** find out how the file can be used.
+> Find out how the file can be used.
 
 | | |
 |:--|:--|
@@ -51,11 +50,10 @@ believed to be the result of encrypting a different message.
 
 ## 2 · Html Output
 
-> The file prompts for an input. The input is converted and written out as an
-> HTML file.
+The file prompts for an input. The input is converted and written out as an HTML
+file.
 
-**Objective:** identify the **`secret_salt`**, the **`solution_hash`** and the
-**`solution_sentence`**.
+> Identify the `secret_salt`, the `solution_hash` and the `solution_sentence`.
 
 | | |
 |:--|:--|
@@ -66,12 +64,12 @@ believed to be the result of encrypting a different message.
 
 ## 3 · Log Analysis
 
-> We used to analyse our log file to find malicious requests. The log analyser
-> was created long ago — and recently we noticed some **strange behaviour** from
-> it. The analyser and `access.log` are provided.
+We used to analyse our log file to find malicious requests. The log analyser was
+created long ago — and recently we noticed some strange behaviour from it. The
+analyser and `access.log` are provided.
 
-**Objective:** identify the **secret salt** and the **malicious request** from
-the provided log analyser.
+> Identify the secret salt and the malicious request from the provided log
+> analyser.
 
 | | |
 |:--|:--|
@@ -82,12 +80,11 @@ the provided log analyser.
 
 ## 4 · Scattered Image
 
-> Someone scrambled an image file (**`scrambled.jpg`**). There is an executable
-> (**`Scattered Image.exe`**) that can fix it — but it is **not running
-> properly**. Can you un-scramble the image?
+Someone scrambled an image file (`scrambled.jpg`). There is an executable
+(`Scattered Image.exe`) that can fix it — but it is not running properly.
 
-**Objective:** reverse-engineer the executable and work out how it un-scrambles
-the image. The flag is written inside the recovered image.
+> Reverse-engineer the executable, work out how it un-scrambles the image, and
+> recover the original. The flag is written inside the recovered image.
 
 | | |
 |:--|:--|
@@ -98,11 +95,11 @@ the image. The flag is written inside the recovered image.
 
 ## 5 · Select Certain Words
 
-> Select certain words from a list. The executable prompts for a file location
-> and uses specific words from the provided file to construct a sentence.
+Select certain words from a list. The executable prompts for a file location and
+uses specific words from the provided file to construct a sentence.
 
-**Objective:** analyse the executable, identify the words it selects, determine
-their correct order and reconstruct the original sentence.
+> Analyse the executable, identify the words it selects, determine their correct
+> order and reconstruct the original sentence.
 
 | | |
 |:--|:--|
@@ -114,10 +111,10 @@ their correct order and reconstruct the original sentence.
 
 ## 6 · Suspicious Artifact
 
-> A suspicious artifact was identified during an investigation. Initial
-> examination suggests it contains **more than just executable instructions**.
+A suspicious artifact was identified during an investigation. Initial examination
+suggests it contains more than just executable instructions.
 
-**Objective:** investigate the executable and reconstruct the file.
+> Investigate the executable and reconstruct the file.
 
 | | |
 |:--|:--|
@@ -128,14 +125,14 @@ their correct order and reconstruct the original sentence.
 
 ## 7 · Four Breadcrumbs
 
-> An old terminal has been recovered from an abandoned server room. Its creator
-> apparently didn't trust passwords, encryption or even common sense. Somewhere
-> inside its executable are **three pieces of a message**. Each piece has a
-> number, but the numbers tell you *where the pieces belong* — not the order in
-> which they were stored. The terminal insists that the complete message is the
-> only thing that can wake it up.
+An old terminal has been recovered from an abandoned server room. Its creator
+apparently didn't trust passwords, encryption or even common sense. Somewhere
+inside its executable are three pieces of a message. Each piece has a number, but
+the numbers tell you where the pieces belong — not the order in which they were
+stored. The terminal insists that the complete message is the only thing that can
+wake it up.
 
-**Objective:** find the three breadcrumbs and put them in the right order.
+> Find the three breadcrumbs and put them in the right order.
 
 | | |
 |:--|:--|
@@ -146,14 +143,14 @@ their correct order and reconstruct the original sentence.
 
 ## 8 · One-Eyed Mask
 
-> A message was found inside a machine that never learned to keep secrets
-> properly. Someone covered every character with the **same invisible mask**.
-> The mask never changes — it doesn't rotate, evolve or remember anything. But
-> the machine's creator made one mistake: the message begins with a **familiar
-> signature**.
+A message was found inside a machine that never learned to keep secrets properly.
+Someone covered every character with the same invisible mask. The mask never
+changes — it doesn't rotate, evolve or remember anything. But the machine's
+creator made one mistake: the message begins with a familiar signature. One mask.
+Thirty-two bytes. One secret.
 
-**Objective:** recover the mask, remove it from every byte, and reveal what the
-machine was hiding. *One mask. Thirty-two bytes. One secret.*
+> Recover the mask, remove it from every byte, and reveal what the machine was
+> hiding.
 
 | | |
 |:--|:--|
