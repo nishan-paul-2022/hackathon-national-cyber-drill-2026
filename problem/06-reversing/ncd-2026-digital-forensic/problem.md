@@ -5,7 +5,7 @@
 - All timestamps must be submitted in BDT (GMT+6 / UTC+6), using the 24-hour format.
 - Use the artifact for all forensic question and follow the specified answer format in each question.
 
-**Artifact Link:** https://drive.egovcloud.gov.bd/index.php/s/WSDpcbQ3vbEIxEp
+**Artifact Link:** `problem/06-reversing/ncd-2026-digital-forensic/evidence.001`
 
 ---
 
