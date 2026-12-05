@@ -1,6 +1,6 @@
-# Solution — 06-reversing / ncd-2026-log-analysis ("Log Analysis")
+# Solution — ncd-2026-log-analysis ("Log Analysis")
 
-**Given to you:** `ncd-2026-problem/ncd-2026-log-analysis/` → `problem.md`,
+**Given to you:** `ncd-2026-problem/log-analysis/` → `problem.md`,
 `access_log.zip` (unpacks to `access.log` + `Log Analysis.exe`)
 
 A log analyser that detects "malicious" requests has a backdoor. We reverse it
@@ -15,7 +15,7 @@ the real malicious request.
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
 mkdir -p lab/workspace/log && \
-unzip -o ncd-2026-problem/ncd-2026-log-analysis/access_log.zip -d lab/workspace/log
+unzip -o ncd-2026-problem/log-analysis/access_log.zip -d lab/workspace/log
 file "lab/workspace/log/Log Analysis.exe" lab/workspace/log/access.log
 ```
 

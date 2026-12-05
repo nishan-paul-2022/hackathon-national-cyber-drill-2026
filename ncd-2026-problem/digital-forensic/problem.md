@@ -28,7 +28,7 @@
 - All timestamps must be submitted in BDT (GMT+6 / UTC+6), using the 24-hour format.
 - Use the artifact for all forensic question and follow the specified answer format in each question.
 
-**Artifact Link:** `ncd-2026-problem/ncd-2026-digital-forensic/evidence.001`
+**Artifact Link:** `ncd-2026-problem/digital-forensic/evidence.001`
 
 ---
 

@@ -1,6 +1,6 @@
-# Solution — 06-reversing / ncd-2026-cryptography ("Peel the Onion")
+# Solution — ncd-2026-cryptography ("Peel the Onion")
 
-**Given to you:** `ncd-2026-problem/ncd-2026-cryptography/` → `problem.md`,
+**Given to you:** `ncd-2026-problem/cryptography/` → `problem.md`,
 `peel-the-onion.zip` (unpacks to `peel-the-onion.txt`).
 
 An encoded string pulled off a seized device. "Peel the onion" = nested encodings:
@@ -13,7 +13,7 @@ An encoded string pulled off a seized device. "Peel the onion" = nested encoding
 **Command**
 ```bash
 mkdir -p /tmp/onion
-unzip -o ncd-2026-problem/ncd-2026-cryptography/peel-the-onion.zip -d /tmp/onion
+unzip -o ncd-2026-problem/cryptography/peel-the-onion.zip -d /tmp/onion
 cat /tmp/onion/peel-the-onion.txt
 ```
 

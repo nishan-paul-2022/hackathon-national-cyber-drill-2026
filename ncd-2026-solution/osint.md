@@ -1,6 +1,6 @@
-# Solution — 06-reversing / ncd-2026-osint ("OSINT Challenges")
+# Solution — ncd-2026-osint ("OSINT Challenges")
 
-**Given to you:** `ncd-2026-problem/ncd-2026-osint/` → `problem.md`, `challenge1.jpeg`
+**Given to you:** `ncd-2026-problem/osint/` → `problem.md`, `challenge1.jpeg`
 
 Four independent OSINT sub-challenges. Answers are filled in as each is confirmed.
 

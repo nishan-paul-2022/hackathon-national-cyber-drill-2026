@@ -1,4 +1,4 @@
-# Solution — 06-reversing / ncd-2026-web ("Web Challenges")
+# Solution — ncd-2026-web ("Web Challenges")
 
 Eight live web challenges. Flags are filled in as each is confirmed.
 

@@ -1,4 +1,4 @@
-# Solution — 06-reversing / ncd-2026-email-forensic ("Email Security")
+# Solution — ncd-2026-email-forensic ("Email Security")
 
 **Target:** `http://114.130.119.18:10006/` (live cyber-range; 5 gated questions that
 unlock one at a time). The evidence is a single email served at `/artifact`, with
