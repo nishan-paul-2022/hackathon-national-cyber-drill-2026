@@ -9,7 +9,7 @@ Eight live web challenges. Flags are filled in as each is confirmed.
 | 3 | Volatile Bank: Laser Light | `:9803` | open | — |
 | 4 | Volatile Bank: Far Away | `:9804` | open | — |
 | 5 | Climb the Ladder | `:10011` | open | — |
-| 6 | Box Office Secrets | `:10012` | **solved** | `FLAG{*BaTtleofRobert4VS@RoBerT1}` |
+| 6 | Box Office Secrets | `:10012` | **solved** | `FLAG[*BaTtleofRobert4VS@RoBerT1]` |
 | 7 | Square One | `:10013` | open | — |
 | 8 | The Hidden Payload | `:10014` | open (host down) | — |
 
@@ -17,12 +17,12 @@ Eight live web challenges. Flags are filled in as each is confirmed.
 
 ## 6. Box Office Secrets — SOLVED
 
-**Flag**
+**Flag** (submit the literal square-bracket form — the server's `/api/voucher`
+validates exactly this string as `solved:true`; the `FLAG{...}` form was rejected
+by the grader, so do NOT convert the brackets):
 ```
-FLAG{*BaTtleofRobert4VS@RoBerT1}
+FLAG[*BaTtleofRobert4VS@RoBerT1]
 ```
-(Server-confirmed voucher value is `FLAG[*BaTtleofRobert4VS@RoBerT1]`; normalized
-to the challenge's `FLAG{flag}` format.)
 
 **Target:** `http://114.130.119.18:10012/` — "Afterlight" movie-ticket SPA.
 
@@ -98,3 +98,29 @@ FLAG[*BaTtleofRobert4VS@RoBerT1]
   date gate in `tokenrefresh`.
 - The legit `live` movie (Spider-Man, id `101`) returns
   `"No voucher available for this movie."` — only the `soon` booking is eligible.
+
+---
+
+## 5. Climb the Ladder — IN PROGRESS (mechanics mapped)
+
+**Target:** `http://114.130.119.18:10011/` — "Northstar HR" (Python/Flask).
+Goal: privilege escalation to an admin account; `/admin` currently returns
+"Administrator access required." for a normal verified user.
+
+Confirmed mechanics (use the Kali lab tools; endpoints found with `gobuster`):
+- Endpoints: `/login`, `/register`, `/verify`, `/forgot` → `/api/reset/request`,
+  `/reset` → `/reset/complete`, `/mail`, `/mail/open`, `/dashboard`, `/admin`.
+- The **guest email client opens ANY mailbox without authentication**
+  (`POST /mail/open` with `email=<name>` → `<name>@mail.northstar.test`).
+- Registration requires the email to be an opened guest mailbox; the OTP and the
+  password-reset code are **delivered into that mailbox** (readable via `/mail`).
+- Full account lifecycle works: open mailbox → register → read OTP → `/verify`
+  → `/login` → `/dashboard`. Password reset: `/api/reset/request` →
+  code to mailbox → `/reset/complete` (email, code, new password).
+
+Intended exploit (account takeover → admin): identify the privileged account's
+email, request a reset, read the code from its openable mailbox, set a new
+password, log in, and read the flag on `/admin`. **Still open:** the exact admin
+account identity is not yet confirmed (reset/request is generic; register/reset
+give no reliable user-enumeration oracle unauthenticated). Session cookie
+`northstar_session` is an opaque 24-byte server-side token (not a decodable JWT).
