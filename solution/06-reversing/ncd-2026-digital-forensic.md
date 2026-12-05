@@ -560,17 +560,23 @@ GPS Longitude     : -84.3872222     # 84°23'14"W  -> downtown Atlanta, Georgia
 Date/Time Original: 2011:01:22 17:02:12
 ```
 
-The coordinate reverse-geocodes to **Atlanta** (Georgia, USA) — corroborated by a
-contact's "Home city: Atlanta, GA" in the phone's `.edb`. Photo taken **2011-01-22,
-17:02** (EXIF `DateTimeOriginal`, as recorded by the device).
+The coordinate reverse-geocodes to **Atlanta** (Georgia, USA) — Nominatim returns only
+city-level / "Hotel District" (no distinct landmark at the point), corroborated by a
+contact's "Home city: Atlanta, GA" in the phone's `.edb`. The photo's EXIF
+`DateTimeOriginal` `2011:01:22 17:02:12` is **local Atlanta time (EST, UTC−5)** — the
+phone's home timezone is `America/New_York`. Converting to **BDT (UTC+6)** as the
+accepted Q12/Q15 answers require: `17:02 EST → 22:02 UTC → 04:02 (+1 day) BDT` =
+**2011-01-23, 04:02**.
 
 ### Flag
 ```
-NCD2026{Atlanta, 2011-01-22, 17:02}
+NCD2026{Atlanta, 2011-01-23, 04:02}
 ```
 
-> `DateTimeOriginal` is the device's local time (no timezone field in EXIF); submitted
-> as-recorded. Place is city-level (no single iconic landmark sits at that exact point).
+> **Attempt log:** `17:02` (raw EXIF) and `23:02` (EXIF+6, wrong since EXIF is local not
+> UTC) were both rejected. `2011-01-23, 04:02` is the timezone-correct BDT and the
+> remaining untried time. Residual risk: the phone-clock timezone at capture (EST assumed
+> from the device's `America/New_York` home zone).
 
 ---
 
@@ -595,7 +601,7 @@ NCD2026{Atlanta, 2011-01-22, 17:02}
 | 15 | MFT-modified time | `NCD2026{2018-08-03, 06:05}` (BDT; UTC 00:05) |
 | 16 | Owner SID (last 8) | `NCD2026{527-1000}` (alt `55271000`) |
 | 17 | Anfield visitor + photos | `NCD2026{Patrick Payge, 8}` |
-| 18 | US place + date | `NCD2026{Atlanta, 2011-01-22, 17:02}` |
+| 18 | US place + date | `NCD2026{Atlanta, 2011-01-23, 04:02}` (BDT of EST; `17:02`/`23:02` burned) |
 
 ---
 
