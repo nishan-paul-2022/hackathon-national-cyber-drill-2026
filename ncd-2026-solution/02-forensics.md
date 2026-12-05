@@ -49,7 +49,7 @@ browser-history artifacts, and finish with an OSINT pivot off a cached video.
 ```bash
 sudo apt-get install -y sleuthkit pst-utils libimage-exiftool-perl
 cd /home/azureuser/hackathon-national-cyber-drill-2026/ncd-2026-problem/02-forensics
-WORK=/tmp/ncd-df; mkdir -p "$WORK"
+WORK=lab/workspace/02-forensics; mkdir -p "$WORK"
 ```
 
 The Sleuth Kit (`mmls`, `fsstat`, `fls`, `icat`, `tsk_recover`), `readpst`, and
@@ -375,7 +375,7 @@ open-password (RC4) protected workbook:
 
 **Command**
 ```bash
-WORK=/tmp/ncd-df
+WORK=lab/workspace/02-forensics
 for f in "$WORK/recover/Metadata Investigation Folder"/*.xls; do
   python3 -I - "$f" <<'PY'
 import sys,struct
@@ -539,8 +539,8 @@ Unzip the Motorola backup and read the EXIF GPS of its photos:
 
 **Command**
 ```bash
-unzip -o "Jeff Payge's Motorola Milestone (354635030161892).ofb" -d ofb_jeff
-exiftool -r -n -if '$GPSLatitude' -FileName -GPSLatitude -GPSLongitude -DateTimeOriginal ofb_jeff
+unzip -o "Jeff Payge's Motorola Milestone (354635030161892).ofb" -d $WORK/ofb_jeff
+exiftool -r -n -if '$GPSLatitude' -FileName -GPSLatitude -GPSLongitude -DateTimeOriginal $WORK/ofb_jeff
 ```
 
 **Expected output**
@@ -556,7 +556,7 @@ at Anfield.
 
 **Command**
 ```bash
-strings "ofb_jeff/.../Files/contacts.db" | grep -i payge | head
+strings "$WORK/ofb_jeff/.../Files/contacts.db" | grep -i payge | head
 ```
 
 **Expected output**
@@ -579,7 +579,7 @@ Of Patrick Payge's geotagged photos, exactly one is in the United States:
 **Command**
 ```bash
 exiftool -n -FileName -GPSLatitude -GPSLongitude -DateTimeOriginal \
-  "ofb_jeff/.../Files/007B8BEF.jpg"
+  "$WORK/ofb_jeff/.../Files/007B8BEF.jpg"
 ```
 
 **Expected output**

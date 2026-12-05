@@ -16,9 +16,9 @@ An encoded string pulled off a seized device. "Peel the onion" = nested encoding
 
 **Command**
 ```bash
-mkdir -p /tmp/onion
-unzip -o ncd-2026-problem/05-cryptography/peel-the-onion.zip -d /tmp/onion
-cat /tmp/onion/peel-the-onion.txt
+mkdir -p lab/workspace/05-cryptography/peel-the-onion
+unzip -o ncd-2026-problem/05-cryptography/peel-the-onion.zip -d lab/workspace/05-cryptography/peel-the-onion
+cat lab/workspace/05-cryptography/peel-the-onion/peel-the-onion.txt
 ```
 
 **Expected output**
@@ -34,7 +34,7 @@ The payload is all `0-9a-f` → it is **ASCII hex**.
 ```bash
 python3 -c '
 import base64,binascii
-s=open("/tmp/onion/peel-the-onion.txt").read().strip()
+s=open("lab/workspace/05-cryptography/peel-the-onion/peel-the-onion.txt").read().strip()
 b1=binascii.unhexlify(s)      # layer 1: hex -> bytes (a Base64 string)
 b2=base64.b64decode(b1)       # layer 2: Base64 -> plaintext
 print(b1.decode())
@@ -51,7 +51,7 @@ Or with shell tools:
 
 **Command**
 ```bash
-xxd -r -p /tmp/onion/peel-the-onion.txt | base64 -d
+xxd -r -p lab/workspace/05-cryptography/peel-the-onion/peel-the-onion.txt | base64 -d
 ```
 
 **Expected output**

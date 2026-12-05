@@ -24,9 +24,10 @@ two attachments. **All 5 answers below were verified correct by the server.**
 
 **Command**
 ```bash
+W=lab/workspace/08-email; mkdir -p "$W"
 B=http://114.130.119.18:10006
-curl -s -c cj.txt "$B/" -o /dev/null                 # get session cookie
-curl -s -b cj.txt "$B/artifact" -o artifact.html     # the email (headers + MIME)
+curl -s -c "$W/cj.txt" "$B/" -o /dev/null                    # get session cookie
+curl -s -b "$W/cj.txt" "$B/artifact" -o "$W/artifact.html"   # the email (headers + MIME)
 ```
 
 The email `invoice_discrepancy.eml` is a BEC/invoice lure that passes SPF/DKIM/DMARC

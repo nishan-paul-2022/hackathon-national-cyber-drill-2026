@@ -4,7 +4,7 @@
 >
 > **Toolkit:** `ghidra` · `objdump` · `nm` · `strings` · `python3` · `hashcat`
 >
-> **Lab:** unpack each archive into `lab/workspace/<challenge>/` — the source folder `ncd-2026-problem/01-reversing/` holds only the packaged archives.
+> **Lab:** unpack each archive into `lab/workspace/01-reversing/<NN-challenge>/` — the source folder `ncd-2026-problem/01-reversing/` holds only the packaged archives.
 
 ---
 
@@ -40,13 +40,13 @@ all 500, and one of them is the flag.
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-mkdir -p lab/workspace/enc && \
+mkdir -p lab/workspace/01-reversing/01-custom-encryption-algorithm && \
 unzip -o ncd-2026-problem/01-reversing/CustomEncryptionAlgorithm.zip \
-      -d lab/workspace/enc
-file "lab/workspace/enc/CustomEncryptionAlgorithm.exe"
-head -2 lab/workspace/enc/key.txt
-awk '{print length}' lab/workspace/enc/key.txt | sort -u | head
-wc -l lab/workspace/enc/key.txt
+      -d lab/workspace/01-reversing/01-custom-encryption-algorithm
+file "lab/workspace/01-reversing/01-custom-encryption-algorithm/CustomEncryptionAlgorithm.exe"
+head -2 lab/workspace/01-reversing/01-custom-encryption-algorithm/key.txt
+awk '{print length}' lab/workspace/01-reversing/01-custom-encryption-algorithm/key.txt | sort -u | head
+wc -l lab/workspace/01-reversing/01-custom-encryption-algorithm/key.txt
 ```
 
 **Expected output**
@@ -67,7 +67,7 @@ Disassemble `main` (Ghidra, or `objdump`):
 
 **Command**
 ```bash
-objdump -d --start-address=0x401683 --stop-address=0x40181a "lab/workspace/enc/CustomEncryptionAlgorithm.exe"
+objdump -d --start-address=0x401683 --stop-address=0x40181a "lab/workspace/01-reversing/01-custom-encryption-algorithm/CustomEncryptionAlgorithm.exe"
 ```
 
 `main` stores a 17-byte `masked_key` on the stack and XORs every byte with `0x5a`
@@ -88,7 +88,7 @@ It then calls `encrypt_buffer(plaintext, len, key, key_len=17, out_hex)`.
 
 **Command**
 ```bash
-objdump -d --start-address=0x401587 --stop-address=0x401683 "lab/workspace/enc/CustomEncryptionAlgorithm.exe"
+objdump -d --start-address=0x401587 --stop-address=0x401683 "lab/workspace/01-reversing/01-custom-encryption-algorithm/CustomEncryptionAlgorithm.exe"
 ```
 
 For each byte index `i`:
@@ -121,7 +121,7 @@ def rotr8(v, s):
     s &= 7
     return ((v >> s) | (v << (8 - s))) & 0xff
 
-lines = [l.strip() for l in open("lab/workspace/enc/key.txt") if l.strip()]
+lines = [l.strip() for l in open("lab/workspace/01-reversing/01-custom-encryption-algorithm/key.txt") if l.strip()]
 for idx, h in enumerate(lines):
     out = bytearray()
     for i, c in enumerate(bytes.fromhex(h)):
@@ -160,7 +160,7 @@ def enc(pt):
         t = (t + 13*i + 0x37) & 0xff
         out.append(rotl8(t, (i % 5) + 1))
     return bytes(out).hex()
-lines = [l.strip() for l in open("lab/workspace/enc/key.txt") if l.strip()]
+lines = [l.strip() for l in open("lab/workspace/01-reversing/01-custom-encryption-algorithm/key.txt") if l.strip()]
 print("match:", enc("I am the flag, capture me.") == lines[327])
 PY
 ```
@@ -213,9 +213,9 @@ transform used on the **solution_sentence**.
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-mkdir -p lab/workspace/html && \
-unzip -o ncd-2026-problem/01-reversing/"Html Output.zip" -d lab/workspace/html
-file "lab/workspace/html/Html Output.exe"
+mkdir -p lab/workspace/01-reversing/02-html-output && \
+unzip -o ncd-2026-problem/01-reversing/"Html Output.zip" -d lab/workspace/01-reversing/02-html-output
+file "lab/workspace/01-reversing/02-html-output/Html Output.exe"
 ```
 
 **Expected output**
@@ -231,7 +231,7 @@ Html Output.exe: PE32+ executable (console) x86-64, for MS Windows ...
 
 **Command**
 ```bash
-objdump -d --start-address=0x40218f --stop-address=0x4022f0 "lab/workspace/html/Html Output.exe"
+objdump -d --start-address=0x40218f --stop-address=0x4022f0 "lab/workspace/01-reversing/02-html-output/Html Output.exe"
 ```
 
 `main` reads a line (`Enter a sentence:`), strips the newline, calls
@@ -243,7 +243,7 @@ objdump -d --start-address=0x40218f --stop-address=0x4022f0 "lab/workspace/html/
 
 **Command**
 ```bash
-objdump -d --start-address=0x401ebc --stop-address=0x402030 "lab/workspace/html/Html Output.exe"
+objdump -d --start-address=0x401ebc --stop-address=0x402030 "lab/workspace/01-reversing/02-html-output/Html Output.exe"
 ```
 
 Logic:
@@ -267,7 +267,7 @@ decoy** — it is never used on the check path. The real salt comes from
 
 **Command**
 ```bash
-objdump -d --start-address=0x401df8 --stop-address=0x401ebc "lab/workspace/html/Html Output.exe"
+objdump -d --start-address=0x401df8 --stop-address=0x401ebc "lab/workspace/01-reversing/02-html-output/Html Output.exe"
 ```
 
 ```
@@ -292,7 +292,7 @@ The 32 target bytes are written to the stack inside `hashify` (bytes
 
 **Command**
 ```bash
-objdump -d --start-address=0x401c89 --stop-address=0x401df8 "lab/workspace/html/Html Output.exe"
+objdump -d --start-address=0x401c89 --stop-address=0x401df8 "lab/workspace/01-reversing/02-html-output/Html Output.exe"
 ```
 
 For input `s` with `len = strlen(s)` and `k = min(3, len)`:
@@ -395,9 +395,9 @@ the real malicious request.
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-mkdir -p lab/workspace/log && \
-unzip -o ncd-2026-problem/01-reversing/access_log.zip -d lab/workspace/log
-file "lab/workspace/log/Log Analysis.exe" lab/workspace/log/access.log
+mkdir -p lab/workspace/01-reversing/03-log-analysis && \
+unzip -o ncd-2026-problem/01-reversing/access_log.zip -d lab/workspace/01-reversing/03-log-analysis
+file "lab/workspace/01-reversing/03-log-analysis/Log Analysis.exe" lab/workspace/01-reversing/03-log-analysis/access.log
 ```
 
 **Expected output**
@@ -416,7 +416,7 @@ Disassemble `main` (Ghidra, or `objdump -d`):
 
 **Command**
 ```bash
-objdump -d --start-address=0x401cf0 --stop-address=0x401e50 "lab/workspace/log/Log Analysis.exe"
+objdump -d --start-address=0x401cf0 --stop-address=0x401e50 "lab/workspace/01-reversing/03-log-analysis/Log Analysis.exe"
 ```
 
 `main` reads the log path, calls `collect_unique_ip_methods(path, &count)` to get
@@ -434,7 +434,7 @@ e.g. `162.44.11.225-GET`, `122.252.225.208-POST`.
 
 **Command**
 ```bash
-objdump -d --start-address=0x401c0f --stop-address=0x401cf0 "lab/workspace/log/Log Analysis.exe"
+objdump -d --start-address=0x401c0f --stop-address=0x401cf0 "lab/workspace/01-reversing/03-log-analysis/Log Analysis.exe"
 ```
 
 Decompiled logic:
@@ -460,7 +460,7 @@ The `rdx` passed to PBKDF2 is `0x406005`, length `0x10`:
 
 **Command**
 ```bash
-objdump -s -j .rdata --start-address=0x406000 --stop-address=0x406018 "lab/workspace/log/Log Analysis.exe"
+objdump -s -j .rdata --start-address=0x406000 --stop-address=0x406018 "lab/workspace/01-reversing/03-log-analysis/Log Analysis.exe"
 ```
 
 **Expected output**
@@ -477,7 +477,7 @@ They live in `.data` at VA `0x405020` (file offset `0x3a20`), 19 × 32 bytes:
 
 **Command**
 ```bash
-objdump -s -j .data --start-address=0x405020 --stop-address=0x405280 "lab/workspace/log/Log Analysis.exe"
+objdump -s -j .data --start-address=0x405020 --stop-address=0x405280 "lab/workspace/01-reversing/03-log-analysis/Log Analysis.exe"
 ```
 
 ### Step 6 — Find the odd one out (the backdoor)
@@ -489,8 +489,8 @@ the 19 stored hashes:
 ```bash
 python3 - <<'PY'
 import hashlib
-EXE = "lab/workspace/log/Log Analysis.exe"
-LOG = "lab/workspace/log/access.log"
+EXE = "lab/workspace/01-reversing/03-log-analysis/Log Analysis.exe"
+LOG = "lab/workspace/01-reversing/03-log-analysis/access.log"
 SALT = b"1234567890asdfgh"
 raw = open(EXE, "rb").read()
 off = 0x3a20                               # VA 0x405020 -> file offset
@@ -574,9 +574,9 @@ recovered image.
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-mkdir -p lab/workspace/scattered-image
+mkdir -p lab/workspace/01-reversing/04-scattered-image
 unzip -o "ncd-2026-problem/01-reversing/artifacts.zip" \
-      -d lab/workspace/scattered-image
+      -d lab/workspace/01-reversing/04-scattered-image
 ```
 
 ### Step 2 — Start the lab and open a shell
@@ -585,7 +585,7 @@ unzip -o "ncd-2026-problem/01-reversing/artifacts.zip" \
 ```bash
 ./lab/lab.sh up
 ./lab/lab.sh shell
-cd ~/workspace/scattered-image
+cd ~/workspace/01-reversing/04-scattered-image
 ```
 
 ### Step 3 — Identify the files
@@ -813,16 +813,16 @@ their correct order, and the sentence.
 **Command**
 ```bash
 cd /home/azureuser/hackathon-national-cyber-drill-2026
-mkdir -p lab/workspace/cw && \
-unzip -o ncd-2026-problem/01-reversing/"Certain Words.zip" -d lab/workspace/cw
-file "lab/workspace/cw/Certain Words.exe"
-wc -l lab/workspace/cw/words.txt
+mkdir -p lab/workspace/01-reversing/05-select-certain-words && \
+unzip -o ncd-2026-problem/01-reversing/"Certain Words.zip" -d lab/workspace/01-reversing/05-select-certain-words
+file "lab/workspace/01-reversing/05-select-certain-words/Certain Words.exe"
+wc -l lab/workspace/01-reversing/05-select-certain-words/words.txt
 ```
 
 **Expected output**
 ```
 Certain Words.exe: PE32+ executable (console) x86-64, for MS Windows ...
-1999 lab/workspace/cw/words.txt      # 2000 lines; last line has no trailing newline
+1999 lab/workspace/01-reversing/05-select-certain-words/words.txt      # 2000 lines; last line has no trailing newline
 ```
 
 `nm` shows the key functions: `main`, `join_specific_lines`,
@@ -832,8 +832,8 @@ Certain Words.exe: PE32+ executable (console) x86-64, for MS Windows ...
 
 **Command**
 ```bash
-objdump -d --start-address=0x401611 --stop-address=0x4016e9 "lab/workspace/cw/Certain Words.exe"   # the movq table
-objdump -d --start-address=0x4015b8 --stop-address=0x401611 "lab/workspace/cw/Certain Words.exe"   # transformLineNumbers
+objdump -d --start-address=0x401611 --stop-address=0x4016e9 "lab/workspace/01-reversing/05-select-certain-words/Certain Words.exe"   # the movq table
+objdump -d --start-address=0x4015b8 --stop-address=0x401611 "lab/workspace/01-reversing/05-select-certain-words/Certain Words.exe"   # transformLineNumbers
 ```
 
 It hardcodes 15 raw values, then calls `transformLineNumbers`, which does
@@ -859,8 +859,8 @@ buf[j]       = word at sorted_lines[j]
 
 **Command**
 ```bash
-objdump -d --start-address=0x401e4f --stop-address=0x402002 "lab/workspace/cw/Certain Words.exe"   # main (order table)
-objdump -d --start-address=0x4019fc --stop-address=0x401e4f "lab/workspace/cw/Certain Words.exe"   # rearrange_words
+objdump -d --start-address=0x401e4f --stop-address=0x402002 "lab/workspace/01-reversing/05-select-certain-words/Certain Words.exe"   # main (order table)
+objdump -d --start-address=0x4019fc --stop-address=0x401e4f "lab/workspace/01-reversing/05-select-certain-words/Certain Words.exe"   # rearrange_words
 ```
 
 `main` builds an order array and passes it (with count 15) to `rearrange_words`:
@@ -896,7 +896,7 @@ import hashlib
 raw=[0x5c5,0x1d6,0x69a,0x50a,0x35c,0x626,0x7c2,0x3f7,0x695,0x2d7,0x436,0x575,0x307,0x643,0x3b5]
 line=[raw[i]-i for i in range(15)]
 order=[1,9,12,4,14,7,10,3,11,0,5,13,8,2,6]
-W=[l.rstrip("\r\n") for l in open("lab/workspace/cw/words.txt",encoding="latin-1")]
+W=[l.rstrip("\r\n") for l in open("lab/workspace/01-reversing/05-select-certain-words/words.txt",encoding="latin-1")]
 buf=[W[n-1] for n in sorted(line)]            # ascending (file order)
 seq=[None]*15; words=[None]*15
 for k in range(15):
