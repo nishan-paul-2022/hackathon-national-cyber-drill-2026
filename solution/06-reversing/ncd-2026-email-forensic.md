@@ -1,0 +1,118 @@
+# Solution — 06-reversing / ncd-2026-email-forensic ("Email Security")
+
+**Target:** `http://114.130.119.18:10006/` (live cyber-range; 5 gated questions that
+unlock one at a time). The evidence is a single email served at `/artifact`, with
+two attachments. **All 5 answers below were verified correct by the server.**
+
+### Step 0 — Pull the evidence
+
+**Command**
+```bash
+B=http://114.130.119.18:10006
+curl -s -c cj.txt "$B/" -o /dev/null                 # get session cookie
+curl -s -b cj.txt "$B/artifact" -o artifact.html     # the email (headers + MIME)
+```
+
+The email `invoice_discrepancy.eml` is a BEC/invoice lure that passes SPF/DKIM/DMARC
+(vendor-side ATO). The key is the `Received:` chain (read bottom-up = oldest first):
+
+```
+#4 from mx-edge02...           by mailbox04.corp-target.example.com   14:22:08 +0000
+#3 from o4.mail.vendor-billing (198.51.100.44) by mx-edge02.corp-target 14:22:05 +0000
+#2 from (helo=api-worker-09.internal) by o4.mail.vendor-billing.example.net 14:21:59 +0000
+#1 from unknown (HELO DESKTOP-9K2L8P) (203.0.113.199)
+       by api-worker-09.internal with ESMTPA id 102938475
+       (Authenticated sender: svc_billing_api@vendor-billing.example.net);
+       Mon, 30 Nov 2026 11:21:54 -0300
+```
+
+Relevant headers:
+```
+Reply-To: "Vendor Billing Support" <billing@vendor-bi1ling.example.net>   (note the "1")
+X-Forwarded-For: 192.0.2.88, 203.0.113.199
+```
+
+---
+
+## Q1 — internal relay where the attacker first verified
+
+The oldest hop (#1) is the attacker's workstation `DESKTOP-9K2L8P` (203.0.113.199)
+connecting **authenticated** (`ESMTPA`, `Authenticated sender: svc_billing_api@…`)
+into the vendor's first internal relay — `api-worker-09.internal`.
+
+**Answer:**
+```
+NDC2026{api-worker-09.internal}
+```
+
+## Q2 — earliest upstream IP in XFF + sender-workstation TZ offset
+
+`X-Forwarded-For: 192.0.2.88, 203.0.113.199` → leftmost = original client =
+`192.0.2.88`. The sender-workstation `Received` line (hop #1, `DESKTOP-9K2L8P`)
+is stamped `-0300`.
+
+**Answer:**
+```
+NDC2026{192.0.2.88, -0300}
+```
+
+## Q3 — lookalike domain in Reply-To
+
+`Reply-To: …<billing@vendor-bi1ling.example.net>` — `vendor-bi1ling` uses a digit
+`1` in place of the `l` (homoglyph of `vendor-billing`).
+
+**Answer:**
+```
+NDC2026{vendor-bi1ling.example.net}
+```
+
+## Q4 — urgency lure link (nested base64)
+
+The `text/html` body part (base64) contains a tracker link:
+`http://redirect.tracker-link.example.org/c?u=<base64>`. Decoding the `u=` param:
+
+**Command**
+```bash
+echo 'aHR0cDovL2FudGktdmVuZG9yLWJpbGxpbmcuZXhhbXBsZS5vcmcvYXV0aC9yZW1pdD9zZXNzaW9uPUNURnttMW0zX2IwdW5kNHJ5XzRuZF80dXRoX2J5cDRzc18yMDI2fQ==' | base64 -d
+# -> http://anti-vendor-billing.example.org/auth/remit?session=CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}
+```
+
+**Answer:**
+```
+CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}
+```
+
+## Q5 — suspicious attachment (HTML smuggling)
+
+The `INV-99281_Remittance.html` attachment (base64) contains a `payloadB64` const:
+
+**Command**
+```bash
+echo 'Q1RGe2h0bWxfc211Z2dsaW5nX3BheWxvYWRfZGV0ZWN0ZWR9' | base64 -d
+# -> CTF{html_smuggling_payload_detected}
+```
+
+**Answer:**
+```
+CTF{html_smuggling_payload_detected}
+```
+
+---
+
+### All answers (server-verified: "All five answers are correct")
+
+| Q | Answer |
+| :-- | :-- |
+| 1 | `NDC2026{api-worker-09.internal}` |
+| 2 | `NDC2026{192.0.2.88, -0300}` |
+| 3 | `NDC2026{vendor-bi1ling.example.net}` |
+| 4 | `CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}` |
+| 5 | `CTF{html_smuggling_payload_detected}` |
+
+### Notes
+
+- The PDF attachment (`INV-99281_Invoice_Notice.pdf`, base64) is a benign decoy:
+  "URGENT REMITTANCE INSTRUCTIONS", defanged `hxxp://` reference, and the same
+  `vendor-bi1ling` reply-to — no flag inside.
+- Submission endpoint: `POST /answer` with form fields `stage` (1–5) and `answer`;
+  questions unlock sequentially and the server returns "Correct"/"Incorrect".
