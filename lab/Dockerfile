@@ -171,6 +171,8 @@ RUN git clone --depth 1 https://github.com/RsaCtfTool/RsaCtfTool.git /opt/RsaCtf
 
 RUN uv tool install holehe
 
+RUN wpscan --update --no-banner
+
 RUN GDBINIT=$(find / -name gdbinit.py -path '*pwndbg*' 2>/dev/null | head -1) \
     && if [ -n "$GDBINIT" ]; then echo "source $GDBINIT" > /root/.gdbinit; fi
 

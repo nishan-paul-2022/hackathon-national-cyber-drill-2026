@@ -139,12 +139,14 @@ xz -dk mem.raw.xz          # -> mem.raw (256 MiB); keep the .xz
 
 ### Step 11 — Install the ISF so Volatility 3 can match the kernel
 
-Volatility 3 finds Linux symbol tables under its `symbols/linux/` directory.
-Drop the provided ISF there (it reads `.json.xz` directly — no need to unpack):
+Volatility 3 finds Linux symbol tables under its `symbols/linux/` directory. In
+this lab vol3 is a git checkout at `/opt/volatility3`, so that directory is
+`/opt/volatility3/volatility3/symbols/linux`. Drop the provided ISF there (vol3
+reads `.json.xz` directly — no need to unpack):
 
 **Command**
 ```bash
-SYM=$(python3 -c 'import volatility3,os;print(os.path.join(os.path.dirname(volatility3.__file__),"symbols","linux"))')
+SYM=/opt/volatility3/volatility3/symbols/linux
 mkdir -p "$SYM"
 cp debian-6.1.0-57-cloud-amd64.json.xz "$SYM"/
 ```

@@ -45,10 +45,14 @@ wpscan --url http://wordpress --no-banner --no-update -e u
 [+] admin
  | Found By: Author Posts - Author Pattern (Passive Detection)
 [+] blogadmin
- | Found By: Author Id Brute Forcing - Author Pattern (Aggressive Detection)
+ | Found By: Wp Json Api (Aggressive Detection)
+ |  - http://wordpress/wp-json/wp/v2/users/?per_page=100&page=1
 [i] 2 user(s) Identified.
 ```
 Two accounts. `admin` is the site owner; `blogadmin` is the editor we'll target.
+The lab image ships wpscan's vulnerability database, so `--no-update` works
+offline. If you ever see *"Scan Aborted: Update required"* (e.g. after a manual
+DB purge), run `wpscan --update` once first — it needs internet.
 
 ### Step 4 — Brute-force the editor's password with hydra
 

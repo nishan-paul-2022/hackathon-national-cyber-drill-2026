@@ -1,14 +1,4 @@
 #!/usr/bin/env python3
-"""
-Local stand-in for a corporate self-hosted identity / profile platform.
-
-In a real OSINT engagement sherlock would query dozens of public sites on the
-internet. The lab is offline, so this tiny server plays the role of the two
-in-house "corp platforms" that the WHOIS record points at. It answers on
-127.0.0.1:8899 and only the one real handle gets a 200 (with the flag in the
-profile body); every other username gets a 404 — exactly how sherlock tells a
-claimed account from an unclaimed one.
-"""
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 TARGET = "acme_sysadmin"
@@ -24,7 +14,6 @@ class Handler(BaseHTTPRequestHandler):
         return 200 if name == TARGET else 404
 
     def do_HEAD(self):
-        # sherlock probes status_code sites with a HEAD request first.
         self.send_response(self._status())
         self.end_headers()
 

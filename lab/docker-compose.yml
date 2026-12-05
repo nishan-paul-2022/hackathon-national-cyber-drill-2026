@@ -77,9 +77,6 @@ services:
     networks:
       - labnet
 
-  # ---- VAPT easy recon topology (arp-scan + traceroute) ----
-  # recon-router forwards between the local segment (reconnet, where kali lives)
-  # and the DMZ (dmznet), so traceroute to the maintenance host is a real 2 hops.
   recon-router:
     image: sayfsec-kali:latest
     container_name: sayfsec-recon-router
@@ -96,7 +93,6 @@ services:
         ipv4_address: 10.13.38.254
     restart: unless-stopped
 
-  # two ordinary hosts on the local segment (discovered by arp-scan).
   recon-host1:
     image: sayfsec-kali:latest
     container_name: sayfsec-recon-host1
@@ -127,8 +123,6 @@ services:
         ipv4_address: 10.13.37.12
     restart: unless-stopped
 
-  # the maintenance host, on the DMZ behind the router. Its banner holds the flag.
-  # It needs a return route back to the local segment via the router.
   recon-maint:
     image: sayfsec-kali:latest
     container_name: sayfsec-recon-maint
