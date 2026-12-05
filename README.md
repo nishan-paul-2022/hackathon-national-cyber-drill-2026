@@ -64,8 +64,10 @@ One challenge set per category — here's what each one asks you to do, in plain
 
 **Problem sets:**
 
-- 🧪 [Practice Problem Set](docs/problems.md) — Easy/Medium/Hard tiers per category, under [`problem/`](problem)
-- 🏆 [NCD 2026 — Official Problems](docs/ncd-2026-problems.md) — the released challenge set, under [`ncd-2026-problem/`](ncd-2026-problem)
+- 🧪 [Practice Problem & Solution Set](docs/problem.md) — Easy/Medium/Hard tiers per category, with write-ups and flags, under [`problem/`](problem) & [`solution/`](solution)
+- 🏆 [NCD 2026 — Problems & Solutions](docs/ncd-2026.md) — the released challenge set, under [`ncd-2026-problem/`](ncd-2026-problem)
+
+**📦 Artifacts:** large challenge files (disk images, packet captures, binaries, archives) are hosted on Google Drive — **[download here](https://drive.google.com/drive/folders/1NB8trdIUwxOBtgAGfhj7OGwPfxLR85Zd?usp=sharing)**.
 
 ---
 
