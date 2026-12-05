@@ -1,6 +1,17 @@
 # 🧪 Practice Problem & Solution Set
 
-Internal practice challenges under [`problem/`](../problem) with worked solutions under [`solution/`](../solution), organized by the 11 drill categories. Most categories ship **Easy / Medium / Hard** tiers; a few include an **Ad-hoc** replay of a past National Cyber Drill challenge. Each row links the challenge folder, its solution write-up, and the recovered flag.
+> Internal practice challenges — [`problem/`](../problem) for the briefs,
+> [`solution/`](../solution) for the worked write-ups — across the **11 drill
+> categories**. Each row links the challenge folder, its solution, and the
+> recovered flag.
+
+<div align="center">
+
+| 🗂️ Categories | 🎯 Challenges | 🪜 Tiers | 🔁 Ad-hoc replays |
+|:---:|:---:|:---:|:---:|
+| **11** | **35** | Easy · Medium · Hard | **2** (NCD 2020 · 2021) |
+
+</div>
 
 ---
 

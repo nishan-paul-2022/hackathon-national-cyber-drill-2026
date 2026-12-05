@@ -26,41 +26,25 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ## 3️⃣ Challenge Categories
 
-The drill covers the following **11** categories:
+**11 categories** — the icon and name, and in plain words what each one asks of you.
 
-| # | Category | Focus Areas |
+| # | Category | The Mission |
 | :---: | :--- | :--- |
-| **1** | 📋 **Risk, Audit, GRC, Backup** | Governance, Risk & Compliance, security auditing, policy & backup assessment |
-| **2** | 🔬 **Digital Forensics** | Disk, memory, file carving, artifact & log forensics |
-| **3** | 🌐 **Web** | Web application vulnerabilities, OWASP Top 10, API & authentication exploitation |
-| **4** | 📡 **Networking** | PCAP analysis, protocol inspection, traffic reconstruction & network defense |
-| **5** | 🔐 **Cryptography** | Classical/modern ciphers, hashing, RSA/AES weaknesses & cryptanalysis |
-| **6** | ⚙️ **Reverse Engineering** | Binary analysis, decompilation, obfuscation & control-flow inspection |
-| **7** | 💥 **Binary Exploit** | Memory corruption, buffer overflows, ROP & binary exploitation (Pwn) |
-| **8** | 🕵️ **OSINT** | Open-Source Intelligence, geolocation, footprinting & public data correlation |
-| **9** | 🚨 **Incident Response** | Threat detection, triage, containment, eradication & timeline reconstruction |
-| **10** | 🧗 **Boot 2 Root / VAPT** | Vulnerability Assessment & Penetration Testing, enumeration & privilege escalation |
-| **11** | 🧩 **Misc. (Steganography)** | Steganography, hidden payloads, metadata extraction & miscellaneous puzzles |
+| `01` | 📋 **Risk / Audit / GRC** | Audit a server, prove it follows the rules, keep the backups safe. |
+| `02` | 🔬 **Digital Forensics** | Dig through disks, logs & memory to recover what was deleted or hidden. |
+| `03` | 🌐 **Web** | Break into a vulnerable website the way a real attacker would. |
+| `04` | 📡 **Networking** | Read captured traffic to find what crossed the wire. |
+| `05` | 🔐 **Cryptography** | Crack the weak encryption and reveal the hidden message. |
+| `06` | ⚙️ **Reverse Engineering** | Take a program apart to find the secret inside it. |
+| `07` | 💥 **Binary Exploit** | Abuse a buggy program's memory to hijack and control it. |
+| `08` | 🕵️ **OSINT** | Track someone down using only the clues they left in public. |
+| `09` | 🚨 **Incident Response** | Investigate a hacked machine and rebuild the attack story. |
+| `10` | 🧗 **Boot2Root / VAPT** | Find a way in, then climb from user to full root. |
+| `11` | 🧩 **Misc / Stego** | Spot the messages hidden inside images, files & archives. |
 
 ---
 
 ## 4️⃣ Problems
-
-One challenge set per category — here's what each one asks you to do, in plain words:
-
-| # | Category | What you have to do |
-| :---: | :--- | :--- |
-| **1** | 📋 **Risk, Audit, GRC, Backup** | Audit a server, prove it follows the rules, and keep the backups safe. |
-| **2** | 🔬 **Digital Forensics** | Dig through disks, logs, and memory to recover what was deleted or hidden. |
-| **3** | 🌐 **Web** | Break into a vulnerable website the way a real attacker would. |
-| **4** | 📡 **Networking** | Read captured traffic to find out what was sent across the wire. |
-| **5** | 🔐 **Cryptography** | Crack the weak encryption and reveal the hidden message. |
-| **6** | ⚙️ **Reverse Engineering** | Take a program apart to find the secret it's hiding inside. |
-| **7** | 💥 **Binary Exploit** | Abuse a buggy program's memory to hijack and control it. |
-| **8** | 🕵️ **OSINT** | Track someone down using only the clues they left in public. |
-| **9** | 🚨 **Incident Response** | Investigate a hacked machine and rebuild the story of the attack. |
-| **10** | 🧗 **Boot 2 Root / VAPT** | Find a way in, then climb from a normal user up to full root. |
-| **11** | 🧩 **Misc. (Steganography)** | Spot the messages hidden inside images, files, and archives. |
 
 **Problem sets:**
 
