@@ -46,12 +46,11 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 ## 4️⃣ Problems
 
-**Problem sets:**
-
-- 🧪 [Practice Problem & Solution Set](docs/problem.md) — Easy/Medium/Hard tiers per category, with write-ups and flags, under [`problem/`](problem) & [`solution/`](solution)
-- 🏆 [NCD 2026 — Problems & Solutions](docs/ncd-2026.md) — the released challenge set, under [`ncd-2026-problem/`](ncd-2026-problem)
-
-**📦 Artifacts:** large challenge files (disk images, packet captures, binaries, archives) are hosted on Google Drive — **[download here](https://drive.google.com/drive/folders/1NB8trdIUwxOBtgAGfhj7OGwPfxLR85Zd?usp=sharing)**.
+| Set | Contents |
+| :--- | :--- |
+| 🧪 **[Practice](docs/problem.md)** | Easy/Medium/Hard + write-ups & flags · [`problem/`](problem) · [`solution/`](solution) |
+| 🏆 **[NCD 2026](docs/ncd-2026.md)** | Released challenge set & solutions · [`ncd-2026-problem/`](ncd-2026-problem) |
+| 📦 **[Artifacts](https://drive.google.com/drive/folders/1NB8trdIUwxOBtgAGfhj7OGwPfxLR85Zd?usp=sharing)** | Large files (images, PCAPs, binaries) on Google Drive |
 
 ---
 
