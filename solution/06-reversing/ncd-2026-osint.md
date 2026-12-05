@@ -7,7 +7,7 @@ Four independent OSINT sub-challenges. Answers are filled in as each is confirme
 | # | Title | Status | Flag |
 | :-- | :-- | :-- | :-- |
 | 1 | A Picture Tells a Story | open | — |
-| 2 | The Dadaab Trail | candidate | `NCD2026{00.19_40.29}` (Dagahaley, unconfirmed) |
+| 2 | The Dadaab Trail | open | Dagahaley RULED OUT by grader; Ifo food-dist. area is next candidate |
 | 3 | Who's Behind the Pawprints? | open | — (needs interactive browsing) |
 | 4 | Chasing the Digital Ghost | **solved** | `NCD2026{Ro@d_T0_R0m3}` |
 
@@ -123,9 +123,32 @@ Camp coordinates (authoritative, via OSM Nominatim):
 | Hagadera | 0.0031 | 40.3702 | `00.00_40.37` |
 | Dadaab town | 0.0526 | 40.3076 | `00.05_40.31` |
 
-**Best guess flag:** `NCD2026{00.19_40.29}` (Dagahaley). Second-decimal is
-sensitive to the exact spot the author pinned — if rejected, also try
-`00.18_40.29`.
+**UPDATE — Dagahaley is WRONG.** Grader rejected all of `0.19_40.28`,
+`00.19_40.28`, `00.19_40.29`, `0.19_40.29`. So the primary location ≠ Dagahaley
+(the companion Farah-Hassan/MSF article was a different story from the same trip,
+not where the documentary was *mostly* shot).
+
+**Re-reading the evidence we CAN see:** the on-screen chyrons in the preview
+frames are dominated by *"WORLD FOOD PROGRAMME forced to cut back on food
+rations"* — the ration/food-distribution story is the spine of the film. In
+Dadaab, the food-distribution story is centred on the **Ifo 1 / Ifo 2 Food
+Distribution Points** (the April 2025 fatal stampede, the 8-day Ifo 1
+distribution process — per Citizen Digital n360484 and RTÉ). So the most likely
+"mostly shot" location is **Ifo**, not a hospital camp.
+
+Candidate coords (OSM Nominatim), ranked by current evidence:
+
+| Rank | Place | lat, lon | 2-dp flag form |
+| :-- | :-- | :-- | :-- |
+| 1 | **Ifo** camp | 0.1133, 40.3157 | `00.11_40.32` |
+| 2 | **Ifo 2** camp | 0.1459, 40.3185 | `00.15_40.32` |
+| 3 | Dadaab town / hub | 0.0526, 40.3076 | `00.05_40.31` |
+| 4 | Hagadera camp | 0.0031, 40.3702 | `00.00_40.37` |
+| — | Dagahaley | 0.19, 40.29 | RULED OUT |
+
+**Still unverified** — cannot be pinned without watching the Dadaab segment
+(read the camp name-board / chyron on screen). All video/caption retrieval is
+blocked in this sandbox.
 
 **Command (metadata — the only part reproducible on this box)**
 ```bash
