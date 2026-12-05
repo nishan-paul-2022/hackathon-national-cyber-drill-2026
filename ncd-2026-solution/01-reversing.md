@@ -13,7 +13,7 @@
 | # | Challenge | Flag |
 |:-:|:--|:--|
 | 1 | [Custom Encryption Algorithm](#1--custom-encryption-algorithm) | `NCD2026{I am the flag, capture me.}` |
-| 2 | [Html Output](#2--html-output) | ⏳ *pending GPU crack — see note* |
+| 2 | [Html Output](#2--html-output) | *pending GPU crack — see note* |
 | 3 | [Log Analysis](#3--log-analysis) | `NCD2026{5eda63865e37fc06e5a10d527bac35787a976d2d}` |
 | 4 | [Scattered Image](#4--scattered-image) | `NCD2026{b1ccf9cae788d8277693431f1a34f33fb1bd2c70}` |
 | 5 | [Select Certain Words](#5--select-certain-words) | `NCD2026{902b03a0c737deee7ebbcb77cd2d3faadd6493c3}` |
@@ -200,7 +200,7 @@ transform used on the **solution_sentence**.
 
 **Flag format:** `NCD2026{SHA1(secret_salt + solution_hash + transformed_solution_sentence)}`
 
-> ⚠️ **Status: partial.** The salt, target hash, and full algorithm are
+> **Status: partial.** The salt, target hash, and full algorithm are
 > recovered and verified. The `solution_sentence` itself is gated behind
 > `PBKDF2-HMAC-SHA256` at **100 000 iterations** and the transform reduces the
 > input to only its first-3 / last-3 characters — this is designed to be cracked

@@ -8,6 +8,8 @@
 
 Four independent OSINT sub-challenges. Answers are filled in as each is confirmed.
 
+## Index
+
 | # | Title | Status | Flag |
 | :-- | :-- | :-- | :-- |
 | 1 | A Picture Tells a Story | open | — |
@@ -17,9 +19,9 @@ Four independent OSINT sub-challenges. Answers are filled in as each is confirme
 
 ---
 
-## 4. Chasing the Digital Ghost — SOLVED
+## 4 · Chasing the Digital Ghost
 
-**Flag**
+### Flag
 ```
 NCD2026{Ro@d_T0_R0m3}
 ```
@@ -92,7 +94,7 @@ Wrapped in the challenge format → **`NCD2026{Ro@d_T0_R0m3}`**.
 
 ---
 
-## 1. A Picture Tells a Story — OPEN
+## 1 · A Picture Tells a Story
 
 `challenge1.jpeg` (419×508 progressive JPEG) has **no EXIF/GPS, no appended or
 hidden data** (verified). Pure visual OSINT: a hillside covered staircase under a
@@ -101,7 +103,7 @@ greenery, warm/overcast climate — consistent with East Asia (Chongqing / Hong
 Kong / Taiwan region). Low resolution; signage not readable. Needs a reverse-image
 search tool to pin the exact location. **Not yet confirmed.**
 
-## 2. The Dadaab Trail — STRONG CANDIDATE (needs 1-min video confirm)
+## 2 · The Dadaab Trail
 
 Video `https://www.youtube.com/watch?v=61q-kVKiLBQ` is confirmed (via oEmbed):
 **"Dadaab: A Forgotten Crisis | A Documentary | By Immanuel Ndungu"**, channel
@@ -171,7 +173,7 @@ by the access policy). Final step: open the video, watch ~1 min of the Dadaab
 segment, read the chyron / signage (MSF Dagahaley Hospital, camp name boards),
 confirm the camp, and submit its coords.
 
-## 3. Who's Behind the Pawprints? — OPEN (needs interactive browsing)
+## 3 · Who's Behind the Pawprints?
 
 Goal: find the dog account "Nikolas the pup", identify the owner the dog calls
 "daddy", submit the owner's full name lowercased with spaces→underscores

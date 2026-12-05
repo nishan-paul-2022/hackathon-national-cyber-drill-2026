@@ -6,6 +6,8 @@
 
 Eight live web challenges. Flags are filled in as each is confirmed.
 
+## Index
+
 | # | Title | URL | Status | Flag |
 | :-- | :-- | :-- | :-- | :-- |
 | 1 | Volatile Bank: Break | `:9801` | open | — |
@@ -19,7 +21,7 @@ Eight live web challenges. Flags are filled in as each is confirmed.
 
 ---
 
-## 6. Box Office Secrets — SOLVED
+## 6 · Box Office Secrets
 
 **Flag** (submit the literal square-bracket form — the server's `/api/voucher`
 validates exactly this string as `solved:true`; the `FLAG{...}` form was rejected
@@ -105,7 +107,7 @@ FLAG[*BaTtleofRobert4VS@RoBerT1]
 
 ---
 
-## 5. Climb the Ladder — IN PROGRESS (mechanics mapped)
+## 5 · Climb the Ladder
 
 **Target:** `http://114.130.119.18:10011/` — "Northstar HR" (Python/Flask).
 Goal: privilege escalation to an admin account; `/admin` currently returns

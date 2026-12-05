@@ -8,6 +8,18 @@
 unlock one at a time). The evidence is a single email served at `/artifact`, with
 two attachments. **All 5 answers below were verified correct by the server.**
 
+## Index
+
+| Q | Answer |
+| :-- | :-- |
+| 1 | `NDC2026{api-worker-09.internal}` |
+| 2 | `NDC2026{192.0.2.88, -0300}` |
+| 3 | `NDC2026{vendor-bi1ling.example.net}` |
+| 4 | `CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}` |
+| 5 | `CTF{html_smuggling_payload_detected}` |
+
+---
+
 ### Step 0 — Pull the evidence
 
 **Command**
@@ -38,39 +50,39 @@ X-Forwarded-For: 192.0.2.88, 203.0.113.199
 
 ---
 
-## Q1 — internal relay where the attacker first verified
+## Question 1 · internal relay where the attacker first verified
 
 The oldest hop (#1) is the attacker's workstation `DESKTOP-9K2L8P` (203.0.113.199)
 connecting **authenticated** (`ESMTPA`, `Authenticated sender: svc_billing_api@…`)
 into the vendor's first internal relay — `api-worker-09.internal`.
 
-**Answer:**
+### Flag
 ```
 NDC2026{api-worker-09.internal}
 ```
 
-## Q2 — earliest upstream IP in XFF + sender-workstation TZ offset
+## Question 2 · earliest upstream IP in XFF + sender-workstation TZ offset
 
 `X-Forwarded-For: 192.0.2.88, 203.0.113.199` → leftmost = original client =
 `192.0.2.88`. The sender-workstation `Received` line (hop #1, `DESKTOP-9K2L8P`)
 is stamped `-0300`.
 
-**Answer:**
+### Flag
 ```
 NDC2026{192.0.2.88, -0300}
 ```
 
-## Q3 — lookalike domain in Reply-To
+## Question 3 · lookalike domain in Reply-To
 
 `Reply-To: …<billing@vendor-bi1ling.example.net>` — `vendor-bi1ling` uses a digit
 `1` in place of the `l` (homoglyph of `vendor-billing`).
 
-**Answer:**
+### Flag
 ```
 NDC2026{vendor-bi1ling.example.net}
 ```
 
-## Q4 — urgency lure link (nested base64)
+## Question 4 · urgency lure link (nested base64)
 
 The `text/html` body part (base64) contains a tracker link:
 `http://redirect.tracker-link.example.org/c?u=<base64>`. Decoding the `u=` param:
@@ -81,12 +93,12 @@ echo 'aHR0cDovL2FudGktdmVuZG9yLWJpbGxpbmcuZXhhbXBsZS5vcmcvYXV0aC9yZW1pdD9zZXNzaW
 # -> http://anti-vendor-billing.example.org/auth/remit?session=CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}
 ```
 
-**Answer:**
+### Flag
 ```
 CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}
 ```
 
-## Q5 — suspicious attachment (HTML smuggling)
+## Question 5 · suspicious attachment (HTML smuggling)
 
 The `INV-99281_Remittance.html` attachment (base64) contains a `payloadB64` const:
 
@@ -96,22 +108,12 @@ echo 'Q1RGe2h0bWxfc211Z2dsaW5nX3BheWxvYWRfZGV0ZWN0ZWR9' | base64 -d
 # -> CTF{html_smuggling_payload_detected}
 ```
 
-**Answer:**
+### Flag
 ```
 CTF{html_smuggling_payload_detected}
 ```
 
 ---
-
-### All answers (server-verified: "All five answers are correct")
-
-| Q | Answer |
-| :-- | :-- |
-| 1 | `NDC2026{api-worker-09.internal}` |
-| 2 | `NDC2026{192.0.2.88, -0300}` |
-| 3 | `NDC2026{vendor-bi1ling.example.net}` |
-| 4 | `CTF{m1m3_b0und4ry_4nd_4uth_byp4ss_2026}` |
-| 5 | `CTF{html_smuggling_payload_detected}` |
 
 ### Notes
 
