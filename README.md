@@ -1,10 +1,12 @@
 <div align="center">
-  <img src="docs/logo-brand.svg" width="120" alt="National Cyber Drill 2026" />
+  <img src="images/logo-brand.svg" width="120" alt="National Cyber Drill 2026" />
 </div>
 
 # National Cyber Drill 2026 — Team `SAYFSEC`
 
 Official workspace and writeup repository for **Team SAYFSEC** competing in the **National Cyber Drill 2026**, organized by the **ICT Division**, **Bangladesh Computer Council (BCC)**, and **BGD e-GOV CIRT**.
+
+---
 
 <div align="center">
 
@@ -12,7 +14,7 @@ Official workspace and writeup repository for **Team SAYFSEC** competing in the 
 
 **Place `39` of 91 teams** · **Score `5000`** · Organization: **University of Dhaka**
 
-<img src="docs/ranking.png" width="820" alt="Team SAYFSEC — Place 39, Score 5000" />
+<img src="images/ranking.png" width="820" alt="Team SAYFSEC — Place 39, Score 5000" />
 
 </div>
 
